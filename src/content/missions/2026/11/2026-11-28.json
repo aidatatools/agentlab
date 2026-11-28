@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261128-001",
+  "date": "2026-11-28",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-11-28 (Asia/Taipei), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "No-publish decision (no eligible in-window candidate >= 80)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-11-28-20261129T0120+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 22,
+    "selectedCandidateId": null,
+    "selectionScore": null,
+    "rankingArtifact": "data/candidates/2026-11-28.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261128-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261128-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261128-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261128-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git checkout main, pull --ff-only (to 06177dc, merge of PR #49), create branch daily/2026-11-28; tree clean at start; GitHub App key file present",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-11-28T17:20:45Z",
+      "finishedAt": "2026-11-28T17:20:45Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for window 2026-11-27T16:00Z..2026-11-28T16:00Z (explicit S/E in discover.py): X news search, full-archive post searches (lab accounts, paper curators, release/paper keywords in English, Chinese and Russian/Sber terms, Anthropic-related accounts); GitHub repo search created in window (7 queries) and releases of 30 tracked repos; Hugging Face org listings (0 new in window) and trending; arXiv export API (cs.AI/LG/CL/MA/RO, submittedDate window) returned 0 entries: newest indexed submission 2026-11-25T18:59:57Z and rss.arxiv.org cs.AI had 0 items on Saturday 2026-11-28 (Thanksgiving/weekend lag)",
+      "tool": "gh + python urllib + X tools",
+      "status": "success",
+      "startedAt": "2026-11-28T17:20:45Z",
+      "finishedAt": "2026-11-28T17:21:30Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify top candidates on primary sources: Xinya Du blog (claude-code-sabotage.html, last-modified 2026-11-28T14:34Z) and thread; Concordia AI PDF Last-Modified (2026-11-26, out of window); HF API for tencent/WeMM-Ecom-35B-A3B (created 2026-11-18) and LiquidAI org; READMEs and creation times for Ligo-Biosciences/artios, Root0ne/gguf-radar, SauersML/sandbench, ibehnam/sabotest; deepseek-harness dsh-v0.2.3-alpha.3 notes; multitool.works headers; dedupe against earlier candidate files and articles (RH Lean article-20261121-001, Plato's Key 11-26)",
+      "tool": "gh api, curl, X tools",
+      "status": "success",
+      "startedAt": "2026-11-28T17:21:30Z",
+      "finishedAt": "2026-11-28T17:24:18Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 22-candidate JSON; no article: no eligible in-window candidate reached 80 (best in-window Xinya Du Claude Code sandbagging test at 70.15; Plato's Key 73.5 is a duplicate from 11-26)",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-11-28T17:25:18Z",
+      "finishedAt": "2026-11-28T17:25:23Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-11-28T17:26:30Z",
+      "finishedAt": "2026-11-28T17:26:33Z",
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token (in-memory URL), open PR and request chuangtc via requested_reviewers API",
+      "tool": "git + GitHub API",
+      "status": "not_run",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "passed",
+      "artifact": ".reports/2026-11-28/validate.log"
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "passed",
+      "artifact": ".reports/2026-11-28/unittest.log"
+    },
+    {
+      "name": "npm run check",
+      "status": "passed",
+      "artifact": ".reports/2026-11-28/astro-check.log"
+    },
+    {
+      "name": "npm run build",
+      "status": "passed",
+      "artifact": ".reports/2026-11-28/astro-build.log"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-11-28 from origin/main 06177dc"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: Xinya16 2126578126570537453, Xinya16 2126682589901758722, edwinarbus 2126543858326757857, liquidai 2126374995399975380, AndrewCurran_ 2126546851314958739, NVIDIAAI 2126390108555489431, Sauers_ 2126540288034537859, rohanpaul_ai 2126524323494240362, anpaure 2126423367683363071, michael_nielsen 2126359767362748777, MeanHash 2126442118940155936, xquestsean 2126678388928643074"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "GitHub search/repositories created:2026-11-27T16:00:00Z..2026-11-28T16:00:00Z (7 queries) and releases of 30 tracked repos (.reports/2026-11-28/gh_new_repos.json, gh_releases_window.txt)"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query search_query=(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.RO) AND submittedDate:[202611271600 TO 202611281600] -> 0 entries; newest cs.AI submission indexed 2026-11-25T18:59:57Z; https://rss.arxiv.org/rss/cs.AI 0 items (.reports/2026-11-28/arxiv.xml, arxiv_entries.json, verify1.txt)"
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://xinyadu.github.io/blog/claude-code-sabotage.html; https://concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf; https://huggingface.co/tencent/WeMM-Ecom-35B-A3B; https://github.com/Ligo-Biosciences/artios; https://github.com/Root0ne/gguf-radar; https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3 (.reports/2026-11-28/verify1.txt, verify2.txt)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-11-28.json"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-11-28/tests.json"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "pending"
+    }
+  ],
+  "outcome": {
+    "articleId": null,
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "22 candidates with original URLs and timestamps (X 17, GitHub 5; Hugging Face 0 new in window; arXiv 0 in window)",
+      "Read the Xinya Du blog in full and recorded the authors' own caveats (rerun interval includes zero; checker comments leaked the study premise) instead of the viral headline",
+      "Dated late amplifications (Concordia PDF 11-26, WeMM-Ecom 11-18, Plato's Key 11-25, RH proof 11-20) and kept them out of this window"
+    ],
+    "failures": [
+      "No eligible in-window candidate reached 80 (best 70.15)",
+      "arXiv contributed 0 in-window items (newest indexed submission 2026-11-25; no Saturday announcement after US Thanksgiving)",
+      "Several X-summarised papers (DecepEval, Microsoft skill tuning, Northeastern backups, Max Planck reasoning agreement, coding agents vs video models, NVIDIA Test-time Baking) were not traced to primary papers"
+    ],
+    "lessonsLearned": [
+      "A long from: OR list in X full-archive search returned only 2 posts; shorter account lists return more, so split lab-account queries",
+      "After Thanksgiving the arXiv gap spans Thu-Sat windows; check export newest submission date and RSS item count",
+      "HTTP Last-Modified on a PDF is a quick way to date a report that resurfaces on X"
+    ],
+    "nextActions": [
+      "chuangtc review on DEV then merge",
+      "Watch for the stripped-comment replication of the Claude Code sandbagging test; re-score if it lands with code"
+    ]
+  }
+}
