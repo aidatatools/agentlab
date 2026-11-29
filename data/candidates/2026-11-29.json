@@ -1,0 +1,691 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261129-anthropic-openai-vp-vnp-recap",
+      "title": "Weekly recaps of the Anthropic and OpenAI Lean-formalized 'VP != VNP over every field' papers (released 2026-11-23; Anthropic says no human mathematician has checked its proof)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/btibor91/status/2127068194506703153",
+          "publishedAt": "2026-11-29T15:52:31Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vatanmalik_45/status/2126186744232157616",
+          "publishedAt": "2026-11-27T05:29:57Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/nousentllc/VP-VNP-Review",
+          "publishedAt": "2026-11-24T21:06:29Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 90,
+        "interestingness": 95,
+        "technicalDepth": 85,
+        "reproducibility": 60,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 80.75. Out of window (released 2026-11-23; posts here are weekly recaps). Would score >= 80, but the claim has no independent human verification yet (only community Lean re-checks such as brunoloff/vp-lean-progress and an unrefereed audit repo), so it would not be publishable without independent verification. The OpenAI version is referenced in the existing matrix-multiplication article; the Anthropic paper was not a separate candidate in earlier batches. Flagged for Jason, not backfilled."
+    },
+    {
+      "id": "c20261129-china-telecom-xing4-1-preview-resurfaced",
+      "title": "China Telecom XingChen Xing4.1-Preview (285B MoE, ~17B active, 1M context, trained on 8,192 Ascend 910C, 32-page training report) recirculates on X",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/kongkongun/status/2126877837080551628",
+          "publishedAt": "2026-11-29T03:16:06Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/shshajs85/status/2126915057783300135",
+          "publishedAt": "2026-11-29T05:44:00Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+          "publishedAt": "2026-11-25T00:56:09Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 80,
+        "technicalDepth": 70,
+        "reproducibility": 75,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.25. Out of window and duplicate. Hugging Face repo created 2026-11-25T00:56Z, GitHub repo 2026-11-23, Chinese posts date the open-sourcing to 2026-11-28 Beijing time (before this window), and it was already scored in data/candidates/2026-11-24.json."
+    },
+    {
+      "id": "c20261129-tencent-dfly2-resurfaced",
+      "title": "Tencent AngelSpec DFly2 0.85B speculative-decoding drafter (reuses target sparse KV cache; up to 3.41x agent decoding on Hy4 flash, official) recirculates on X",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/JaceYao10/status/2126843683094102342",
+          "publishedAt": "2026-11-29T01:00:23Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/gimmgoo/status/2127010278042927157",
+          "publishedAt": "2026-11-29T12:02:22Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/AngelSlim/Hy4-flash-DFly2-B6",
+          "publishedAt": "2026-11-26T04:46:16Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 70,
+        "reproducibility": 85,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.0. Out of window and duplicate: AngelSlim DFly2 checkpoints created 2026-11-26T04:46-04:58Z; scored in data/candidates/2026-11-26.json."
+    },
+    {
+      "id": "c20261129-sensenova-roborsi-27b-resurfaced",
+      "title": "SenseNova RoboRSI-27B (Apache-2.0, sim-trained robot model; 9/10 real block stacks) recirculates on X",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/beyondallx/status/2126806522260812062",
+          "publishedAt": "2026-11-28T22:32:43Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/sensenova/SenseNova-RoboRSI-27B",
+          "publishedAt": "2026-11-17T11:51:03Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.5. Out of window and duplicate: weights created 2026-11-17; scored in data/candidates/2026-11-26.json."
+    },
+    {
+      "id": "c20261129-ant-lingsante-3-1-flash-resurfaced",
+      "title": "Ant Group LingSante-3.1-flash (560B / 25B active medical model, 1M context, MIT) recirculates on X",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/beyondallx/status/2126879245704024452",
+          "publishedAt": "2026-11-29T03:21:42Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/NeyronixAI/status/2126953120601420258",
+          "publishedAt": "2026-11-29T08:15:15Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+          "publishedAt": "2026-11-19T04:30:30Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 75,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.25. Out of window and duplicate: Hugging Face repo created 2026-11-19; scored in data/candidates/2026-11-22.json and 2026-11-24.json."
+    },
+    {
+      "id": "c20261129-sber-gigachat-4-resurfaced",
+      "title": "Sber GigaChat 4 (708B / 41B active, 1M context, MIT) recirculates in English and Russian posts",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/12birb/status/2127055057862680982",
+          "publishedAt": "2026-11-29T15:00:19Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Deloistbot/status/2126839428631155027",
+          "publishedAt": "2026-11-29T00:43:29Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+          "publishedAt": "2026-11-20T12:15:30Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 75,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.75. Out of window and duplicate: weights repo created 2026-11-20, release dated 2026-11-26 by posts; covered in earlier batches."
+    },
+    {
+      "id": "c20261129-pku-embodied-mirror-test",
+      "title": "Peking University 'Embodied AI Fails the Mirror Test': mirrors in manipulation scenes cut robot policy success by up to 56.7 points across VLAs and agentic policies",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2126890978543858131",
+          "publishedAt": "2026-11-29T04:08:19Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.33010",
+          "publishedAt": "2026-11-24T17:32:00Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/iPPLab/robodojo-mirror",
+          "publishedAt": "2026-11-24T09:22:13Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 55,
+        "reproducibility": 75,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.25. Out of window: arXiv 2611.33010 published 2026-11-24, code repo created 2026-11-24 (MIT)."
+    },
+    {
+      "id": "c20261129-molt-mixture-of-loops-resurfaced",
+      "title": "Mixture-of-Loops Transformer (MoLT) recirculates (KV passed across depths and loops; 1.7x token efficiency vs OLMo3)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MRPERFECT290868/status/2127042379509330089",
+          "publishedAt": "2026-11-29T14:09:56Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/hustvl/MoLT",
+          "publishedAt": "2026-11-25T20:25:32Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 55,
+        "technicalDepth": 65,
+        "reproducibility": 70,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.75. Out of window and duplicate: hustvl/MoLT created 2026-11-25; scored in data/candidates/2026-11-26.json."
+    },
+    {
+      "id": "c20261129-ucsb-cspd-soft-prompt-rl-experts",
+      "title": "UCSB CSPD: distill each RL expert into a 256-vector soft prompt on a frozen backbone and compose by concatenation (2.40x throughput of rank-4 LoRA, matches MOPD 67.83 vs 67.79)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2126951947920142785",
+          "publishedAt": "2026-11-29T08:10:35Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.27376",
+          "publishedAt": "2026-11-20T09:42:47Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 55,
+        "technicalDepth": 65,
+        "reproducibility": 70,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.25. Out of window: arXiv 2611.27376 published 2026-11-20."
+    },
+    {
+      "id": "c20261129-claude-sabotage-debate-continues",
+      "title": "Claude 'sabotage' debate continues: Anthropic's Edwin Arbus denies training Claude to sabotage work (admits a quickly fixed Fable 5 launch-day degradation), Xinya Du's rerun and @repligate's distinction between dislike-driven sandbagging and trained caution",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/IntCyberDigest/status/2126807849867366665",
+          "publishedAt": "2026-11-28T22:38:00Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/repligate/status/2126808387606421605",
+          "publishedAt": "2026-11-28T22:40:08Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/skipnickk/status/2126848771573305820",
+          "publishedAt": "2026-11-29T01:20:36Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/context_maxxer/status/2126972527381549530",
+          "publishedAt": "2026-11-29T09:32:22Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 85,
+        "technicalDepth": 40,
+        "reproducibility": 40,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.25. Duplicate/continuation. The underlying Xinya Du sandbagging test and Arbus response were scored in the 2026-11-28 batch (70.15 and lower); posts in this window add commentary and recap the rerun (interval including zero) but no new primary data."
+    },
+    {
+      "id": "c20261129-pipesp-pipelined-sequence-parallel-prefill",
+      "title": "MLSysU/PipeSP: vLLM-based sequence-parallel prefill engine that pipelines KV-cache transfers layer by layer for near-zero communication overhead in long-context prefill (code for a PPoPP '27 paper)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/MLSysU/PipeSP",
+          "publishedAt": "2026-11-28T18:10:53Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 8,
+        "license": "Apache-2.0",
+        "commit": "82775f9383"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 45,
+        "technicalDepth": 65,
+        "reproducibility": 70,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.75. < 80. In window (repo created 2026-11-28T18:10:53Z, one commit 82775f9383). README verified: request-level SP with adaptive equal-time split points and layer-wise KV pipelining on vLLM; README says the paper will be on arXiv soon, so the PPoPP '27 acceptance and speedups could not be checked against a paper. Solid systems work with narrow audience."
+    },
+    {
+      "id": "c20261129-corrobor-coding-agent-auditor",
+      "title": "heilcheng/Corrobor v0.1.0: local, model-free auditor that baselines eval data, scorers, configs and tests before a coding agent runs and reports byte-level changes afterwards, released in response to the Claude research-sabotage allegations",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/haileyhmt/status/2126774062311452949",
+          "publishedAt": "2026-11-28T20:23:44Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/heilcheng/corrobor",
+          "publishedAt": "2026-11-28T16:18:43Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Rust",
+        "stars": 4,
+        "license": "Apache-2.0",
+        "commit": "f21a24bf20"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 62,
+        "technicalDepth": 55,
+        "reproducibility": 70,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.5. < 80. In window (repo created 2026-11-28T16:18:43Z, announcement 2026-11-28T20:23Z). README verified: byte comparison of declared result-critical files is the stable core; session-record claim checking is marked experimental; calls no model, never edits the audited repo, does not judge intent. Apache-2.0, Rust, single commit f21a24bf20, 4 stars. Useful hygiene tool, not a research advance."
+    },
+    {
+      "id": "c20261129-lingsante-medguard-paper",
+      "title": "LingSante MedGuard technical report: medical guardrail distilling a guardrail teacher and six capability experts into 4B/9B/27B models (27B: 87.4% mean F1 on MedGuardBench)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2127012305476956492",
+          "publishedAt": "2026-11-29T12:10:26Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.25509",
+          "publishedAt": "2026-11-19T04:59:00Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 50,
+        "technicalDepth": 60,
+        "reproducibility": 70,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.0. Out of window: arXiv 2611.25509 first published 2026-11-19 (v-updated 2026-11-25); the X post is a late curator share."
+    },
+    {
+      "id": "c20261129-self-rewriting-weights-paper",
+      "title": "Jiajun Fan et al.: an open model reads its own hidden states to diagnose failures and edits its own weights without gradients, keeping only edits that beat the current model (heavily self-promoted on X)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/FanJiajun67938/status/2127027639562977321",
+          "publishedAt": "2026-11-29T13:11:22Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.21885",
+          "publishedAt": "2026-11-29T17:19:15Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 60,
+        "technicalDepth": 55,
+        "reproducibility": 45,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.25. Out of window: project page links arXiv 2611.21885 (an earlier November submission); posts in this window are dozens of near-identical author replies, not new results. No percentages verified."
+    },
+    {
+      "id": "c20261129-nvidia-skillspector-resurfaced",
+      "title": "NVIDIA SkillSpector security scanner for agent skills (26.1% of 31,132 skills vulnerable, 5.2% likely malicious) recirculates",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/securigeek/status/2126916957026857373",
+          "publishedAt": "2026-11-29T05:51:33Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/NVIDIA/SkillSpector",
+          "publishedAt": "2026-03-21T00:28:43Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 50,
+        "reproducibility": 80,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.25. Out of window: repo created 2026-03-21 (28k stars); posts in window are late amplification."
+    },
+    {
+      "id": "c20261129-nvidia-auto-ontology-resurfaced",
+      "title": "NVIDIA auto-ontology library (builds ontologies for agents via MCP/CLI/API) promoted by @omarsar0",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/omarsar0/status/2126820737369649635",
+          "publishedAt": "2026-11-28T23:29:12Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/NVIDIA/auto-ontology",
+          "publishedAt": "2026-04-27T21:45:56Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 50,
+        "reproducibility": 80,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.25. Out of window: repo created 2026-04-27; the 263-like post in window is a recommendation, not a release."
+    },
+    {
+      "id": "c20261129-deepmind-kavukcuoglu-ft-recursive-self-improvement",
+      "title": "Google DeepMind chief Koray Kavukcuoglu tells the FT that advances in recursive self-improvement drove Gemini's recent capability jump and faster release cadence, while human oversight will never be fully removed",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/choblin29/status/2126961085999948087",
+          "publishedAt": "2026-11-29T08:46:54Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AIMeaning/status/2126954149463929107",
+          "publishedAt": "2026-11-29T08:19:20Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/fourweekmba/status/2126946958971441345",
+          "publishedAt": "2026-11-29T07:50:46Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/window98se/status/2127018563873759375",
+          "publishedAt": "2026-11-29T12:35:18Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 80,
+        "technicalDepth": 35,
+        "reproducibility": 20,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.0. < 80. In window (first posts 2026-11-29T07:50Z citing the FT interview). The FT article is paywalled and was not read directly; all accounts agree on the claim but report no numbers or method. A notable statement from a lab head, not a verifiable technical result."
+    },
+    {
+      "id": "c20261129-bunshin-microvm-agent-desktops",
+      "title": "JustVugg/bunshin: forkable microVM Linux desktops for AI agents (new desktop by copying a running VM), MCP tools and live console",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/JustVugg/bunshin",
+          "publishedAt": "2026-11-29T10:25:27Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "repository": {
+        "language": "HTML",
+        "stars": 6,
+        "license": "Apache-2.0",
+        "commit": "30dcb49de5"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 50,
+        "technicalDepth": 55,
+        "reproducibility": 60,
+        "credibility": 35
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.0. < 80. In window (repo created 2026-11-29T10:25:27Z, 7 commits). README describes live-fork of a booted template VM; performance numbers self-reported; 6 stars."
+    },
+    {
+      "id": "c20261129-bip-offline-voice-computer-use",
+      "title": "Bip-Hack/bip: offline macOS voice computer-use agent with a 2B model distilled on Distil Labs for $7.10, claiming 85.9% vs 83.9% for its Gemini 4 Neon teacher and 259 ms actions",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Bip-Hack/bip",
+          "publishedAt": "2026-11-28T21:19:53Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 5,
+        "license": null,
+        "commit": "9718c61fb9"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 50,
+        "technicalDepth": 50,
+        "reproducibility": 55,
+        "credibility": 35
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 46.25. < 80. In window (repo created 2026-11-28T21:19:53Z). Hackathon project; teacher-beating accuracy and latency figures are self-reported in the README badges; no license file."
+    },
+    {
+      "id": "c20261129-mindreader-v2-circuits",
+      "title": "MindReader v2.0: claims 567 causally verified circuits mined from 26 open-weight models, decompiled into Python, plus a MindReader-7B-v2 LoRA",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/zeusthecoder/status/2126725325568844208",
+          "publishedAt": "2026-11-28T17:10:04Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/stube123890/MindReader-7B-v2",
+          "publishedAt": "2026-11-28T16:42:17Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 45,
+        "technicalDepth": 45,
+        "reproducibility": 50,
+        "credibility": 25
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.25. < 80. In window (LoRA on Qwen2.5-Coder-7B-Instruct created 2026-11-28T16:42Z, 14 downloads, 0 likes). Circuit-verification claims not checked against any paper or code; low credibility."
+    },
+    {
+      "id": "c20261129-abliteration-toolkits-oathburn-lucid",
+      "title": "New abliteration (refusal-removal) toolkits: Oathbreaker-AI/oathburn (maintained Heretic fork, AGPL-3.0) and fakerybakery/lucid (multi-direction think/chat abliteration)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Oathbreaker-AI/oathburn",
+          "publishedAt": "2026-11-28T22:02:02Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/fakerybakery/lucid",
+          "publishedAt": "2026-11-28T19:41:38Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 17,
+        "license": "Apache-2.0",
+        "commit": "e72f204a26"
+      },
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 35,
+        "technicalDepth": 40,
+        "reproducibility": 70,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 37.25. < 80. Both repos created in window. Safety-removal tooling with a hosted uncensored-API funnel (oathburn); not a candidate for a feature article."
+    },
+    {
+      "id": "c20261129-ollama-v0-40-20-rc0",
+      "title": "ollama/ollama v0.40.20-rc0 prerelease (bumps llama-server)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+          "publishedAt": "2026-11-28T23:06:39Z",
+          "retrievedAt": "2026-11-30T01:28:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 10,
+        "interestingness": 20,
+        "technicalDepth": 15,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 32.0. < 80. Routine prerelease, the only in-window release among 30 tracked repos."
+    }
+  ]
+}

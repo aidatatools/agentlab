@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261129-001",
+  "date": "2026-11-29",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-11-29 (Asia/Taipei), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "No-publish decision (no eligible in-window candidate >= 80)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-11-29-20261130T0121+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 22,
+    "selectedCandidateId": null,
+    "selectionScore": null,
+    "rankingArtifact": "data/candidates/2026-11-29.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261129-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261129-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261129-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261129-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git checkout main, pull --ff-only (to efbed66, merge of PR #50), create branch daily/2026-11-29; tree clean at start; GitHub App key file present",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-11-29T17:21:45Z",
+      "finishedAt": "2026-11-29T17:21:45Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for window 2026-11-28T16:00Z..2026-11-29T16:00Z: X news search and full-archive post searches (lab accounts split into short from: lists, which returned 0 posts for OpenAI/Anthropic/DeepMind/Meta/Qwen/DeepSeek/Kimi/Zhipu/MiniMax/xAI in window; paper curators; release/paper keywords in English, Chinese and Russian/Sber terms; Claude sabotage, VP vs VNP and DeepMind RSI follow-ups); GitHub repo search created in window (7 queries; results dominated by spam 'for Windows 10/11' repos) and releases of 30 tracked repos (1 in window); Hugging Face org listings (0 new in window) and trending; arXiv export API (cs.AI/LG/CL/MA/RO, submittedDate window) returned 0 entries: newest indexed submission 2026-11-25T18:59:57Z, rss.arxiv.org cs.AI 0 items (Sunday after US Thanksgiving)",
+      "tool": "gh + python urllib + X tools",
+      "status": "success",
+      "startedAt": "2026-11-29T17:21:45Z",
+      "finishedAt": "2026-11-29T17:22:37Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify and date top candidates on primary sources: Hugging Face createdAt for Xing4.1-Preview (2026-11-25), AngelSlim DFly2 (2026-11-26), LingSante-3.1-flash (2026-11-19), RoboRSI-27B (2026-11-17), GigaChat4 (2026-11-20), AliceAI-Foundation (2026-09), Nemotron 3.5 Super VL/Bolt (2026-10), MindReader-7B-v2 (2026-11-28T16:42Z); arXiv abs dates for 2611.25509, 2611.27376, 2611.33010; repo READMEs, creation times and commits for heilcheng/corrobor, MLSysU/PipeSP, Bip-Hack/bip, JustVugg/bunshin, oathburn, lucid, nullmoth/daisy; VP != VNP release date (2026-11-23) and community audit repos; dedupe against earlier candidate files and articles",
+      "tool": "gh api, curl, X tools",
+      "status": "success",
+      "startedAt": "2026-11-29T17:22:37Z",
+      "finishedAt": "2026-11-29T17:26:14Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 22-candidate JSON; no article: no eligible in-window candidate reached 80 (best new in-window items PipeSP 55.75 and Corrobor 55.5; the 80.75 VP != VNP item is out of window and lacks independent verification)",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-11-29T17:28:08Z",
+      "finishedAt": "2026-11-29T17:28:13Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-11-29T17:29:54Z",
+      "finishedAt": "2026-11-29T17:29:57Z",
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token (in-memory URL), open PR and request chuangtc via requested_reviewers API",
+      "tool": "git + GitHub API",
+      "status": "not_run",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "passed",
+      "artifact": ".reports/2026-11-29/validate.log"
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "passed",
+      "artifact": ".reports/2026-11-29/unittest.log"
+    },
+    {
+      "name": "npm run check",
+      "status": "passed",
+      "artifact": ".reports/2026-11-29/astro-check.log"
+    },
+    {
+      "name": "npm run build",
+      "status": "passed",
+      "artifact": ".reports/2026-11-29/astro-build.log"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-11-29 from origin/main efbed66"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: haileyhmt 2126774062311452949, choblin29 2126961085999948087, IntCyberDigest 2126807849867366665, repligate 2126808387606421605, kongkongun 2126877837080551628, JaceYao10 2126843683094102342, HuggingPapers 2127012305476956492 / 2126951947920142785 / 2126890978543858131, FanJiajun67938 2127027639562977321, btibor91 2127068194506703153, zeusthecoder 2126725325568844208"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "GitHub search/repositories created:2026-11-28T16:00:00Z..2026-11-29T16:00:00Z (7 queries) and releases of 30 tracked repos (.reports/2026-11-29/gh_new_repos.json, gh_releases_window.txt)"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query search_query=(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.RO) AND submittedDate:[202611281600 TO 202611291600] -> 0 entries; newest cs.AI submission indexed 2026-11-25T18:59:57Z; https://rss.arxiv.org/rss/cs.AI 0 items (.reports/2026-11-29/arxiv.xml, arxiv_entries.json, verify1.txt)"
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://github.com/heilcheng/corrobor; https://github.com/MLSysU/PipeSP; https://huggingface.co/XingChen-AGI/Xing4.1-Preview; https://huggingface.co/AngelSlim/Hy4-flash-DFly2-B6; https://arxiv.org/abs/2611.25509; https://arxiv.org/abs/2611.27376; https://arxiv.org/abs/2611.33010; https://github.com/nousentllc/VP-VNP-Review (.reports/2026-11-29/verify1.txt .. verify4.txt)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-11-29.json"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-11-29/tests.json"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "pending"
+    }
+  ],
+  "outcome": {
+    "articleId": null,
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "22 candidates with original URLs and timestamps (X 17, GitHub 5; Hugging Face 0 new in window; arXiv 0 in window)",
+      "Dated every resurfaced release (Xing4.1, DFly2, LingSante, RoboRSI, GigaChat 4, Nemotron, three HuggingPapers shares) against Hugging Face, GitHub and arXiv timestamps and kept them out of this window",
+      "Read Corrobor, PipeSP, Bip and bunshin READMEs instead of relying on post summaries"
+    ],
+    "failures": [
+      "No eligible in-window candidate reached 80 (best new in-window item 55.75)",
+      "arXiv contributed 0 in-window items (newest indexed submission 2026-11-25)",
+      "FT interview with Koray Kavukcuoglu not read directly (paywall); GPT-Live-1.1, DeepCrossAttention and Kimi research credits seen only in roundups and not traced to primary posts"
+    ],
+    "lessonsLearned": [
+      "Lab-account from: searches can return 0 posts on a holiday weekend; confirm with a wider time range before assuming the tool failed",
+      "Most viral posts on a quiet Sunday are re-amplifications; Hugging Face createdAt and arXiv published dates resolve them quickly",
+      "The Anthropic VP != VNP paper (2026-11-23) never appeared as its own candidate; weekly recaps help catch such misses"
+    ],
+    "nextActions": [
+      "chuangtc review on DEV then merge",
+      "Jason to decide whether the missed Anthropic VP != VNP item (80.75, unverified by humans) merits any follow-up once independent review appears"
+    ]
+  }
+}
