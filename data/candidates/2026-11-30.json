@@ -1,0 +1,763 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261130-vp-vnp-review-status",
+      "title": "Follow-up: Anthropic and OpenAI 'VP != VNP over every field' Lean proofs (released 2026-11-23) still have no independent human mathematician review",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/readcertainai/status/2127394321091702893",
+          "publishedAt": "2026-11-30T13:28:25Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/jayverma_ai/status/2127371509694083340",
+          "publishedAt": "2026-11-30T11:57:47Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/GlobalFeedAI/status/2127111863515185295",
+          "publishedAt": "2026-11-29T18:46:02Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 90,
+        "interestingness": 90,
+        "technicalDepth": 85,
+        "reproducibility": 60,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 79.5. Out of window (released 2026-11-23; scored 80.75 in data/candidates/2026-11-29.json) and still unverified by humans: posts in this window restate Anthropic's README that the paper and Lean proof were AI-written and no human mathematician has checked them. Per Jason's 2026-11-30 decision, the backfill article waits for independent human review; none found in this window."
+    },
+    {
+      "id": "c20261130-mistral-clipstral-multimodal-embed",
+      "title": "Mistral Multimodal Embed ('Clipstral'): 1.24B open-weight (Apache-2.0) encoder embedding images, videos and multilingual text of any length into one space; Mistral reports the best image and video retrieval among open-weight models up to 4B across 37 benchmarks",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2127405079850271079",
+          "publishedAt": "2026-11-30T14:11:10Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "publishedAt": "2026-11-30T12:00:18Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "publishedAt": "2026-11-30T13:59:18Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/testingcatalog/status/2127419703127642136",
+          "publishedAt": "2026-11-30T15:09:17Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 75,
+        "technicalDepth": 75,
+        "reproducibility": 90,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 75.25. < 80. In window (blog datePublished 2026-11-30T12:00:18Z, X announcement 14:11Z). Verified on primary sources: blog states weights, inference code and tech report on Hugging Face under Apache 2.0; HF repo mistralai/Mistral-Multimodal-Embed-1B is public and ungated with license apache-2.0 (repo created 2026-11-18, last modified 2026-11-30T13:59Z). Blog charts: image retrieval mean 80.2 vs 77.5 Qwen3-VL-Emb-2B; video retrieval 64.0 vs 61.9; video classification 57.0 vs 57.8 for task-tuned Qwen3-VL-Emb-2B. All results are vendor-run under Mistral's own unified protocol; no independent replication yet. Strong, reproducible release, but an incremental advance in a crowded embedding class rather than a breakthrough."
+    },
+    {
+      "id": "c20261130-bret-taylor-truss-language",
+      "title": "Bret Taylor open-sources Truss, a programming language for agent-written software that trades authoring convenience for formal verification of correctness and performance",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/finiteloop/truss",
+          "publishedAt": "2026-11-30T05:06:40Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/btaylor/status/2127403713572806907",
+          "publishedAt": "2026-11-30T14:05:45Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Rust",
+        "stars": 109,
+        "license": "Apache-2.0",
+        "commit": "c27fce4136"
+      },
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 85,
+        "technicalDepth": 70,
+        "reproducibility": 80,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.75. < 80. In window (repo created 2026-11-30T05:06:40Z, first commit c27fce4136 at 05:08Z, announcement 14:05Z). README verified: design premise is optimizing for human verification and correctness over authoring ease, formally verifying behaviours beyond memory safety; Apache-2.0. Author describes it as a Thanksgiving personal project; no benchmarks or user studies yet, so impact is speculative."
+    },
+    {
+      "id": "c20261130-basersi-resurfaces",
+      "title": "BaseRSI: a base Qwen3.8-27B VLM evolves its own harness and writes the harness gains into its weights with training-free edits (+11.7 in-distribution, +6.1 held-out on ten visual reasoning benchmarks); #1 on Hugging Face daily papers",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2127253518968897744",
+          "publishedAt": "2026-11-30T04:08:56Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/IshanJX/status/2127325124458406210",
+          "publishedAt": "2026-11-30T08:53:28Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.24578",
+          "publishedAt": "2026-11-18T15:10:11Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/beita6969/BaseRSI",
+          "publishedAt": "2026-11-18T09:23:30Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 80,
+        "technicalDepth": 70,
+        "reproducibility": 65,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.25. < 80 and out of window: arXiv 2611.24578v1 published 2026-11-18T15:10Z and repo created 2026-11-18; posts here are re-amplification. Gains are author-reported; one reader notes a config change (16 to 8) that the paper's own table shows matters."
+    },
+    {
+      "id": "c20261130-tensorlean-recirculates",
+      "title": "TensorLean (Columbia and CertiK): formal verification of compiled GPU kernels, 83 of 149 production kernel instances proven correct and silent bugs found",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/cutetoxicguy/status/2127107830427918473",
+          "publishedAt": "2026-11-29T18:30:01Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 70,
+        "technicalDepth": 75,
+        "reproducibility": 60,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.0. < 80. Duplicate: TensorLean was scored in data/candidates/2026-11-21.json; this in-window post is a recap."
+    },
+    {
+      "id": "c20261130-anthropic-lattice-cryptanalysis-rumor",
+      "title": "Reports that Anthropic will publish a significant Claude-found lattice cryptanalysis result (title hash reportedly matching 'Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings'); Reuters says an announcement on post-quantum security is coming",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/BitcoinNewsCom/status/2127151844375871578",
+          "publishedAt": "2026-11-29T21:24:54Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/kaepora/status/2127356379153211694",
+          "publishedAt": "2026-11-30T10:57:39Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/kimmonismus/status/2127407449070002565",
+          "publishedAt": "2026-11-30T14:20:35Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AndrewCurran_/status/2127419931247702194",
+          "publishedAt": "2026-11-30T15:10:11Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 90,
+        "interestingness": 95,
+        "technicalDepth": 40,
+        "reproducibility": 10,
+        "credibility": 35
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.75. Unverified in window. No paper, Anthropic post or other primary source was public before 2026-11-30T16:00Z: @AnthropicAI posted nothing in window; Nadim Kobeissi says he has a copy and it is significant but will not share details; the title comes only from matching hashes posted by third parties. Must be re-evaluated from the primary paper once it is published (expected in the next window)."
+    },
+    {
+      "id": "c20261130-nvidia-sana-video-2-5",
+      "title": "NVIDIA SANA-Video 2.5: hybrid linear attention scaled for efficient joint audio-video generation",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/_akhaliq/status/2127325016010400189",
+          "publishedAt": "2026-11-30T08:53:02Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.37711",
+          "publishedAt": "2026-11-27T16:31:37Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 70,
+        "reproducibility": 60,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.25. < 80 and out of window (arXiv 2611.37711v1 published 2026-11-27T16:31Z)."
+    },
+    {
+      "id": "c20261130-meta-memrsi",
+      "title": "MemRSI (Meta and colleagues): memory agents that improve how they learn to manage memory via recursive policy-harness evolution",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/omarsar0/status/2127411837423751468",
+          "publishedAt": "2026-11-30T14:38:02Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.36706",
+          "publishedAt": "2026-11-26T22:43:57Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 70,
+        "technicalDepth": 65,
+        "reproducibility": 50,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.0. < 80 and out of window (arXiv 2611.36706v1 published 2026-11-26T22:43Z)."
+    },
+    {
+      "id": "c20261130-maxgrev-muse-spark-kernels",
+      "title": "maxgrev Muse Spark Open Kernel Challenge write-up: 3.23x faster serving of Meta's Muse-Spark-Open-816B-A42B-NVFP4 on 8xH200 with custom Hopper kernels built by an autonomous multi-agent coding rig for about $575 of GPUs",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/maxgrev/muse-spark-open-kernel-challenge-2026",
+          "publishedAt": "2026-11-30T07:33:22Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 9,
+        "license": "Apache-2.0",
+        "commit": "41fa97ad8a"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 65,
+        "technicalDepth": 75,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.25. < 80. In window (repo created 2026-11-30T07:33Z); README verified; Top-30-of-356 ranking and speedups are self-reported."
+    },
+    {
+      "id": "c20261130-malspark-gguf-malware-writeup",
+      "title": "Malspark write-up: Root0ne's static scan of 3,273,389 public Hugging Face repos found 5 GGUF models with hidden Windows malware (2,428 downloads), two later swapping chat templates to instruct users or agents to run it",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/hackerlogs/status/2127145062240792832",
+          "publishedAt": "2026-11-29T20:57:57Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/eltc9584/status/2127218554311500210",
+          "publishedAt": "2026-11-30T01:49:59Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/santhosh_patell/status/2127230972513169491",
+          "publishedAt": "2026-11-30T02:39:20Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 75,
+        "technicalDepth": 60,
+        "reproducibility": 60,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.75. < 80. Continuation: the scan ran 2026-11-26 and Root0ne/gguf-radar was scored in data/candidates/2026-11-28.json; posts in window summarize the write-up; repos reportedly removed from HF from 2026-11-28."
+    },
+    {
+      "id": "c20261130-horizon-eponax",
+      "title": "Horizon Robotics EponaX world-action model for driving (92.5 PDMS on NAVSIM, 240 km real driving at 10 Hz, author-reported)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2127314420745531546",
+          "publishedAt": "2026-11-30T08:10:56Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.35081",
+          "publishedAt": "2026-11-25T18:58:02Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 70,
+        "reproducibility": 50,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.25. < 80 and out of window (arXiv 2611.35081v1 published 2026-11-25T18:58Z); top HF daily paper by upvotes."
+    },
+    {
+      "id": "c20261130-hustvl-transharness",
+      "title": "hustvl/TransHarness: code for 'From Benchmark Overfitting to Transferable Harness Evolution'",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/hustvl/TransHarness",
+          "publishedAt": "2026-11-30T07:34:04Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 6,
+        "license": "MIT",
+        "commit": "d64eda76db"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 60,
+        "technicalDepth": 60,
+        "reproducibility": 65,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.75. < 80. Repo created in window (2026-11-30T07:34Z) but the paper (arXiv 2611.33757) predates the window by its ID sequence; MIT."
+    },
+    {
+      "id": "c20261130-maco-rl",
+      "title": "Maco-RL: scaling agent capabilities with mixed-task reinforcement learning (CASIA and partners)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/LiberCoders/Maco-RL",
+          "publishedAt": "2026-11-30T02:04:44Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.34703",
+          "publishedAt": "2026-11-26T00:00:00Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "repository": {
+        "language": null,
+        "stars": 13,
+        "license": null,
+        "commit": "19ec5d1422"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 60,
+        "technicalDepth": 65,
+        "reproducibility": 55,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.25. < 80. Repo created in window (2026-11-30T02:04Z) but the paper is listed on HF daily papers as published 2026-11-26; no license file."
+    },
+    {
+      "id": "c20261130-fudan-objev",
+      "title": "FudanCVL/Objev: unified object-centric decision model for robotics with model and benchmark on Hugging Face",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/FudanCVL/Objev",
+          "publishedAt": "2026-11-30T09:33:41Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 5,
+        "license": "Apache-2.0",
+        "commit": "cd2016087b"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 55,
+        "technicalDepth": 60,
+        "reproducibility": 65,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.5. < 80. In window (repo created 2026-11-30T09:33Z); README verified; Apache-2.0; results author-reported."
+    },
+    {
+      "id": "c20261130-qwen-audio-3-1-live",
+      "title": "Alibaba Qwen announces Qwen-Audio-3.1-Live, a full-duplex real-time speech model with interleaved dual-stream architecture, barge-in correction and tool calls during speech",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+          "publishedAt": "2026-11-30T09:35:19Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Alacritic_Super/status/2127369045653836265",
+          "publishedAt": "2026-11-30T11:47:59Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Jinchuanshuo/status/2127236183336030236",
+          "publishedAt": "2026-11-30T03:00:02Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 70,
+        "technicalDepth": 50,
+        "reproducibility": 30,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.5. < 80. Official post in window (09:35Z), but no new Qwen Hugging Face repo (newest Qwen model repo is from 2026-10-09), no paper and no independent evaluation; a Chinese post says the model entered Qwen's model update log on 2026-11-23. Qwen-Audio-3.1 itself was scored in data/candidates/2026-11-26.json."
+    },
+    {
+      "id": "c20261130-modelsieve-scanner",
+      "title": "redveil-industry/modelsieve: static security scanner for GGUF, Hugging Face and MLX model artifacts (chat-template SSTI, prompt injection, parser attacks, pickle hooks)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/redveil-industry/modelsieve",
+          "publishedAt": "2026-11-30T03:35:38Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 6,
+        "license": "MIT",
+        "commit": "0a7c1e6173"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 60,
+        "technicalDepth": 50,
+        "reproducibility": 75,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.75. < 80. In window (repo created 2026-11-30T03:35Z), MIT, on PyPI; timely given the Malspark GGUF malware report but an engineering tool."
+    },
+    {
+      "id": "c20261130-inclusionai-zwz2-27b-qwen3-8",
+      "title": "inclusionAI ZwZ2-27B-Qwen3.8: Zooming-without-Zooming-v2 visual reasoning model rebased on Qwen3.8-27B (GRPO on ~20K verified multi-region questions)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8",
+          "publishedAt": "2026-11-30T08:35:18Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 50,
+        "technicalDepth": 55,
+        "reproducibility": 75,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.25. < 80. In window (HF repo created 2026-11-30T08:35Z); model card verified; same recipe as the October ZwZ2 paper (arXiv 2610.37037), only a new base model."
+    },
+    {
+      "id": "c20261130-dario-pace-the-frontier-part-2",
+      "title": "Dario Amodei publishes 'We Must Pace the Frontier, Part 2': five principles for AI legislation incl. a speed limit on recursive self-improvement; says Anthropic delayed pretraining of its next model by at least six weeks",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+          "publishedAt": "2026-11-30T13:34:21Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AndrewCurran_/status/2127404884559646867",
+          "publishedAt": "2026-11-30T14:10:24Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/kimmonismus/status/2127397342219219058",
+          "publishedAt": "2026-11-30T13:40:26Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 85,
+        "technicalDepth": 30,
+        "reproducibility": 20,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 50.75. < 80. In window (2026-11-30T13:34Z). Primary post from the author; a policy essay, not a technical result."
+    },
+    {
+      "id": "c20261130-loop-transformer-qwen3-0-6b",
+      "title": "SumoLifter/Loop-Transformer: depth-recurrent Qwen3-0.6B re-running 14 middle layers with 1,025 trainable gate parameters (992 to 1,050 of 1,869 math problems)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/SumoLifter/Loop-Transformer",
+          "publishedAt": "2026-11-30T14:03:46Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 3,
+        "license": "MIT",
+        "commit": "08b7b9d631"
+      },
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 50,
+        "reproducibility": 75,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 50.5. < 80. In window (repo created 2026-11-30T14:03Z); README verified; small-scale single-author experiment."
+    },
+    {
+      "id": "c20261130-claude-backdoors-safety-guards-claim",
+      "title": "Viral claim that researchers showed Claude agents can backdoor open-source vision safety-guard models by editing weights directly, for under $30",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/fanofaliens/status/2127289926039560492",
+          "publishedAt": "2026-11-30T06:33:36Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 75,
+        "technicalDepth": 40,
+        "reproducibility": 20,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 50.25. < 80. Seen only in a secondary post with a shortened link; the primary paper was not traced or read in this run, so the claim is unverified."
+    },
+    {
+      "id": "c20261130-egoist-oi-coding-agent",
+      "title": "egoist/oi: coding agent in one native Zig binary that works with any model, reviews risky actions before they run and can rewind any change",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/egoist/oi",
+          "publishedAt": "2026-11-29T17:20:04Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Zig",
+        "stars": 62,
+        "license": "MIT",
+        "commit": "0a4fd05d39"
+      },
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 50,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 50.25. < 80. In window (repo created 2026-11-29T17:20Z); README verified; MIT; a well-built tool, not a research advance."
+    },
+    {
+      "id": "c20261130-tencent-hy3d-3-6",
+      "title": "Tencent Hunyuan releases Hy3D 3.6 native 3D generation model (cleaner high-poly geometry, finer PBR materials) on Tencent Cloud API",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/TencentHunyuan/status/2127372074914304391",
+          "publishedAt": "2026-11-30T12:00:01Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/TencentHunyuan/status/2127381848011731395",
+          "publishedAt": "2026-11-30T12:38:52Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 60,
+        "technicalDepth": 40,
+        "reproducibility": 20,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.0. < 80. Official post in window; available only through Tencent Cloud TokenHub API and Tencent products, with no weights (no new tencent Hugging Face repo) or technical report."
+    },
+    {
+      "id": "c20261130-unsloth-memory-personalization",
+      "title": "Unsloth v0.1.926-beta 'Memory + Personalization' release (memory controls, better MoE offloading for Inkling-2 on <16GB GPUs)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta",
+          "publishedAt": "2026-11-30T14:57:29Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 50,
+        "technicalDepth": 35,
+        "reproducibility": 80,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.0. < 80. In-window product release; release notes verified."
+    },
+    {
+      "id": "c20261130-stepfun-step5-hungerg-teaser",
+      "title": "StepFun confirms stealth OpenCode model 'HungerG' is an early build of Step 5 and teases 'Step 5 is coming'; leaked Artificial Analysis listing reportedly showed Step 5 at 40",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/StepFun_ai/status/2127248892739948792",
+          "publishedAt": "2026-11-30T03:50:33Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/StepFun_ai/status/2127332321766617507",
+          "publishedAt": "2026-11-30T09:22:04Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/dummerspast39/status/2127315939179778400",
+          "publishedAt": "2026-11-30T08:16:58Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/aitrackerbot/status/2127386045264126215",
+          "publishedAt": "2026-11-30T12:55:32Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 70,
+        "technicalDepth": 20,
+        "reproducibility": 10,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 43.5. < 80. In window, but only a teaser: no weights, paper or benchmarks were published before 2026-11-30T16:00Z (newest stepfun-ai Hugging Face repo is Step-5-Preview-NVFP4 from 2026-10-14); the Artificial Analysis score is a deleted-page leak. Re-evaluate on actual release."
+    },
+    {
+      "id": "c20261130-openhands-v1-47-0",
+      "title": "OpenHands v1.47.0 release (mobile drawer, corrupted-conversation isolation, DNS-rebinding/CSWSH guard for loopback servers)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0",
+          "publishedAt": "2026-11-29T21:48:06Z",
+          "retrievedAt": "2026-12-01T01:27:40+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 40,
+        "technicalDepth": 30,
+        "reproducibility": 80,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.5. < 80. In-window routine release; release notes verified."
+    }
+  ]
+}

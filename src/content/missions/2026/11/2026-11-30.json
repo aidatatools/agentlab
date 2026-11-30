@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261130-001",
+  "date": "2026-11-30",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-11-30 (Asia/Taipei), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "No-publish decision (no eligible in-window candidate >= 80)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-11-30-20261201T0120+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 25,
+    "selectedCandidateId": null,
+    "selectionScore": null,
+    "rankingArtifact": "data/candidates/2026-11-30.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261130-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261130-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261130-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261130-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git checkout main, pull --ff-only (to cc68c2b, merge of PR #51), create branch daily/2026-11-30; tree clean at start; GitHub App key file present",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-11-30T17:20:32Z",
+      "finishedAt": "2026-11-30T17:20:32Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for window 2026-11-29T16:00Z..2026-11-30T16:00Z: X news search and full-archive post searches (lab accounts in short from: lists; paper curators; release/paper/SOTA keywords; StepFun Step 5, Anthropic lattice cryptanalysis, BaseRSI, Clipstral, Truss, Malspark, VP != VNP and Dario essay follow-ups); GitHub repo search created in window (7 queries; 'all' results dominated by spam 'Windows 10/11' repos) and releases of 30 tracked repos (5 in window); Hugging Face org listings (2 new in window, both inclusionAI ZwZ2) and trending; arXiv export API (cs.AI/LG/CL/MA/RO, submittedDate window) returned 0 entries: newest indexed cs.AI submission 2026-11-27T18:59:57Z (rss.arxiv.org cs.AI had 656 items, all from earlier submission days)",
+      "tool": "gh + python urllib + X tools",
+      "status": "success",
+      "startedAt": "2026-11-30T17:20:32Z",
+      "finishedAt": "2026-11-30T17:21:20Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify and date top candidates on primary sources: Mistral blog JSON-LD datePublished and HF repo metadata/license for Mistral-Multimodal-Embed-1B; finiteloop/truss README, creation time and first commit; arXiv published dates for 2611.24578 (BaseRSI), 2611.36706 (MemRSI), 2611.37711 (SANA-Video 2.5), 2611.35081 (EponaX); HF daily papers; HF org listings for Qwen, tencent, stepfun-ai; READMEs and creation times of oi, muse-spark kernels, TransHarness, Maco-RL, Objev, Loop-Transformer, modelsieve; release notes for OpenHands v1.47.0 and Unsloth v0.1.926-beta; @AnthropicAI timeline for a lattice paper (none in window); dedupe against earlier candidate files",
+      "tool": "gh api, curl, X tools",
+      "status": "success",
+      "startedAt": "2026-11-30T17:21:20Z",
+      "finishedAt": "2026-11-30T17:24:12Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 25-candidate JSON; no article: no eligible in-window candidate reached 80 (best in-window Mistral Clipstral 75.25 and Truss 72.75; VP != VNP follow-up 79.5 is out of window and still lacks human review; Anthropic lattice result unpublished in window)",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-11-30T17:27:40Z",
+      "finishedAt": "2026-11-30T17:27:53Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-11-30T17:28:16Z",
+      "finishedAt": "2026-11-30T17:28:18Z",
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token (in-memory URL), open PR and request chuangtc via requested_reviewers API",
+      "tool": "git + GitHub API",
+      "status": "not_run",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "passed",
+      "artifact": ".reports/2026-11-30/validate.log"
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "passed",
+      "artifact": ".reports/2026-11-30/unittest.log"
+    },
+    {
+      "name": "npm run check",
+      "status": "passed",
+      "artifact": ".reports/2026-11-30/astro-check.log"
+    },
+    {
+      "name": "npm run build",
+      "status": "passed",
+      "artifact": ".reports/2026-11-30/astro-build.log"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-11-30 from origin/main cc68c2b"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: MistralAI 2127405079850271079, btaylor 2127403713572806907, kaepora 2127356379153211694, kimmonismus 2127407449070002565, DarioAmodei 2127395811915145423, StepFun_ai 2127248892739948792, Alibaba_Qwen 2127335657353969688, TencentHunyuan 2127381848011731395, HuggingPapers 2127253518968897744, hackerlogs 2127145062240792832, readcertainai 2127394321091702893"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "GitHub search/repositories created:2026-11-29T16:00:00Z..2026-11-30T16:00:00Z (7 queries) and releases of 30 tracked repos (.reports/2026-11-30/gh_new_repos.json, gh_releases_window.txt)"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query search_query=(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.RO) AND submittedDate:[202611291600 TO 202611301600] -> 0 entries; newest cs.AI submission indexed 2026-11-27T18:59:57Z (.reports/2026-11-30/arxiv.xml, arxiv_entries.json)"
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://mistral.ai/news/mistral-multimodal-embed/; https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B; https://github.com/finiteloop/truss; https://arxiv.org/abs/2611.24578; https://arxiv.org/abs/2611.36706; https://arxiv.org/abs/2611.37711; https://arxiv.org/abs/2611.35081; https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8 (.reports/2026-11-30/verify1.txt .. verify3.txt)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-11-30.json"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-11-30/tests.json"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "pending"
+    }
+  ],
+  "outcome": {
+    "articleId": null,
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "25 candidates with original URLs and timestamps (X 14, GitHub 10, Hugging Face 1; arXiv 0 in window)",
+      "Dated Clipstral from Mistral's blog datePublished rather than the older HF repo creation date",
+      "Checked @AnthropicAI directly and kept the unpublished lattice cryptanalysis result as an unverified rumor"
+    ],
+    "failures": [
+      "No eligible in-window candidate reached 80 (best in-window 75.25)",
+      "arXiv contributed 0 in-window items (newest indexed submission 2026-11-27)",
+      "Primary paper behind the 'Claude backdoors safety guards' post was not traced"
+    ],
+    "lessonsLearned": [
+      "A Hugging Face repo can be created privately weeks before release; use the official post or blog date for the window",
+      "Rumored results announced as 'incoming' near the window end belong to the next window once the primary source appears"
+    ],
+    "nextActions": [
+      "chuangtc review on DEV then merge",
+      "Next run: evaluate Anthropic's lattice cryptanalysis paper and StepFun Step 5 from primary sources if published",
+      "VP != VNP backfill still waits for independent human review"
+    ]
+  }
+}
