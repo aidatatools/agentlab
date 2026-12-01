@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261201-001",
+  "date": "2026-12-01",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-12-01 (Asia/Taipei), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Article (status published) for the selected candidate",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-01-20261202T0117+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 26,
+    "selectedCandidateId": "c20261201-anthropic-lattice-cryptanalysis-papers",
+    "selectionScore": 90.25,
+    "rankingArtifact": "data/candidates/2026-12-01.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261201-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261201-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261201-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261201-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261201-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-img-20261201-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git checkout main, pull --ff-only (main at cc68c2b, merge of PR #51; PR #52 not yet merged), create branch daily/2026-12-01; tree clean at start; GitHub App key file present",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-01T17:18:19Z",
+      "finishedAt": "2026-12-01T17:18:19Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for window 2026-11-30T16:00Z..2026-12-01T16:00Z: X full-archive searches (lab accounts, people, paper/release keywords, Anthropic lattice, StepFun Step 5, VP != VNP follow-ups) and X news search; GitHub repo search created in window (7 queries; 'all' dominated by spam download repos) and releases of 30 tracked repos (22 in window, mostly prereleases); Hugging Face org listings (5 new repos) and trending; arXiv export API (cs.AI/LG/CL/MA/RO, submittedDate window) returned 127 entries, all submitted 2026-11-30 16:04Z-18:59Z (newest indexed)",
+      "tool": "gh + python urllib + X tools",
+      "status": "success",
+      "startedAt": "2026-12-01T17:18:19Z",
+      "finishedAt": "2026-12-01T17:19:14Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify top candidates on primary sources: anthropics/formal-math commit history (44431b0b29 pushed 2026-11-30T20:54:18Z), lattices/README.md, paper 1 abstract, CIRG statement, Nature news, @AnthropicAI post; arXiv 2611.32334 v1 date (2026-11-24T10:20Z) and Google Research publication page for Hadwiger; HF metadata/model cards; GitHub repo creation times; arXiv abstracts of 9 papers",
+      "tool": "gh + python urllib + web fetch + X tools",
+      "status": "success",
+      "startedAt": "2026-12-01T17:18:19Z",
+      "finishedAt": "2026-12-01T17:22:26Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 26-candidate JSON, original SVG cover and the Traditional Chinese article (status published) for the selected Anthropic lattice papers (90.25); Google Hadwiger 3D (86.5) rejected as out of window (arXiv v1 2026-11-24) and flagged as missed",
+      "tool": "python + shell on minim4",
+      "status": "success",
+      "startedAt": "2026-12-01T17:24:08Z",
+      "finishedAt": "2026-12-01T17:25:15Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-01T17:25:52Z",
+      "finishedAt": "2026-12-01T17:25:55Z",
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token (in-memory URL), open PR and request chuangtc via requested_reviewers API",
+      "tool": "git + GitHub API",
+      "status": "success",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "passed",
+      "artifact": ".reports/2026-12-01/validate.log"
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "passed",
+      "artifact": ".reports/2026-12-01/unittest.log"
+    },
+    {
+      "name": "npm run check",
+      "status": "passed",
+      "artifact": ".reports/2026-12-01/astro-check.log"
+    },
+    {
+      "name": "npm run build",
+      "status": "passed",
+      "artifact": ".reports/2026-12-01/astro-build.log"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-12-01 from origin/main cc68c2b"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: AnthropicAI 2127538548119339339, drakefjustin 2127538864520671319, GoogleResearch 2127502796509651115, StepFun_ai 2127593712020799889, ArtificialAnlys 2127585270392598919, allen_ai 2127440274473292054, nvidia 2127727212296380862, ChowdhuryNeil 2127501134801834172, laurensdp 2127403163921899857, rohanpaul_ai 2127494653402591293, aanchalmalhotre 2127607819587166465"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "GitHub search/repositories created:2026-11-30T16:00:00Z..2026-12-01T16:00:00Z (7 queries) and releases of 30 tracked repos (.reports/2026-12-01/gh_new_repos.json, gh_releases_window.txt); gh api repos/anthropics/formal-math commits?path=lattices and contents/lattices/README.md"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query search_query=(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.RO) AND submittedDate:[202611301600 TO 202612011600] -> 127 entries (.reports/2026-12-01/arxiv.xml, arxiv_entries.json); id_list=2611.32334 for Hadwiger v1 date"
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://github.com/anthropics/formal-math/tree/main/lattices; https://cirg.org/statements/1/; https://www.nature.com/articles/d41586-026-03913-3; https://arxiv.org/abs/2611.32334; https://research.google/pubs/hadwigers-covering-conjecture-in-three-dimensions/; https://huggingface.co/inclusionAI/SingVL_S1_27B (.reports/2026-12-01/verify1.txt)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-01.json"
+    },
+    {
+      "id": "ev-article",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/anthropic-claude-lattice-cryptanalysis-module-lwe.md"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-12-01/tests.json"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "https://github.com/aidatatools/agentlab/pull/53"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261201-001",
+    "githubCommit": "70328a1",
+    "githubPullRequest": "https://github.com/aidatatools/agentlab/pull/53",
+    "deploymentUrl": null,
+    "publicationStatus": "in_review"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "26 candidates with original URLs and timestamps (arXiv 9, X 8, GitHub 6, Hugging Face 3)",
+      "Dated the Anthropic lattice release from the GitHub commit and official X post instead of earlier rumors",
+      "Checked Hadwiger's arXiv v1 date before treating Google's in-window post as new"
+    ],
+    "failures": [
+      "Google Hadwiger 3D (86.5) was public on arXiv since 2026-11-24 and was missed by earlier runs",
+      "AgentLab did not build the Lean project (over an hour on 12 cores)",
+      "Transluce introspective-oversight paper was not traced to a primary source"
+    ],
+    "lessonsLearned": [
+      "A lab announcement can trail the arXiv v1 by days; check v1 dates for every math result",
+      "Independent expert statements (CIRG, Nature quotes) are the credibility signal for AI-found results without peer review"
+    ],
+    "nextActions": [
+      "chuangtc review on DEV then merge",
+      "Jason to decide on backfilling Google Hadwiger 3D",
+      "Watch for peer review or improvements of the lattice attack; VP != VNP backfill still waits for independent human review"
+    ]
+  }
+}
