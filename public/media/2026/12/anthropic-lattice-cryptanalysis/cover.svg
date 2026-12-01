@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Module lattices and a galactic quantum algorithm, illustrative</title>
+  <desc id="d">Abstract illustration: a blue lattice of points with a red path for a quantum algorithm, a scale reading n to the O(log n), and green check marks for Lean checks. Not an official Anthropic image.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1020"/><stop offset="100%" stop-color="#1b2140"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="#4f6aa8">
+    <circle cx="90" cy="130" r="6"/>
+    <circle cx="152" cy="130" r="6"/>
+    <circle cx="214" cy="130" r="6"/>
+    <circle cx="276" cy="130" r="6"/>
+    <circle cx="338" cy="130" r="6"/>
+    <circle cx="400" cy="130" r="6"/>
+    <circle cx="462" cy="130" r="6"/>
+    <circle cx="524" cy="130" r="6"/>
+    <circle cx="586" cy="130" r="6"/>
+    <circle cx="108" cy="188" r="6"/>
+    <circle cx="170" cy="188" r="6"/>
+    <circle cx="232" cy="188" r="6"/>
+    <circle cx="294" cy="188" r="6"/>
+    <circle cx="356" cy="188" r="6"/>
+    <circle cx="418" cy="188" r="6"/>
+    <circle cx="480" cy="188" r="6"/>
+    <circle cx="542" cy="188" r="6"/>
+    <circle cx="604" cy="188" r="6"/>
+    <circle cx="126" cy="246" r="6"/>
+    <circle cx="188" cy="246" r="6"/>
+    <circle cx="250" cy="246" r="6"/>
+    <circle cx="312" cy="246" r="6"/>
+    <circle cx="374" cy="246" r="6"/>
+    <circle cx="436" cy="246" r="6"/>
+    <circle cx="498" cy="246" r="6"/>
+    <circle cx="560" cy="246" r="6"/>
+    <circle cx="622" cy="246" r="6"/>
+    <circle cx="144" cy="304" r="6"/>
+    <circle cx="206" cy="304" r="6"/>
+    <circle cx="268" cy="304" r="6"/>
+    <circle cx="330" cy="304" r="6"/>
+    <circle cx="392" cy="304" r="6"/>
+    <circle cx="454" cy="304" r="6"/>
+    <circle cx="516" cy="304" r="6"/>
+    <circle cx="578" cy="304" r="6"/>
+    <circle cx="640" cy="304" r="6"/>
+    <circle cx="162" cy="362" r="6"/>
+    <circle cx="224" cy="362" r="6"/>
+    <circle cx="286" cy="362" r="6"/>
+    <circle cx="348" cy="362" r="6"/>
+    <circle cx="410" cy="362" r="6"/>
+    <circle cx="472" cy="362" r="6"/>
+    <circle cx="534" cy="362" r="6"/>
+    <circle cx="596" cy="362" r="6"/>
+    <circle cx="658" cy="362" r="6"/>
+    <circle cx="180" cy="420" r="6"/>
+    <circle cx="242" cy="420" r="6"/>
+    <circle cx="304" cy="420" r="6"/>
+    <circle cx="366" cy="420" r="6"/>
+    <circle cx="428" cy="420" r="6"/>
+    <circle cx="490" cy="420" r="6"/>
+    <circle cx="552" cy="420" r="6"/>
+    <circle cx="614" cy="420" r="6"/>
+    <circle cx="676" cy="420" r="6"/>
+    <circle cx="198" cy="478" r="6"/>
+    <circle cx="260" cy="478" r="6"/>
+    <circle cx="322" cy="478" r="6"/>
+    <circle cx="384" cy="478" r="6"/>
+    <circle cx="446" cy="478" r="6"/>
+    <circle cx="508" cy="478" r="6"/>
+    <circle cx="570" cy="478" r="6"/>
+    <circle cx="632" cy="478" r="6"/>
+    <circle cx="694" cy="478" r="6"/>
+  </g>
+  <path d="M108 130 L232 246 L374 304 L454 420 L560 478" stroke="#e05a5a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <circle cx="560" cy="478" r="11" fill="none" stroke="#e7b63c" stroke-width="4"/>
+  <text x="720" y="250" fill="#e7ecf7" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700">n<tspan dy="-24" font-size="34">O(log n)</tspan></text>
+  <text x="720" y="320" fill="#8fa6dc" font-family="Helvetica, Arial, sans-serif" font-size="28">module lattices · quantum · galactic</text>
+  <g stroke="#3fbf7f" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M724 410 l14 14 l26 -30"/><path d="M800 410 l14 14 l26 -30"/><path d="M876 410 l14 14 l26 -30"/><path d="M952 410 l14 14 l26 -30"/>
+  </g>
+  <text x="720" y="490" fill="#8fa6dc" font-family="Helvetica, Arial, sans-serif" font-size="22">AgentLab original illustration</text>
+</svg>

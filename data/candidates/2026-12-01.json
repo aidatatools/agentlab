@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261201-anthropic-lattice-cryptanalysis-papers",
+  "candidates": [
+    {
+      "id": "c20261201-anthropic-lattice-cryptanalysis-papers",
+      "title": "Anthropic releases four Claude-discovered lattice papers with a Lean 4 formalization; headline result is a galactic quasi-polynomial quantum algorithm for module lattices, including random search Module-LWE (ML-KEM/ML-DSA family), impractical at standard parameters",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+          "publishedAt": "2026-11-30T23:01:32Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+          "publishedAt": "2026-11-30T20:54:18Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/drakefjustin/status/2127538864520671319",
+          "publishedAt": "2026-11-30T23:02:47Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 90,
+        "interestingness": 95,
+        "technicalDepth": 95,
+        "reproducibility": 80,
+        "credibility": 85
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 90.25. Selected. In window: commit 44431b0b29 'Add lattices: four papers and their Lean formalization' pushed to anthropics/formal-math main at 2026-11-30T20:54:18Z; @AnthropicAI announcement 23:01:32Z; CIRG statement dated 2026-11-30 (the 2026-11-30 run had only rumors). Verified on primary sources: lattices/README.md (results discovered by an internal research Claude model, formalization written by AI models, 132 main + 190 further statements + 63 machine theorems checked by Comparator, Apache-2.0), paper 1 abstract (quasi-polynomial quantum algorithms; module lattices of polylog rank over power-of-two cyclotomics; random search Module-LWE; 'galactic', not practical for ML-KEM/ML-DSA parameters). Independent check: the Cryptography Incident Review Group (briefed 2026-11-16) calls it a major asymptotic advance with galactic cost (2^1000 quantum operations would be far below its cost for ML-KEM-512/ML-DSA-44) and no improvement to classical attacks or to quantum attacks on unstructured lattices; Nature (2026-12-01) quotes Yael Kalai, Oded Regev and Cloudflare. AgentLab did not build the Lean project; no peer review yet."
+    },
+    {
+      "id": "c20261201-google-hadwiger-covering-3d",
+      "title": "Google Research (Aiger, Har-Peled, Zuzic): Gemini 4 Carbon harness finds a proof of Hadwiger's covering conjecture in 3D (8 smaller homothets always suffice), Lean 4 formalization",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleResearch/status/2127502796509651115",
+          "publishedAt": "2026-11-30T20:39:28Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.32334",
+          "publishedAt": "2026-11-24T10:20:12Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://research.google/pubs/hadwigers-covering-conjecture-in-three-dimensions/",
+          "publishedAt": "2026-11-30T20:39:28Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 90,
+        "interestingness": 85,
+        "technicalDepth": 85,
+        "reproducibility": 85,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 86.5. Out of window. Google's X announcement (2026-11-30T20:39Z) is in window, but arXiv 2611.32334 v1 was public 2026-11-24T10:20:12Z (v3 with Lean ancillary files 2026-11-27T13:08Z), so it belongs to the 2026-11-24 window; no earlier candidate file contains it (missed). Would otherwise qualify (human co-author Har-Peled, proof simplified by human experts, Lean verified). Flagged to Jason for a backfill decision, not backfilled."
+    },
+    {
+      "id": "c20261201-ai2-olmicro",
+      "title": "Ai2 Olmicro: five fully open small language models (275M-2.7B) with intermediate checkpoints for low-budget LM research",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/allen_ai/status/2127440274473292054",
+          "publishedAt": "2026-11-30T16:31:02Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/allenai/olmicro",
+          "publishedAt": "2026-11-21T19:28:13Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 175,
+        "license": "Apache-2.0",
+        "commit": "7bb974d268"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 70,
+        "reproducibility": 95,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.25. < 80. In window (announcement 2026-11-30T16:31Z; repo created privately 2026-11-21, Apache-2.0). Fully open release valuable for research, not a capability breakthrough."
+    },
+    {
+      "id": "c20261201-video-models-in-context-learners",
+      "title": "Video models are in-context learners (Gemini Omni 1.1, Seedance 2.5 learn from few-shot video prompts without weight updates)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.40122",
+          "publishedAt": "2026-11-29T22:34:50Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ahochlehnert/status/2127794616342896754",
+          "publishedAt": "2026-12-01T15:59:03Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 75,
+        "technicalDepth": 65,
+        "reproducibility": 50,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 65.75. Out of window: arXiv v1 submitted 2026-11-29T22:34Z, before the window; in-window X post is a promotion."
+    },
+    {
+      "id": "c20261201-belfort-bel-0-fhe-llm",
+      "title": "Belfort Labs Bel-0: research preview of an end-to-end encrypted LLM (FHE inference on Llama 3.1 8B)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/laurensdp/status/2127403163921899857",
+          "publishedAt": "2026-11-30T14:03:34Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 75,
+        "technicalDepth": 60,
+        "reproducibility": 55,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 64.5. Out of window (announced 2026-11-30T14:03Z, before 16:00Z). Vendor claims (4.8 s first token, ~1.7 tok/s per X news summary) unverified."
+    },
+    {
+      "id": "c20261201-millie-2-177b-on-phones",
+      "title": "Millie 2: streaming a 177B-parameter MoE language model on a 12 GB phone at million-token context (14.1 tok/s short context on iPhone 18 Pro)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.41874",
+          "publishedAt": "2026-11-30T18:49:24Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 75,
+        "technicalDepth": 70,
+        "reproducibility": 50,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.75. < 80. In window; single-author arXiv paper, abstract read; no code checked, results unreplicated."
+    },
+    {
+      "id": "c20261201-transluce-introspective-oversight",
+      "title": "Transluce: introspective oversight, training an 'observer' role that shares weights with the assistant to describe its behavior (deception, sycophancy)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ChowdhuryNeil/status/2127501134801834172",
+          "publishedAt": "2026-11-30T20:32:52Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 70,
+        "technicalDepth": 70,
+        "reproducibility": 50,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.0. < 80. In window (2026-11-30T20:32Z). Primary paper not traced in this run; claims come from the author thread only."
+    },
+    {
+      "id": "c20261201-muon-sgd-separation",
+      "title": "When and Why Muon Wins: a complexity-theoretic separation of matrix-sign optimizers from SGD",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.41906",
+          "publishedAt": "2026-11-30T18:59:37Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 60,
+        "technicalDepth": 80,
+        "reproducibility": 60,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.0. < 80. In window; theoretical result, abstract read."
+    },
+    {
+      "id": "c20261201-roma-vlm-robot-policy",
+      "title": "RoMA: VLM as universal robot policy via environment scaling (VLM coding agent synthesizes 5,000 executable simulations)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.41797",
+          "publishedAt": "2026-11-30T18:21:28Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 70,
+        "reproducibility": 55,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.5. < 80. In window; abstract read."
+    },
+    {
+      "id": "c20261201-stepfun-step-5",
+      "title": "StepFun Step 5: 600B-total/27B-active MoE flagship for agentic work, 1M context; Artificial Analysis Index 40 (vs 29 for Step 5 Preview); weights not yet released",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/StepFun_ai/status/2127593712020799889",
+          "publishedAt": "2026-12-01T02:40:44Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2127585270392598919",
+          "publishedAt": "2026-12-01T02:07:11Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 75,
+        "technicalDepth": 50,
+        "reproducibility": 40,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.25. < 80. In window (official 2026-12-01T02:40Z). Closed weights for now ('Open weights are coming'); independent AA eval places it 3 points behind Qwen4 Max; incremental."
+    },
+    {
+      "id": "c20261201-envopt-agent-post-training",
+      "title": "EnvOpt: closed-loop environment optimization for agent post-training (data-centric recursive self-improvement)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.41901",
+          "publishedAt": "2026-11-30T18:59:23Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 60,
+        "technicalDepth": 70,
+        "reproducibility": 55,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.75. < 80. In window; abstract read."
+    },
+    {
+      "id": "c20261201-nvidia-moe-image-generators",
+      "title": "NVIDIA: Scaling Mixture-of-Experts image generators with better representations (the 'Sparsity Ceiling')",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.41781",
+          "publishedAt": "2026-11-30T18:14:03Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 55,
+        "technicalDepth": 70,
+        "reproducibility": 50,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.75. < 80. In window; abstract read."
+    },
+    {
+      "id": "c20261201-lwe-hardness-juntas",
+      "title": "Hardness of learning juntas and decision trees from subexponential LWE",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.41514",
+          "publishedAt": "2026-11-30T16:10:55Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 45,
+        "technicalDepth": 80,
+        "reproducibility": 60,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.25. < 80. In window; theory, abstract read."
+    },
+    {
+      "id": "c20261201-holomotion-2",
+      "title": "HoloMotion-2 technical report: universal whole-body humanoid controller",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.41643",
+          "publishedAt": "2026-11-30T17:05:10Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 65,
+        "reproducibility": 55,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.0. < 80. In window; abstract read."
+    },
+    {
+      "id": "c20261201-worldolympiad-2",
+      "title": "WorldOlympiad 2.0 (Alibaba DAMO): evaluating embodied world models with a self-evolving agent harness",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.41757",
+          "publishedAt": "2026-11-30T17:59:09Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 55,
+        "technicalDepth": 65,
+        "reproducibility": 60,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.75. < 80. In window; benchmark, abstract read."
+    },
+    {
+      "id": "c20261201-artexpot-agent-honeypots",
+      "title": "ArtexPot: honeypots that hack the hacking agent back",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/NebuSec/ArtexPot",
+          "publishedAt": "2026-11-30T23:33:35Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 243,
+        "license": "NOASSERTION",
+        "commit": "ee772737b0"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 70,
+        "technicalDepth": 45,
+        "reproducibility": 60,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.5. < 80. In window (created 2026-11-30T23:33Z); license NOASSERTION; early project."
+    },
+    {
+      "id": "c20261201-inclusionai-singvl-s1-27b",
+      "title": "inclusionAI Sing VL S1 27B: multimodal decision model on Qwen3.5-27B scoring candidate labels (Apache-2.0)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/inclusionAI/SingVL_S1_27B",
+          "publishedAt": "2026-12-01T02:35:56Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 50,
+        "technicalDepth": 55,
+        "reproducibility": 75,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.25. < 80. In window (HF repo created 2026-12-01T02:35Z); model card read."
+    },
+    {
+      "id": "c20261201-platos-imprint",
+      "title": "Plato's Imprint: closed-form cross-model knowledge transfer across language models",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/divergentlabsxyz/platos-imprint",
+          "publishedAt": "2026-11-30T18:22:13Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 28,
+        "license": "MIT",
+        "commit": "26f53a1ca8"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 50,
+        "technicalDepth": 55,
+        "reproducibility": 60,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 50.0. < 80. In window (created 2026-11-30T18:22Z); unreviewed claims."
+    },
+    {
+      "id": "c20261201-nvidia-gtc-dc-open-models",
+      "title": "NVIDIA GTC Washington D.C. announcements, including Nemotron 4 open models (Nemotron 4 Super slated for early 2027)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/nvidia/status/2127727212296380862",
+          "publishedAt": "2026-12-01T11:31:13Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 65,
+        "technicalDepth": 35,
+        "reproducibility": 25,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.5. < 80. In window; roadmap announcement without released weights."
+    },
+    {
+      "id": "c20261201-cleanjepa",
+      "title": "CleanJepa: minimal pure-PyTorch JEPA and latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/HappyFox001/CleanJepa",
+          "publishedAt": "2026-11-30T16:35:05Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 58,
+        "license": "MIT",
+        "commit": "ef3a5ced39"
+      },
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 50,
+        "technicalDepth": 50,
+        "reproducibility": 85,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.25. < 80. In window (created 2026-11-30T16:35Z); educational reimplementation."
+    },
+    {
+      "id": "c20261201-deepshard-truffle",
+      "title": "Deepshard Truffle: $1,999 home AI computer that continually fine-tunes its own model on the owner's messages",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/rohanpaul_ai/status/2127494653402591293",
+          "publishedAt": "2026-11-30T20:07:06Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 60,
+        "technicalDepth": 35,
+        "reproducibility": 40,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 45.5. < 80. In window; product launch, claims unverified."
+    },
+    {
+      "id": "c20261201-finetune-inkling-2-mini-skill",
+      "title": "drost-ai/finetune-inkling-2-mini: agent skill for LoRA fine-tuning Inkling 2 Mini on Tinker",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/drost-ai/finetune-inkling-2-mini",
+          "publishedAt": "2026-11-30T19:24:40Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 40,
+        "license": "MIT",
+        "commit": "9431d4af4d"
+      },
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 45,
+        "technicalDepth": 40,
+        "reproducibility": 80,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.75. < 80. In window (created 2026-11-30T19:24Z); recipe repo."
+    },
+    {
+      "id": "c20261201-claude-code-v2-1-333",
+      "title": "Claude Code v2.1.333 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "publishedAt": "2026-11-30T22:30:49Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 40,
+        "technicalDepth": 25,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 40.5. < 80. In-window routine release."
+    },
+    {
+      "id": "c20261201-facebook-deformer",
+      "title": "facebook/DeFormer (gated Hugging Face repo, CC-BY-NC-4.0)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/facebook/DeFormer",
+          "publishedAt": "2026-12-01T10:15:06Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 40,
+        "technicalDepth": 35,
+        "reproducibility": 50,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 40.5. < 80. In window; gated, model card not readable without access."
+    },
+    {
+      "id": "c20261201-openai-agents-python-v0-26-1",
+      "title": "openai-agents-python v0.26.1 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
+          "publishedAt": "2026-11-30T18:53:08Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 35,
+        "technicalDepth": 25,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 39.25. < 80. In-window routine release."
+    },
+    {
+      "id": "c20261201-microsoft-vermeer",
+      "title": "microsoft/vermeer-L-CA and vermeer-L-esm6B-multiscale (new HF repos, no model card)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/microsoft/vermeer-L-CA",
+          "publishedAt": "2026-11-30T20:09:33Z",
+          "retrievedAt": "2026-12-02T01:24:08+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 35,
+        "technicalDepth": 30,
+        "reproducibility": 40,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 34.75. < 80. In window; no README, purpose unverified."
+    }
+  ]
+}
