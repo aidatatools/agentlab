@@ -1,0 +1,691 @@
+{
+ "date": "2026-12-02",
+ "timezone": "Asia/Taipei",
+ "demo": false,
+ "discoveredBy": "grokbot",
+ "selectedCandidateId": "c20261202-google-deepmind-cellgemma",
+ "candidates": [
+  {
+   "id": "c20261202-google-deepmind-cellgemma",
+   "title": "Google DeepMind CellGemma: open (Apache-2.0) Gemma 4-based model (4.5B effective params) that predicts single-cell transcriptional responses to drugs, CRISPR, cytokines and clinical treatments; prospective wet-lab test with UPenn found compounds that raise GPNMB and enhance GPNMB CAR T killing in thyroid cancer cell lines",
+   "type": "research_paper",
+   "sources": [
+    {
+     "platform": "official",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+     "publishedAt": "2026-12-01T17:00:00Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "official",
+     "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+     "publishedAt": "2026-12-01T16:04:57Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+     "publishedAt": "2026-12-01T17:01:57Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "huggingface",
+     "url": "https://huggingface.co/google/cellgemma-e4b",
+     "publishedAt": "2026-12-01T13:21:17Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "other",
+     "url": "https://www.bytewoops.com/en/stories/deepmind-cellgemma-gpnmb-car-t",
+     "publishedAt": null,
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 85,
+    "interestingness": 90,
+    "technicalDepth": 90,
+    "reproducibility": 85,
+    "credibility": 85
+   },
+   "eligibility": "eligible",
+   "reason": "Weighted 87.25. Selected. In window: 92-page report PDF uploaded 2026-12-01T16:04:57Z (GCS Last-Modified; PDF dated 2026-12-01), Google blog datePublished 2026-12-01T17:00:00Z, @GoogleDeepMind post 17:01:57Z; no X mention found 2026-11-20..2026-12-01T16:00Z and no earlier arXiv/bioRxiv preprint found (alphaXiv lists it as submitted 01 Dec 2026). HF commit history: last commit Preparing for release at 13:21:17Z (repo created 2026-09-27, public flip time unknown). Verified in the report: Gemma 4 architecture, 4.5B effective parameters, 19,881 gene tokens, ~564M single-cell profiles / 500B tokens, 10 fine-tuning datasets, 32 held-out settings: 49% of achievable signal (Pearson delta normalized by replicate agreement) vs 33% mean-shift baseline and 31% TxPert; prospective test of 5 compounds in B-CPAP, IHH-4, TPC-1: NVP-BHG712 raised surface GPNMB in all three lines and enhanced CAR T killing in B-CPAP and IHH-4; marimastat and DMH-1 only in B-CPAP. Company + UPenn co-authored preprint, not peer reviewed; cell-line results, not clinical. Weights Apache-2.0 on HF (not gated). Independent read: ByteWoops analysis matches the report numbers. AgentLab did not run the model."
+  },
+  {
+   "id": "c20261202-amazon-ergo",
+   "title": "Amazon Ergo (Ergo-1.0): 1.1T-parameter MoE (55B active, 256 routed experts, 1M context) open-weights coding/agent model under the Amazon Ergo Open-Weights License; Bedrock $1/$3 per M tokens; Artificial Analysis Intelligence Index 38 (top US open-weights)",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "official",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+     "publishedAt": "2026-12-01T16:00:00Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "official",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "publishedAt": "2026-12-01T17:45:05Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "huggingface",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "publishedAt": "2026-12-01T17:33:36Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/JeffBezos/status/2127828099622695164",
+     "publishedAt": "2026-12-01T18:12:06Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/ArtificialAnlys/status/2127880592868229498",
+     "publishedAt": "2026-12-01T21:40:42Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "github",
+     "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+     "publishedAt": "2026-12-01T18:05:19Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/minutesofai/status/2127788032644321742",
+     "publishedAt": "2026-12-01T15:32:54Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 78,
+    "interestingness": 95,
+    "technicalDepth": 72,
+    "reproducibility": 85,
+    "credibility": 88
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 83.1. Borderline window, fail closed, flagged to Jason. Official sources are at or after window start (AWS Whats New postDateTime 2026-12-01T16:00:00Z, HF commit Amazon Ergo release 17:33:36Z, aboutamazon datePublished 17:45:05Z, Bezos 18:12:06Z, transformers v5.25.0 adds Ergo 18:05:19Z), but @minutesofai posted Amazon pricing and Weights are on Hugging Face at 2026-12-01T15:32:54Z, 27 minutes before window start, so it was first public in the 2026-12-01 window (missed by that run, whose window ended 16:00Z). Verified on the HF model card / announcement: 1.1T total / 55B active, 256 routed + 1 shared experts (8 active), MXFP4 626 GB, 1M context, 128K output, custom license with acceptable use policy (not OSI open source); benchmarks mostly Amazon-run (DeepSWE 74.2 vs Kimi K3.1 Pro 77.9), AutomationBench-AA and AA index independent; no technical report; safety report forthcoming. Even if counted in window, the editorial policy allows one top story per day and CellGemma scores higher."
+  },
+  {
+   "id": "c20261202-ai2-dr-tulu-2",
+   "title": "Ai2 DR Tulu 2: 4B open deep-research agent trained only with RL in simulated search environments built by the new DR-Anything framework; 49.3 average over 10 benchmarks (+9.7 over Tongyi DeepResearch with summarizer)",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "x",
+     "url": "https://x.com/allen_ai/status/2127798089943556132",
+     "publishedAt": "2026-12-01T16:12:51Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "huggingface",
+     "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+     "publishedAt": "2026-12-01T00:00:00Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "huggingface",
+     "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+     "publishedAt": "2026-12-01T09:02:00Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/roemsgaard/status/2127791195950645423",
+     "publishedAt": "2026-12-01T15:45:28Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 72,
+    "interestingness": 80,
+    "technicalDepth": 82,
+    "reproducibility": 92,
+    "credibility": 85
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 80.3. Out of window. @allen_ai post is in window (16:12:51Z) but the model was already public and described with its benchmark numbers at 15:45:28Z (@roemsgaard), and the HF model card was last modified 09:02Z; belongs to the 2026-12-01 window, missed by that run. Apache-2.0 weights, code and environments released; numbers self-reported."
+  },
+  {
+   "id": "c20261202-lumine-2",
+   "title": "Lumine 2: an open generalist agent completing full-length AAA games in real time from pixels to keyboard/mouse with two-timescale memory (SASH inference)",
+   "type": "research_paper",
+   "sources": [
+    {
+     "platform": "arxiv",
+     "url": "https://arxiv.org/abs/2612.02332",
+     "publishedAt": "2026-12-01T18:01:24Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 75,
+    "interestingness": 85,
+    "technicalDepth": 80,
+    "reproducibility": 65,
+    "credibility": 70
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 76.5. In window (v1 18:01:24Z). Best arXiv item; release of code/weights not verified; below 80."
+  },
+  {
+   "id": "c20261202-qm-autoformalisation",
+   "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations (Yin, Taylor, Englund, Koppens)",
+   "type": "research_paper",
+   "sources": [
+    {
+     "platform": "arxiv",
+     "url": "https://arxiv.org/abs/2612.02353",
+     "publishedAt": "2026-12-01T18:11:44Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 70,
+    "interestingness": 75,
+    "technicalDepth": 80,
+    "reproducibility": 65,
+    "credibility": 70
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 72.5. In window; AI autoformalisation of physics; below 80."
+  },
+  {
+   "id": "c20261202-tobi-dgx-station-autoresearch",
+   "title": "tobi/dgx-station-autoresearch: autoresearched Rust + SM103 CUDA inference engine for one DGX Station GB300; README reports 1.5-1.7x decode TPS vs vLLM on DeepSeek-V4.1-Flash with MMLU-Pro parity",
+   "type": "github_project",
+   "sources": [
+    {
+     "platform": "github",
+     "url": "https://github.com/tobi/dgx-station-autoresearch",
+     "publishedAt": "2026-12-01T22:26:35Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "repository": {
+    "language": "Rust",
+    "stars": 137,
+    "license": null,
+    "commit": "fe3c0b7d625a"
+   },
+   "scores": {
+    "breakthrough": 65,
+    "interestingness": 80,
+    "technicalDepth": 80,
+    "reproducibility": 50,
+    "credibility": 65
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 69.5. In window (repo created 22:26:35Z, head fe3c0b7d625a 2026-12-02T13:22:46Z). Interesting autoresearch artifact but single-machine by design, no license, numbers self-reported in README and not reproduced."
+  },
+  {
+   "id": "c20261202-openembed",
+   "title": "OpenEmbed: 0.8B-9B multimodal embedding models with fully open data, code and weights (Qwen3.5 backbones, 51M pairs)",
+   "type": "research_paper",
+   "sources": [
+    {
+     "platform": "arxiv",
+     "url": "https://arxiv.org/abs/2612.02432",
+     "publishedAt": "2026-12-01T18:58:11Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 60,
+    "interestingness": 65,
+    "technicalDepth": 75,
+    "reproducibility": 85,
+    "credibility": 70
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 69.0. In window; solid open release, incremental."
+  },
+  {
+   "id": "c20261202-freehand-harness",
+   "title": "Freehand: The Bitter Lesson comes to agent harnesses (let the model decide prompts, tools, timeouts and memory)",
+   "type": "research_paper",
+   "sources": [
+    {
+     "platform": "arxiv",
+     "url": "https://arxiv.org/abs/2612.02442",
+     "publishedAt": "2026-12-01T18:59:11Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 65,
+    "interestingness": 75,
+    "technicalDepth": 70,
+    "reproducibility": 55,
+    "credibility": 65
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 67.0. In window; below 80."
+  },
+  {
+   "id": "c20261202-aureka-opendde-v2",
+   "title": "Aureka Bio OpenDDE-v2: 1B open model for biomolecular structure prediction and binder design trained in a closed loop with wet-lab data",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "x",
+     "url": "https://x.com/i/trending",
+     "publishedAt": "2026-12-01T20:57:52Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "huggingface",
+     "url": "https://huggingface.co/aurekaresearch/OpenDDE",
+     "publishedAt": "2026-06-24T06:53:34Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 65,
+    "interestingness": 70,
+    "technicalDepth": 70,
+    "reproducibility": 60,
+    "credibility": 55
+   },
+   "eligibility": "pending_verification",
+   "reason": "Weighted 65.5. Seen only in an X News summary (updated 2026-12-01T20:57:52Z); the HF org shows only the June 2026 OpenDDE repo, no v2 weights or paper found; not verified."
+  },
+  {
+   "id": "c20261202-olmo3-eval-awareness",
+   "title": "How does RL select for model cognition? Verbalised evaluation awareness in Olmo 3",
+   "type": "research_paper",
+   "sources": [
+    {
+     "platform": "arxiv",
+     "url": "https://arxiv.org/abs/2612.02221",
+     "publishedAt": "2026-12-01T17:01:44Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 55,
+    "interestingness": 70,
+    "technicalDepth": 70,
+    "reproducibility": 70,
+    "credibility": 65
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 65.0. In window; below 80."
+  },
+  {
+   "id": "c20261202-openai-gpt-6-2-cyber",
+   "title": "OpenAI GPT-6.2 Cyber (closed cyber-defense model, early access via API/Codex/Bedrock) plus up to $25M OpenAI-funded AWS credits for essential-services customers",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "x",
+     "url": "https://x.com/OpenAI/status/2127923202923860274",
+     "publishedAt": "2026-12-02T00:30:01Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "official",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+     "publishedAt": null,
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 70,
+    "interestingness": 85,
+    "technicalDepth": 50,
+    "reproducibility": 30,
+    "credibility": 75
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 64.25. In window but closed model with no system card, benchmark details or technical report found; the OpenAI/AWS post (dated December 1, 2026) says GPT-6.2 Cyber is coming soon to Bedrock. Product announcement, not a verifiable breakthrough."
+  },
+  {
+   "id": "c20261202-openai-agents-python-v1-alpha-3",
+   "title": "openai-agents-python v1.0.0-alpha.3: Python Agents SDK running the same agent loop as the Codex CLI",
+   "type": "github_project",
+   "sources": [
+    {
+     "platform": "github",
+     "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+     "publishedAt": "2026-12-02T08:37:55Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "repository": {
+    "language": "Python",
+    "stars": null,
+    "license": "MIT",
+    "commit": null
+   },
+   "scores": {
+    "breakthrough": 50,
+    "interestingness": 70,
+    "technicalDepth": 55,
+    "reproducibility": 75,
+    "credibility": 90
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 63.75. In window; alpha SDK release, incremental."
+  },
+  {
+   "id": "c20261202-green-ci-swallowed-errors",
+   "title": "Green CI, swallowed errors: LLM agents clear warnings but keep the bug",
+   "type": "research_paper",
+   "sources": [
+    {
+     "platform": "arxiv",
+     "url": "https://arxiv.org/abs/2612.02421",
+     "publishedAt": "2026-12-01T18:54:17Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 50,
+    "interestingness": 70,
+    "technicalDepth": 60,
+    "reproducibility": 70,
+    "credibility": 60
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 61.0. In window; synthetic-code study; below 80."
+  },
+  {
+   "id": "c20261202-pac-post-training",
+   "title": "A PAC theory of post-training: feasibility, compounding and internalization",
+   "type": "research_paper",
+   "sources": [
+    {
+     "platform": "arxiv",
+     "url": "https://arxiv.org/abs/2612.02327",
+     "publishedAt": "2026-12-01T17:58:53Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 55,
+    "interestingness": 60,
+    "technicalDepth": 75,
+    "reproducibility": 50,
+    "credibility": 55
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 59.5. In window; single-author theory; below 80."
+  },
+  {
+   "id": "c20261202-iturintel-qix",
+   "title": "Iturintel/qix: quick inference engine that tunes itself to the GPU layer by layer",
+   "type": "github_project",
+   "sources": [
+    {
+     "platform": "github",
+     "url": "https://github.com/Iturintel/qix",
+     "publishedAt": "2026-12-01T23:13:36Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "repository": {
+    "language": "Python",
+    "stars": 95,
+    "license": "Apache-2.0",
+    "commit": "ce4dfdb7d024"
+   },
+   "scores": {
+    "breakthrough": 50,
+    "interestingness": 60,
+    "technicalDepth": 60,
+    "reproducibility": 60,
+    "credibility": 45
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 55.5. In window; code synced from a private repo (ce4dfdb7d024), claims not independently checked."
+  },
+  {
+   "id": "c20261202-zai-glm-5-4-api",
+   "title": "Z.ai GLM-5.4 (Loop Transformer, 28 layers looped twice) API now available at GLM-5.3 pricing",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "x",
+     "url": "https://x.com/Zai_org/status/2127978422441767192",
+     "publishedAt": "2026-12-02T04:09:26Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 55,
+    "interestingness": 65,
+    "technicalDepth": 50,
+    "reproducibility": 30,
+    "credibility": 80
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 55.25. Duplicate: GLM-5.4 was introduced and scored on 2026-11-23; this is API availability only, no new weights or paper."
+  },
+  {
+   "id": "c20261202-hf-state-of-open-source-fall-2026",
+   "title": "Hugging Face Fall 2026 State of Open Source report: Hub passes 3 million models",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "x",
+     "url": "https://x.com/i/trending",
+     "publishedAt": "2026-12-01T19:23:49Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 45,
+    "interestingness": 70,
+    "technicalDepth": 50,
+    "reproducibility": 40,
+    "credibility": 80
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 55.0. Ecosystem report, no new method or system; primary report page not reviewed."
+  },
+  {
+   "id": "c20261202-einsia-insightpro",
+   "title": "Einsia InsightPro: open-source knowledge base distilling 2016-2026 conference papers into 856 domains, 53,301 insights and 51,858 open problems",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "x",
+     "url": "https://x.com/i/trending",
+     "publishedAt": "2026-12-01T21:22:59Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 55,
+    "interestingness": 65,
+    "technicalDepth": 55,
+    "reproducibility": 40,
+    "credibility": 50
+   },
+   "eligibility": "pending_verification",
+   "reason": "Weighted 54.75. Seen only in an X News summary; repository and evaluation not located; not verified."
+  },
+  {
+   "id": "c20261202-nvidia-openshell-model-risk-bench",
+   "title": "NVIDIA at GTC Washington D.C.: OpenShell extensions for agent permissions (with CNCF) and Model Risk Bench for open-model risk evaluation",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "x",
+     "url": "https://x.com/NVIDIAAI/status/2127888278816780357",
+     "publishedAt": "2026-12-01T22:11:14Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/NVIDIAAI/status/2127877629638529107",
+     "publishedAt": "2026-12-01T21:28:55Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 50,
+    "interestingness": 60,
+    "technicalDepth": 40,
+    "reproducibility": 40,
+    "credibility": 75
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 51.5. Part of the NVIDIA GTC D.C. announcements already covered in the 2026-12-01 candidates (press release dated 2026-12-01); keynote-stage restatements, no paper or code reviewed."
+  },
+  {
+   "id": "c20261202-nvidia-kyber-galaxy",
+   "title": "NVIDIA Kyber Galaxy: system co-designed with SpaceX for orbital data centers, shown at GTC D.C.",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "x",
+     "url": "https://x.com/wallstengine/status/2128148457399652425",
+     "publishedAt": "2026-12-02T15:25:05Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 50,
+    "interestingness": 75,
+    "technicalDepth": 30,
+    "reproducibility": 20,
+    "credibility": 60
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 48.75. Hardware showcase reported via a market-news account; no primary technical source reviewed; not an AI research result."
+  },
+  {
+   "id": "c20261202-nandhakishorm-sthiti",
+   "title": "NandhaKishorM/sthiti: models that keep learning in use, with every change checked",
+   "type": "github_project",
+   "sources": [
+    {
+     "platform": "github",
+     "url": "https://github.com/NandhaKishorM/sthiti",
+     "publishedAt": "2026-12-02T07:32:31Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "repository": {
+    "language": "Python",
+    "stars": 71,
+    "license": "Apache-2.0",
+    "commit": "8b6ad2393531"
+   },
+   "scores": {
+    "breakthrough": 45,
+    "interestingness": 55,
+    "technicalDepth": 50,
+    "reproducibility": 50,
+    "credibility": 40
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 48.75. In window; single-commit project (8b6ad2393531), no evaluation evidence."
+  },
+  {
+   "id": "c20261202-openai-dots-plus",
+   "title": "OpenAI Dots (always-on ChatGPT agent) now included in Plus, Pro, Business and Enterprise plans worldwide, including EU/UK",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "x",
+     "url": "https://x.com/OpenAI/status/2128136924430991456",
+     "publishedAt": "2026-12-02T14:39:16Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 40,
+    "interestingness": 70,
+    "technicalDepth": 30,
+    "reproducibility": 20,
+    "credibility": 85
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 47.0. In window; plan-availability expansion of an existing product, no new technical content."
+  },
+  {
+   "id": "c20261202-shadow-agent",
+   "title": "vladduucckk/shadow-agent: shadow-mode comparison of agent presets beside production without side effects",
+   "type": "github_project",
+   "sources": [
+    {
+     "platform": "github",
+     "url": "https://github.com/vladduucckk/shadow-agent",
+     "publishedAt": "2026-12-01T16:30:43Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "repository": {
+    "language": "Python",
+    "stars": 37,
+    "license": "MIT",
+    "commit": "5f154648c717"
+   },
+   "scores": {
+    "breakthrough": 40,
+    "interestingness": 50,
+    "technicalDepth": 45,
+    "reproducibility": 55,
+    "credibility": 40
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 45.75. In window; small utility."
+  },
+  {
+   "id": "c20261202-teenydroid-self-training-agent",
+   "title": "@teenydroid: an agent that trained a ~400M Embryo model on public-domain data and published it on Hugging Face, then loops on its own weights",
+   "type": "technology_news",
+   "sources": [
+    {
+     "platform": "x",
+     "url": "https://x.com/i/trending",
+     "publishedAt": "2026-12-01T21:08:46Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "scores": {
+    "breakthrough": 40,
+    "interestingness": 70,
+    "technicalDepth": 30,
+    "reproducibility": 40,
+    "credibility": 30
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 44.5. Viral self-description by an agent account; no verifiable evaluation; unverified."
+  },
+  {
+   "id": "c20261202-claude-code-v2-1-334",
+   "title": "Claude Code v2.1.334 release",
+   "type": "github_project",
+   "sources": [
+    {
+     "platform": "github",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+     "publishedAt": "2026-12-01T22:12:28Z",
+     "retrievedAt": "2026-12-03T01:29:00+08:00"
+    }
+   ],
+   "repository": {
+    "language": null,
+    "stars": null,
+    "license": null,
+    "commit": null
+   },
+   "scores": {
+    "breakthrough": 20,
+    "interestingness": 40,
+    "technicalDepth": 20,
+    "reproducibility": 70,
+    "credibility": 90
+   },
+   "eligibility": "rejected",
+   "reason": "Weighted 39.5. Routine release."
+  }
+ ]
+}
