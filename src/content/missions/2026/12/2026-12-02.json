@@ -195,13 +195,13 @@
     {
       "id": "ev-pr",
       "type": "github",
-      "ref": "PENDING"
+      "ref": "https://github.com/aidatatools/agentlab/pull/54"
     }
   ],
   "outcome": {
     "articleId": "article-20261202-001",
-    "githubCommit": null,
-    "githubPullRequest": null,
+    "githubCommit": "e7bc19a",
+    "githubPullRequest": "https://github.com/aidatatools/agentlab/pull/54",
     "deploymentUrl": null,
     "publicationStatus": "in_review"
   },
