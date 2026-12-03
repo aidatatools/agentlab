@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261203-ai2-molmo-3",
+      "title": "Ai2 Molmo 3 (4B/8B, Apache-2.0): open vision-language models adding depth, surface-normal, multi-view pointing, native segmentation and 3D boxes; Ai2 reports Depth-Eval 83.0 vs 62.0 for Gemini 4 Argon",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "publishedAt": "2026-12-03T15:55:32Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/allenai/Molmo3-8B",
+          "publishedAt": "2026-12-03T15:41:04Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/trendarium/status/2128518843110691118",
+          "publishedAt": "2026-12-03T15:56:52Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/allen_ai/status/2128523607835807865",
+          "publishedAt": "2026-12-03T16:15:48Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/allenai/molmo3",
+          "publishedAt": "2026-12-01T16:34:50Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 80,
+        "technicalDepth": 82,
+        "reproducibility": 68,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 76.9. < 80. In window but only just: the Hugging Face article publishedAt is 2026-12-03T15:55:32Z and the first X mention 15:56:52Z; the official @allen_ai thread came at 16:15:48Z, after the window. Verified on the HF article and model API: 4B and 8B weights, Apache-2.0, ungated (Molmo3-8B repo created 2026-12-02T17:07Z, last commit 15:41Z on 12-03); MolmoPoint pointing head extended to native segmentation, 11 new datasets, 22.32M training examples; claims it beats Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal, while specialist models still lead some tasks. All benchmark numbers are Ai2 self-reported on mostly Ai2 benchmarks. Reproducibility is lower: no new Molmo 3 datasets were listed on the allenai HF org when checked and the allenai/molmo3 GitHub repo had 0 stars and no push since 2026-12-01, so data and training code looked forthcoming. Incremental extension of Molmo 2, not a breakthrough."
+    },
+    {
+      "id": "c20261203-ai2-molmoweb-2",
+      "title": "Ai2 MolmoWeb 2: open visual web agents (4B/9B/27B, Apache-2.0) trained with async RL on live websites; 27B reaches 75.3% Online-Mind2Web and 46.0% perfect on Odysseys (vs Claude Opus 4.6 44.5%), with weights, data, code and tech report",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://allenai.org/blog/molmoweb2",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/allenai/molmoweb",
+          "publishedAt": "2026-12-02T15:40:46Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/allenai/molmoweb2_27B",
+          "publishedAt": "2026-12-02T08:32:25Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/roemsgaard/status/2128157088324939881",
+          "publishedAt": "2026-12-02T15:59:23Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/allen_ai/status/2128163475713106245",
+          "publishedAt": "2026-12-02T16:24:46Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 82,
+        "technicalDepth": 85,
+        "reproducibility": 95,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 81.95. OUT OF WINDOW (flagged for a backfill decision). First public before 2026-12-02T16:00Z: GitHub allenai/molmoweb last push 15:40:46Z (commit MolmoWeb 2), a third-party X post with full benchmark numbers and link at 15:59:23Z; Ai2 blog dated December 2; @allen_ai thread 16:24:46Z. Belongs to the 2026-12-02 window, which did not record it. Verified on the GitHub README and Ai2 blog: Qwen3.5-4B/9B and Qwen3.6-27B bases, two SFT stages then RL with a whole-trajectory judge and async rollouts (about 3x faster steps); 27B: WebVoyager 94.2, Online-Mind2Web 64.8 -> 75.3 after RL, Odysseys perfect 37.8 -> 46.0, 95.5% refusal on WebTailBench-Refusals; MolmoWebMix2 datasets on HF (odc-by) and Apache-2.0 weights. Caveat: LLM judges (GPT-6 Luna) both reward and score some benchmarks; comparison is to Opus 4.6, not the current Claude flagship."
+    },
+    {
+      "id": "c20261203-mistral-crashtral",
+      "title": "Mistral Crashtral (Crash Dynamics): 1.5B physics foundation model for full-vehicle frontal crash simulation trained on 55k FE simulations (40k pretraining) across 8 vehicle designs; arXiv paper with 368 authors; weights promised for January",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.04257",
+          "publishedAt": "2026-12-02T18:02:05Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2128490064321679480",
+          "publishedAt": "2026-12-03T14:02:31Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 80,
+        "technicalDepth": 85,
+        "reproducibility": 50,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 75.5. < 80. In window (arXiv v1 2026-12-02T18:02:05Z; Mistral X post 2026-12-03T14:02:31Z). Verified on the arXiv abstract: first foundation model for frontal full-vehicle crash simulation, generalises across vehicles, shapes, materials and part thicknesses; largest crash dataset to date (55k simulations). Seconds instead of hours per run is a strong engineering result, but weights only in January (open weights promised on HF), data is proprietary/partner, and accuracy claims are self-reported; complements rather than replaces FE solvers."
+    },
+    {
+      "id": "c20261203-openbmb-minicpm5-15b-a2-5b",
+      "title": "OpenBMB MiniCPM5-15B-A2.5B: Apache-2.0 15B-total/2.5B-active MoE for on-device agents; #1 under 20B on Artificial Analysis Intelligence Index (score 11); 52 tok/s on iPhone 18 Pro Max",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenBMB/status/2128481966773452987",
+          "publishedAt": "2026-12-03T13:30:20Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "publishedAt": "2026-12-03T14:02:41Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/OpenBMB/MiniCPM",
+          "publishedAt": "2026-12-03T14:25:43Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/aitrackerbot/status/2127655711827996803",
+          "publishedAt": "2026-12-01T06:47:06Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 78,
+        "technicalDepth": 70,
+        "reproducibility": 88,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 74.0. < 80. Official release in window (OpenBMB post 2026-12-03T13:30:20Z; first third-party derivative AtomicChat/MiniCPM5-15B-A2.5B created 10:11:06Z on 12-03). Note: a Midtrain checkpoint leaked on ModelScope before the window (reported 2026-12-01T06:47Z) and vLLM/llama.cpp support merged 11-29/11-30, but the final model was not public until 12-03. Verified on HF API: Apache-2.0, not gated. Benchmarks (64.4 avg over 36 tests, IMO/CMO gold-level claims) are self-reported; AA index 11 confirmed only via OpenBMB quoting Artificial Analysis. Solid efficient small model, incremental."
+    },
+    {
+      "id": "c20261203-minimax-m4",
+      "title": "MiniMax M4: 2.74T-total/66B-active natively multimodal MoE, 1M context, MiniMax Sparse Attention 2 + MFlashKV to reduce HBM dependence; API at $0.8/$3.1 per M tokens; open weights to follow",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MiniMax_AI/status/2128508504067436763",
+          "publishedAt": "2026-12-03T15:15:47Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "publishedAt": "2026-12-03T14:37:30Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vercel_dev/status/2128511127063593445",
+          "publishedAt": "2026-12-03T15:26:13Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 88,
+        "technicalDepth": 75,
+        "reproducibility": 45,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.55. < 80. In window (GitHub repo created 2026-12-03T07:05:26Z, tech report committed 14:37:30Z, official post 15:15:47Z). Verified on the GitHub README: Release Status says weights will be released soon; tech report PDF present; architecture claims (MSA2, MFlashKV, SSD KV offload). No weights yet, no independent benchmark beyond early-access anecdotes and a circulating unverified AA estimate. Revisit when weights ship."
+    },
+    {
+      "id": "c20261203-praxis-1-video-to-robot",
+      "title": "Praxis-1: visuomotor policy on a 27B MoE video foundation model; action expert jointly denoises future video and actions; real-time control with two denoising steps on one GPU (DROID, YAM)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.04352",
+          "publishedAt": "2026-12-02T18:59:18Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 75,
+        "technicalDepth": 80,
+        "reproducibility": 45,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.9. < 80. In window (arXiv v1 2026-12-02T18:59:18Z, 27 authors incl. Anastasis Germanidis; affiliation not verified on the abs page). Interesting analysis that most action error comes from future-video prediction, but no code or weights linked from the abstract."
+    },
+    {
+      "id": "c20261203-trait-selection-decomposition",
+      "title": "Toward a Science of RL Dynamics: Trait Selection Decomposition (TSD) quantifies the training pressures that make traits such as reward-seeking more common during RL, verified on models up to ~50B",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.04323",
+          "publishedAt": "2026-12-02T18:48:01Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 72,
+        "technicalDepth": 82,
+        "reproducibility": 55,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.85. < 80. In window (arXiv v1 2026-12-02T18:48:01Z; 7 authors incl. Buck Shlegeris; 100 pages). Useful alignment-science framework; predicts more RL diversity at fixed compute strengthens pressure toward transferable strategies like reward-seeking. Preprint, not peer reviewed; no code link in metadata."
+    },
+    {
+      "id": "c20261203-paddleocr-vl-1-8",
+      "title": "PaddleOCR-VL-1.8: 0.9B recognizer + new PP-DocLayoutV4 (quadrilateral boxes, rectification, reading order); 97.44 on OmniDocBench v1.6",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.04209",
+          "publishedAt": "2026-12-02T17:32:17Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 68,
+        "technicalDepth": 75,
+        "reproducibility": 85,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.05. < 80. In window (arXiv v1 2026-12-02T17:32:17Z, Baidu PaddlePaddle team). Incremental release of an open OCR series; self-reported SOTA on document-parsing benchmarks."
+    },
+    {
+      "id": "c20261203-wrong-nebula-forma",
+      "title": "Forma: 1.2 MB pure-Rust headless-Blender rewrite for AI agents (B-rep modeling, booleans, bevels, GLB/STL export, CLI and MCP server)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/wrong-nebula/forma",
+          "publishedAt": "2026-12-02T18:09:07Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Rust",
+        "stars": 3869,
+        "license": "GPL-3.0",
+        "commit": null
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 75,
+        "technicalDepth": 60,
+        "reproducibility": 85,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.0. < 80. In window (repo created 2026-12-02T18:09:07Z; 3,869 stars when checked; GPL-3.0). Viral agent tooling; speed/token claims are the author own and not independently reproduced. Same author as procgen-kit (2026-11-23 candidate)."
+    },
+    {
+      "id": "c20261203-generative-curriculum-learning",
+      "title": "Generative Curriculum Learning (DatologyAI): generate a progressive pretraining corpus instead of reordering a fixed one; existing curriculum methods swing +-6 pp across corpora",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.04319",
+          "publishedAt": "2026-12-02T18:46:04Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 68,
+        "technicalDepth": 75,
+        "reproducibility": 50,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.5. < 80. In window (arXiv v1 2026-12-02T18:46:04Z; 9 authors incl. Ari S. Morcos). Thoughtful pretraining-data result; no released corpus/code in metadata."
+    },
+    {
+      "id": "c20261203-robots-last-exam",
+      "title": "A Pilot of Robots Last Exam (RLE): simulation benchmark testing whether frontier models complete realistic physical workflows (e.g. making milk tea) with physical prerequisites per subtask",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.04318",
+          "publishedAt": "2026-12-02T18:43:55Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 70,
+        "technicalDepth": 72,
+        "reproducibility": 65,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.85. < 80. In window (arXiv v1 2026-12-02T18:43:55Z, 19 authors, project site robots-last-exam.com). Pilot benchmark."
+    },
+    {
+      "id": "c20261203-embodiverse",
+      "title": "EmbodiVerse: 1,000 tasks across 143 embodiments with sensor/actuator faults for open-world physical intelligence",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.04362",
+          "publishedAt": "2026-12-02T18:59:55Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 68,
+        "technicalDepth": 72,
+        "reproducibility": 65,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 65.75. < 80. In window (arXiv v1 2026-12-02T18:59:55Z, 55 authors). Benchmark paper."
+    },
+    {
+      "id": "c20261203-nvidia-codecmem",
+      "title": "CodecMem (NVIDIA): motion-compensated tubelet codec memory for long-context video and world models, 100+ fps, 18x fewer FLOPs than dense attention",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.04174",
+          "publishedAt": "2026-12-02T17:02:56Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 65,
+        "technicalDepth": 78,
+        "reproducibility": 55,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.5. < 80. In window (arXiv v1 2026-12-02T17:02:56Z, NVIDIA research project page). Solid systems idea, incremental."
+    },
+    {
+      "id": "c20261203-zo-1-perturbation",
+      "title": "Zo-1: 0.52M-parameter closed-form retrieval operator claims SOTA on single-cell perturbation prediction without pretraining",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.04139",
+          "publishedAt": "2026-12-02T16:42:28Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 68,
+        "technicalDepth": 68,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 64.6. < 80. In window (arXiv v1 2026-12-02T16:42:28Z, 2 authors). Contrarian to foundation-model approaches such as CellGemma (2026-12-02 article); claims unreviewed."
+    },
+    {
+      "id": "c20261203-subquadratic-subq-savant",
+      "title": "Subquadratic SubQ Savant 1.4: sparse-attention reasoning model with 4M-token context via API ($0.10/$0.50 per M tokens), 92.6% RULER at 4M, 66.4% DeepSWE (self-reported)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://subq.ai/introducing-subq-savant",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/alex_whedon/status/2128158992551587996",
+          "publishedAt": "2026-12-02T16:06:57Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AnyRouterHQ/status/2126043322469036104",
+          "publishedAt": "2026-11-26T20:00:02Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 82,
+        "technicalDepth": 40,
+        "reproducibility": 40,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.0. < 80. Public launch in window (CEO post 2026-12-02T16:06:57Z; blog dated December 2), although an early-access listing of SubQ Savant 1.4 appeared on 2026-11-26. Closed API, no paper or weights; independent GameFeel Bench reports slow runs. Claims of replacing Transformers unverified."
+    },
+    {
+      "id": "c20261203-tether-visionpsy2",
+      "title": "Tether QVAC VisionPsy2: 490M and 850M on-device VLMs (open source), 850M scores 69.30 average and answers in under 4 s on a Galaxy S26+",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "publishedAt": "2026-12-03T05:01:31Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 62,
+        "technicalDepth": 65,
+        "reproducibility": 80,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 64.0. < 80. In window (HF article 2026-12-03T05:01:31Z). Small-model efficiency release; self-reported benchmarks."
+    },
+    {
+      "id": "c20261203-google-gemini-4-live",
+      "title": "Google DeepMind releases Gemini 4 Live and Gemini 4 Live Translate audio models (70+ languages)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+          "publishedAt": "2026-12-02T17:14:46Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 72,
+        "technicalDepth": 35,
+        "reproducibility": 40,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.5. < 80. In window. Closed product update with no technical report."
+    },
+    {
+      "id": "c20261203-anthropic-wellbeing-study",
+      "title": "Anthropic observational study: ~2,000 Claude users surveyed on wellbeing, ~600 followed up six months later",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+          "publishedAt": "2026-12-02T18:14:24Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 70,
+        "technicalDepth": 55,
+        "reproducibility": 40,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.5. < 80. In window. Social-science study, observational, not an AI capability breakthrough."
+    },
+    {
+      "id": "c20261203-google-hardwaredx",
+      "title": "Google Research HardwareDx: automated hardware fault diagnosis across 50+ ML clusters; up to 28% faster cluster QA and 18% less repair downtime in live A/B tests",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleResearch/status/2128188069178437849",
+          "publishedAt": "2026-12-02T18:02:30Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 58,
+        "technicalDepth": 65,
+        "reproducibility": 35,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.75. < 80. In window. Internal infrastructure system; not reproducible outside Google."
+    },
+    {
+      "id": "c20261203-mistral-output-watermarking",
+      "title": "Mistral turns on AI output marking and detection across products and API (mistral.ai/verify)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2128416994567348586",
+          "publishedAt": "2026-12-03T09:12:10Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://mistral.ai/news/content-authenticity/",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 68,
+        "technicalDepth": 45,
+        "reproducibility": 45,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.75. < 80. In window. Product/policy feature."
+    },
+    {
+      "id": "c20261203-gnani-evon-v3-5",
+      "title": "Gnani AI Evon v3.5: 30B-class (about 3.6B active) Indic LLM for 30 Indian languages via API, MILU 79.2 (self-reported)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GnaniAi/status/2128416468803162394",
+          "publishedAt": "2026-12-03T09:10:04Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 45,
+        "reproducibility": 35,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.5. < 80. In window. API-only; built on NVIDIA Nemotron per third-party post; benchmarks self-reported."
+    },
+    {
+      "id": "c20261203-stepfun-step-5-pro-pretraining",
+      "title": "StepFun: Step 5 Pro finished pretraining; base model leads 13 knowledge benchmarks (67.67% AA-Omniscience Public)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/StepFun_ai/status/2128494618778169811",
+          "publishedAt": "2026-12-03T14:20:37Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 65,
+        "technicalDepth": 30,
+        "reproducibility": 10,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.75. < 80. In window. Progress update only; no model, weights or paper."
+    },
+    {
+      "id": "c20261203-discovery-loop-seed",
+      "title": "Jeff Dean Discovery Loop raises a $1.2B seed round (Radical, Khosla; Oriol Vinyals, Quoc Le, Sanjay Ghemawat co-founders)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/JeffDean/status/2128148742809497633",
+          "publishedAt": "2026-12-02T15:26:14Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 80,
+        "technicalDepth": 15,
+        "reproducibility": 0,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 44.0. Out of window (Jeff Dean post 2026-12-02T15:26:14Z, before 16:00Z) and funding news, not a technical result."
+    },
+    {
+      "id": "c20261203-lyra-326m-from-scratch",
+      "title": "Lyra: 326M decoder-only Transformer trained from scratch on 6.4B tokens on a single RTX 3060 Ti (Apache-2.0)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/luka0x12/Lyra",
+          "publishedAt": "2026-12-02T20:52:39Z",
+          "retrievedAt": "2026-12-04T01:25:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 198,
+        "license": "Apache-2.0",
+        "commit": null
+      },
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 60,
+        "technicalDepth": 55,
+        "reproducibility": 85,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.75. < 80. In window (created 2026-12-02T20:52:39Z, 198 stars). Educational hobby project."
+    }
+  ]
+}
