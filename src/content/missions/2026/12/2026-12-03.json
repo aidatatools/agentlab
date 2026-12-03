@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261203-001",
+  "date": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-12-03 (Asia/Taipei; UTC window 2026-12-02T16:00:00Z to 2026-12-03T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "No-publish decision (low-signal day)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-20261204T0116-minim4-daily-2026-12-03"
+  },
+  "selection": {
+    "candidatesEvaluated": 24,
+    "selectedCandidateId": null,
+    "selectionScore": null,
+    "rankingArtifact": "data/candidates/2026-12-03.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261203-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261203-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261203-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261203-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git status clean; checkout main; pull --ff-only (already up to date at abfac0b, PR #54 and #55 merged); create branch daily/2026-12-03; GitHub App key file present",
+      "tool": "git",
+      "status": "success",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for window 2026-12-02T16:00Z..2026-12-03T16:00Z: X news search (3 queries, 25 stories each), X post searches (official lab accounts, named releases, pre-window checks); arXiv export API cs.AI/LG/CL/CV/RO submittedDate-desc (400 returned, newest 2026-12-02T18:59:55Z, 106 in window; first plain-http call returned 301 and was retried over https; RSS cs.* also fetched, latest announce Thu 03 Dec); GitHub search repos created in window with stars>40 (150 hits, mostly spam/clones); Hugging Face model, dataset and blog APIs",
+      "tool": "gh + curl + X MCP",
+      "status": "success",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify top candidates: Ai2 MolmoWeb 2 blog, GitHub README/commits and HF repo dates (found first public before window start); HF Molmo 3 article, model API, allenai datasets and repos; Crashtral arXiv abstract; MiniCPM5 HF API, commits and derivative repo dates; MiniMax-M4 GitHub README (weights not released); SubQ Savant blog; dedupe against prior candidate files",
+      "tool": "curl, gh api, X MCP",
+      "status": "success",
+      "startedAt": null,
+      "finishedAt": "2026-12-03T17:21:47Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 24-candidate JSON (no eligible in-window candidate >= 80, no article) and mission awaiting_review",
+      "tool": "python",
+      "status": "success",
+      "startedAt": "2026-12-03T17:21:47Z",
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-03T17:23:07Z",
+      "finishedAt": "2026-12-03T17:23:11Z",
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token, open PR requesting chuangtc",
+      "tool": "git + GitHub API",
+      "status": "success",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "passed",
+      "artifact": ".reports/2026-12-03/validate.log"
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "passed",
+      "artifact": ".reports/2026-12-03/unittest.log"
+    },
+    {
+      "name": "npm run check",
+      "status": "passed",
+      "artifact": ".reports/2026-12-03/astro-check.log"
+    },
+    {
+      "name": "npm run build",
+      "status": "passed",
+      "artifact": ".reports/2026-12-03/astro-build.log"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-12-03 from origin/main@abfac0b"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: allen_ai 2128523607835807865 and 2128163475713106245, roemsgaard 2128157088324939881, trendarium 2128518843110691118, MiniMax_AI 2128508504067436763, OpenBMB 2128481966773452987, MistralAI 2128490064321679480, alex_whedon 2128158992551587996, JeffDean 2128148742809497633; X news clusters 2128183920151708108, 2128496028881928677, 2128446314761589189, 2128506003062915154"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "gh api search/repositories created:2026-12-02T16:00:00Z..2026-12-03T16:00:00Z stars:>40; gh api repos/allenai/molmoweb, MiniMax-AI/MiniMax-M4, OpenBMB/MiniCPM, wrong-nebula/forma, luka0x12/Lyra, orgs/allenai/repos"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query cat:cs.AI/LG/CL/CV/RO sortBy=submittedDate desc max_results=400: newest 2026-12-02T18:59:55Z, 106 in window (papers submitted after 2026-12-02T19:00Z not yet announced at run time); https://rss.arxiv.org/rss/cs.AI etc."
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://allenai.org/blog/molmoweb2; https://github.com/allenai/molmoweb; https://huggingface.co/api/models/allenai/molmoweb2_27B; https://huggingface.co/blog/allenai/molmo3; https://huggingface.co/api/models/allenai/Molmo3-8B; https://arxiv.org/abs/2612.04257; https://huggingface.co/api/models/openbmb/MiniCPM5-15B-A2.5B/commits/main; https://github.com/MiniMax-AI/MiniMax-M4; https://subq.ai/introducing-subq-savant"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-03.json"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-12-03/validate.log"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "https://github.com/aidatatools/agentlab/pulls (opened by this run; see PR for number)"
+    }
+  ],
+  "outcome": {
+    "articleId": null,
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "24 candidates captured with original URLs and timestamps (X 12, arXiv 9, GitHub 2, Hugging Face 1)",
+      "Top items verified against Ai2 blog, GitHub and HF APIs, arXiv abstracts and the MiniMax-M4 README",
+      "Window edges checked to the minute: MolmoWeb 2 was first public before 16:00Z on 12-02, Molmo 3 at 15:55Z on 12-03",
+      "No breakthrough invented on a low-signal day"
+    ],
+    "failures": [
+      "MolmoWeb 2 (81.95) belongs to the 2026-12-02 window and was missed by that run; flagged for a backfill decision instead of being published here",
+      "arXiv index only covers submissions up to 2026-12-02T18:59:55Z at run time; later in-window papers will appear on 2026-12-04",
+      "First arXiv API call over http returned 301 and had to be retried over https",
+      "Molmo 3 data and training code were not yet visible on HF/GitHub when checked"
+    ],
+    "lessonsLearned": [
+      "Ai2 announcements land at about 16:00Z (00:00 Taipei), right on the window edge, so check GitHub push and first-mention times",
+      "A model whose weights ship weeks later (Crashtral, MiniMax M4) scores low on reproducibility"
+    ],
+    "nextActions": [
+      "chuangtc review on DEV then merge",
+      "Jason to decide on backfilling MolmoWeb 2 into the 2026-12-02 window",
+      "Re-check MiniMax M4 when weights ship and Molmo 3 when data/code land",
+      "Re-check arXiv on the next run for papers submitted after 2026-12-02T18:59:55Z"
+    ]
+  }
+}
