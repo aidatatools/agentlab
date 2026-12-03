@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">A web agent improved by reinforcement learning on live websites, illustrative</title>
+  <desc id="d">Abstract illustration: a screenshot goes into a vision-language agent that emits one browser action; a judge scores the whole browsing trajectory in a single call and sends a reward back; the pipeline runs supervised fine-tuning stage 1, stage 2, then reinforcement learning. Not an official Ai2 image.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#101a14"/><stop offset="100%" stop-color="#1b2c3a"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g stroke="#8fd9b3" stroke-width="2" fill="#10281d">
+    <rect x="70" y="170" width="260" height="190" rx="14"/>
+    <rect x="450" y="200" width="250" height="130" rx="14"/>
+    <rect x="830" y="170" width="260" height="190" rx="14"/>
+  </g>
+  <g stroke="#8fd9b3" stroke-width="2" fill="#173a2a"><rect x="90" y="190" width="220" height="24" rx="6"/><rect x="90" y="228" width="140" height="16" rx="4"/><rect x="90" y="256" width="180" height="16" rx="4"/><rect x="90" y="284" width="100" height="40" rx="8"/></g>
+  <g font-family="sans-serif" font-size="22" fill="#d4ffe8">
+    <text x="130" y="390">screenshot + task</text>
+    <text x="488" y="258">web agent</text>
+    <text x="478" y="290" font-size="18" fill="#8fd9b3">4B / 9B / 27B</text>
+    <text x="856" y="236">browser action</text>
+    <text x="856" y="270" font-size="18" fill="#8fd9b3">click, type, scroll, URL</text>
+  </g>
+  <g stroke="#d4ffe8" stroke-width="3" fill="none"><path d="M330 265 L450 265"/><path d="M700 265 L830 265"/><path d="M960 360 C960 480 600 480 580 330" stroke-dasharray="8 6"/></g>
+  <text x="640" y="500" font-family="sans-serif" font-size="18" fill="#8fd9b3">one judge call per whole trajectory, reward back (RL on live sites)</text>
+  <text x="70" y="86" font-family="sans-serif" font-size="22" fill="#8fd9b3">SFT stage 1 -&gt; SFT stage 2 -&gt; async RL</text>
+  <text x="60" y="560" font-family="sans-serif" font-size="30" fill="#e8fff2">RL for open visual web agents (illustrative)</text>
+  <text x="60" y="598" font-family="sans-serif" font-size="20" fill="#8fd9b3">AgentLab original illustration, not an official Ai2 image</text>
+</svg>
