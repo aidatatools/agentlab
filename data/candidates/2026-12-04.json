@@ -1,0 +1,649 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261204-qwen4-35b-a3b-open-weights",
+  "candidates": [
+    {
+      "id": "c20261204-qwen4-35b-a3b-open-weights",
+      "title": "Alibaba Qwen4-35B-A3B: first small open-weight Qwen4 model (Apache-2.0), native multimodal MoE with 35B total / ~3B active plus 20B n-gram embedding, 1M native context; Artificial Analysis ranks it the most intelligent model under 150B parameters",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+          "publishedAt": "2026-12-04T02:06:17Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "publishedAt": "2026-12-04T01:54:41Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/blog/qwen4",
+          "publishedAt": "2026-12-04T02:47:30Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2128682939198374000",
+          "publishedAt": "2026-12-04T02:48:56Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/rasbt/status/2128877203689521377",
+          "publishedAt": "2026-12-04T15:40:52Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 94,
+        "technicalDepth": 82,
+        "reproducibility": 92,
+        "credibility": 90
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 86.1. Selected. In window: the HF repo Qwen/Qwen4-35B-A3B was created privately 2026-12-03T02:45Z, its LICENSE commit landed 2026-12-04T01:54:41Z, the first public X sightings of the weights are 2026-12-04T02:01-02:03Z and the official @Alibaba_Qwen announcement is 02:06:17Z (about 20k likes); no earlier AgentLab candidate covers it (11-19 only had the Qwen4-Max API). Verified on primary sources: HF API (private=false, gated=false, license apache-2.0, ~56.8B safetensors parameters), model card (40 layers = 10 x (3 Gated DeltaNet + 1 Qwen Sparse Attention), 256 experts with 8 routed + 1 shared, 10M-entry n-gram embedding at layer 2, 2B MTP, 1,048,576-token context, reasoning_effort xhigh/high/low/off), HF blog with day-0 transformers, llama.cpp, vLLM, SGLang, MLX support. Independent evidence: Artificial Analysis Intelligence Index 25 vs 20 for Inkling 2 Mini and Qwen3.8 27B, $0.55 per task; Sebastian Raschka measured 4.8x faster generation than Qwen3.8-27B on a DGX Spark with llama.cpp Q4_K_M. Caveats: Qwen benchmark chart is self-reported (image only); model card says 3B activated while the HF blog says ~3.8B active; architecture previewed earlier in Qwen3.8-Flash-Next, so the breakthrough is efficiency and openness rather than a new frontier."
+    },
+    {
+      "id": "c20261204-bfl-flung-8b",
+      "title": "Black Forest Labs Flung 8B: language flow model drafting 128 tokens at once and refining in parallel, up to 6.5 tokens per forward pass",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "publishedAt": "2026-12-04T09:17:50Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2128814832187298088",
+          "publishedAt": "2026-12-04T11:33:02Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 75,
+        "technicalDepth": 72,
+        "reproducibility": 70,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.75. < 80. In window (HF repo created 2026-12-04T09:17Z, ungated, CC-BY-NC-4.0). Interesting non-autoregressive text model from an image lab; speed claims self-reported, non-commercial license, quality vs AR baselines not independently checked."
+    },
+    {
+      "id": "c20261204-google-medgemma-2",
+      "title": "Google MedGemma 2 (built on Gemma 4): open multimodal health models, 26B-A4B and E4B variants, for clinical app developers",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+          "publishedAt": "2026-12-03T17:08:08Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Google/status/2128538250834772238",
+          "publishedAt": "2026-12-03T17:13:59Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+          "publishedAt": "2026-12-01T10:30:53Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 72,
+        "technicalDepth": 70,
+        "reproducibility": 65,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.25. < 80. In window (official posts 2026-12-03T17:08Z and 17:13Z; HF repo created privately 12-01, last modified 12-03T17:49Z). Weights are gated (gated=auto) under Health AI Developer Foundations terms (license: other). Incremental successor to MedGemma; medical claims self-reported."
+    },
+    {
+      "id": "c20261204-microsoft-sico-gui",
+      "title": "Microsoft Sico-GUI 0.8B-9B: open (MIT) Android GUI agents fine-tuned from Qwen3.5 via data-model co-evolution; AndroidWorld 45.4% -> 61.5% for 9B (self-reported)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+          "publishedAt": "2026-12-04T07:06:55Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ai_sico/status/2128867046289190952",
+          "publishedAt": "2026-12-04T15:00:30Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/MiaAI_lab/status/2128813270886744471",
+          "publishedAt": "2026-12-04T11:26:49Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 68,
+        "reproducibility": 80,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.6. < 80. In window (HF repos created 2026-12-04T07:06Z, MIT, ungated). AndroidWorld gains are self-reported and, per an X reader of the card, in-domain (tasks from the same apps)."
+    },
+    {
+      "id": "c20261204-arxiv-agentic-data-curation",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.06252",
+          "publishedAt": "2026-12-03T18:43:37Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 68,
+        "technicalDepth": 65,
+        "reproducibility": 55,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.25. < 80. In window; title and date from arXiv API only."
+    },
+    {
+      "id": "c20261204-naver-seoul-world-model-2",
+      "title": "NAVER AI Lab Seoul World Model 2: agentic world simulator producing geospatially grounded city simulations",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2128763543327551781",
+          "publishedAt": "2026-12-04T08:09:13Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 45,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.25. < 80. Seen via a HuggingPapers post; paper and code not verified this run."
+    },
+    {
+      "id": "c20261204-embodiverse-benchmark",
+      "title": "EmbodiVerse (MirroS, NVIDIA and partners): 1,000 tasks across 143 robot embodiments with sensor and actuator faults",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2128582066186911885",
+          "publishedAt": "2026-12-03T20:08:06Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 65,
+        "technicalDepth": 62,
+        "reproducibility": 60,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.15. < 80. In window (2026-12-03T20:08Z). Benchmark release; not verified on primary source."
+    },
+    {
+      "id": "c20261204-arxiv-video-world-models-50-gpu-hours",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.06312",
+          "publishedAt": "2026-12-03T18:59:23Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 65,
+        "technicalDepth": 62,
+        "reproducibility": 60,
+        "credibility": 62
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.85. < 80. In window; arXiv API metadata only."
+    },
+    {
+      "id": "c20261204-deepseek-systemic-risk-policy",
+      "title": "DeepSeek Systemic Risk Management Policy summary: three risk tiers; models at or above the frontier on cyber, chem/bio, manipulation or loss of control will not get open weights without a documented safety margin",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/WuBistro2/status/2128797898389295126",
+          "publishedAt": "2026-12-04T10:25:44Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/samsom32450/status/2128819034837971351",
+          "publishedAt": "2026-12-04T11:49:44Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/harden_369741/status/2128778935672398259",
+          "publishedAt": "2026-12-04T09:10:23Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 78,
+        "technicalDepth": 55,
+        "reproducibility": 40,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.0. < 80. Policy dated 2026-12-03 per X summaries (13 pages); the exact publication time and the primary DeepSeek URL were not verified this run, so window placement is uncertain. Policy news, not a technical breakthrough."
+    },
+    {
+      "id": "c20261204-github-vibeos",
+      "title": "DimitriFourny/vibeOS: from-scratch arm64 OS in Rust with a desktop, written entirely by LLMs (739 KiB kernel, zero dependencies)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/DimitriFourny/vibeOS",
+          "publishedAt": "2026-12-04T07:40:42Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Rust",
+        "stars": 215,
+        "license": "MIT",
+        "commit": "95012b38d2"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 72,
+        "technicalDepth": 55,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.0. < 80. Repo created in window, ~214 stars on day one; demonstration of LLM-written systems code, claims not audited."
+    },
+    {
+      "id": "c20261204-nvidia-anyflow-2",
+      "title": "NVIDIA AnyFlow 2.0: large-scale video diffusion distillation with distributional trajectory regression",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/_akhaliq/status/2128752756387422376",
+          "publishedAt": "2026-12-04T07:26:22Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 60,
+        "technicalDepth": 62,
+        "reproducibility": 50,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.4. < 80. Paper promotion; not verified on arXiv this run."
+    },
+    {
+      "id": "c20261204-tencent-wegen2",
+      "title": "Tencent WeGen2: unified pixel-space generation/editing model, 61B total / ~7B active",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2128645964592193663",
+          "publishedAt": "2026-12-04T00:22:00Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 62,
+        "technicalDepth": 60,
+        "reproducibility": 45,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.25. < 80. Seen via HuggingPapers; tencent/WeGen2 HF API returned 401 (exact repo id unverified)."
+    },
+    {
+      "id": "c20261204-meta-perception-encoder-detection",
+      "title": "Meta releases a detection-tuned Perception Encoder on Hugging Face (claimed COCO detection SOTA)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2128724592323592515",
+          "publishedAt": "2026-12-04T05:34:27Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2128644697421750499",
+          "publishedAt": "2026-12-04T00:16:58Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 55,
+        "technicalDepth": 55,
+        "reproducibility": 70,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.25. < 80. Incremental release of an existing encoder family; claims not checked."
+    },
+    {
+      "id": "c20261204-openai-measuring-alignment",
+      "title": "OpenAI post on measuring alignment: combining fixed-task evals, monitoring and other methods",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2128551052429635794",
+          "publishedAt": "2026-12-03T18:04:52Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 65,
+        "technicalDepth": 55,
+        "reproducibility": 35,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.0. < 80. In window (2026-12-03T18:04Z). Methodology write-up, no new release to reproduce."
+    },
+    {
+      "id": "c20261204-arxiv-fireant",
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.06285",
+          "publishedAt": "2026-12-03T18:54:57Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 60,
+        "technicalDepth": 60,
+        "reproducibility": 50,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.0. < 80. In window; arXiv API metadata only."
+    },
+    {
+      "id": "c20261204-arxiv-linear-representation-hypothesis",
+      "title": "Linear? Representation? Hypothesis?",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.06321",
+          "publishedAt": "2026-12-03T18:59:56Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 60,
+        "technicalDepth": 60,
+        "reproducibility": 55,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.25. < 80. In window; interpretability critique, arXiv API metadata only."
+    },
+    {
+      "id": "c20261204-github-personal-agent-bench",
+      "title": "traceroot-ai/personal-agent-bench: Harbor-native benchmark of everyday money tasks for personal agents",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/traceroot-ai/personal-agent-bench",
+          "publishedAt": "2026-12-03T22:35:08Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 10,
+        "license": "MIT",
+        "commit": "f46763fe1d"
+      },
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 50,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 50.25. < 80. New small benchmark repo."
+    },
+    {
+      "id": "c20261204-transformers-v5-26-0",
+      "title": "huggingface/transformers v5.26.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+          "publishedAt": "2026-12-04T02:09:29Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 50,
+        "technicalDepth": 40,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.75. < 80. Routine release in window."
+    },
+    {
+      "id": "c20261204-arxiv-learning-experiential-knowledge",
+      "title": "Learning to Learn Experiential Knowledge",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.06319",
+          "publishedAt": "2026-12-03T18:59:55Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 55,
+        "technicalDepth": 55,
+        "reproducibility": 45,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.5. < 80. In window; arXiv API metadata only."
+    },
+    {
+      "id": "c20261204-bfl-flux-3-1-image",
+      "title": "Black Forest Labs FLUX 3.1 Image: up 14 places on Artificial Analysis T2I and editing leaderboards, price cut up to 69%",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2128584872960888950",
+          "publishedAt": "2026-12-03T20:19:15Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 60,
+        "technicalDepth": 40,
+        "reproducibility": 30,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.5. < 80. In window (2026-12-03T20:19Z). Product/API update; ranking from Artificial Analysis."
+    },
+    {
+      "id": "c20261204-hf-containers",
+      "title": "Hugging Face launches containers: OCI/Docker images hosted next to models, datasets and Spaces",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/huggingface/status/2128879369602867696",
+          "publishedAt": "2026-12-04T15:49:29Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 55,
+        "technicalDepth": 40,
+        "reproducibility": 60,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 46.75. < 80. In window (15:49Z). Infrastructure product launch."
+    },
+    {
+      "id": "c20261204-github-qwen4-fast",
+      "title": "extra2byte/qwen4-fast: claims ~2x stock vLLM speed for Qwen4-35B-A3B on one 48 GB GPU",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/extra2byte/qwen4-fast",
+          "publishedAt": "2026-12-04T11:42:01Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 3,
+        "license": "Apache-2.0",
+        "commit": "aa3091c07c"
+      },
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 55,
+        "technicalDepth": 50,
+        "reproducibility": 55,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 45.0. < 80. Community optimization, unverified."
+    },
+    {
+      "id": "c20261204-openai-codex-0-174-0",
+      "title": "openai/codex rust-v0.174.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+          "publishedAt": "2026-12-04T02:05:06Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 40,
+        "technicalDepth": 30,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 41.5. < 80. Routine release in window."
+    },
+    {
+      "id": "c20261204-gemini-4-neon-search",
+      "title": "Gemini 4 Neon rolling out in Google Search AI Mode for AI Pro and Ultra subscribers",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Google/status/2128672364518887798",
+          "publishedAt": "2026-12-04T02:06:55Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 60,
+        "technicalDepth": 20,
+        "reproducibility": 10,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 38.0. < 80. Product rollout of an existing model."
+    },
+    {
+      "id": "c20261204-openai-foundation-frontier-for-all",
+      "title": "OpenAI Foundation commits $100M to Frontier for All for nonprofits",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2128580034936087028",
+          "publishedAt": "2026-12-03T20:00:02Z",
+          "retrievedAt": "2026-12-05T01:28:43+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 10,
+        "interestingness": 45,
+        "technicalDepth": 10,
+        "reproducibility": 10,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 26.75. < 80. Funding news, not research."
+    }
+  ]
+}
