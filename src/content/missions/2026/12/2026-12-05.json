@@ -1,0 +1,245 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261205-001",
+  "date": "2026-12-05",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-12-05 (Asia/Taipei), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Article (status published) for the selected candidate",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-05-20261206T0115+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 21,
+    "selectedCandidateId": "c20261205-goedel-prover-v3",
+    "selectionScore": 82.9,
+    "rankingArtifact": "data/candidates/2026-12-05.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261205-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261205-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261205-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261205-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261205-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-img-20261205-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git checkout main, pull --ff-only (main at aa25f1e, merge of PR #58), create branch daily/2026-12-05; tree clean at start; GitHub App key file present",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-05T17:16:14Z",
+      "finishedAt": "2026-12-05T17:16:14Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for window 2026-12-04T16:00Z..2026-12-05T16:00Z: X news search and full-archive post searches (open releases, papers/repos, 25 lab and analyst accounts, targeted follow-ups); GitHub repo search created in window (7 queries, 'all' dominated by spam repos) and releases of 30 tracked repos (39 in window, mostly prereleases); Hugging Face org listings (0 new repos from 40 orgs) and trending; arXiv export API (cs.AI/LG/CL/MA/RO, submittedDate window) returned 0 entries because the index ends at 2026-12-03T18:59:57Z (Saturday window, announcement lag)",
+      "tool": "gh + python urllib + X tools",
+      "status": "success",
+      "startedAt": "2026-12-05T17:16:14Z",
+      "finishedAt": "2026-12-05T17:17:03Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify top candidates on primary sources: Goedel-Prover-V3 project page, GitHub commit history and tree (first commit 2026-12-04T19:45:46Z), HF API and commits for model, FP8 model and dataset (public, ungated, apache-2.0, base Qwen3.8-27B), model card, earliest X mentions (first public 20:10:22Z); Anthropic research page; SGLang v1.0.0 release; google-deepmind/formal-papers repo; Chronos-3 HF repos; ViewNext repo; arXiv 2612.03411 and 2610.17331",
+      "tool": "gh + curl + X tools",
+      "status": "success",
+      "startedAt": "2026-12-05T17:16:14Z",
+      "finishedAt": "2026-12-05T17:19:00Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 21-candidate JSON, original SVG cover and the Traditional Chinese article (status published) for Goedel-Prover-V3 (82.9); all other candidates below 80 or out of window",
+      "tool": "python + shell on minim4",
+      "status": "success",
+      "startedAt": "2026-12-05T17:21:33Z",
+      "finishedAt": "2026-12-05T17:23:17Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-05T17:23:17Z",
+      "finishedAt": "2026-12-05T17:23:21Z",
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token (in-memory URL), open PR and request chuangtc via requested_reviewers API",
+      "tool": "git + GitHub API",
+      "status": "not_run",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "passed",
+      "artifact": ".reports/2026-12-05/validate.log"
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "passed",
+      "artifact": ".reports/2026-12-05/unittest.log"
+    },
+    {
+      "name": "npm run check",
+      "status": "passed",
+      "artifact": ".reports/2026-12-05/astro-check.log"
+    },
+    {
+      "name": "npm run build",
+      "status": "passed",
+      "artifact": ".reports/2026-12-05/astro-build.log"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-12-05 from origin/main aa25f1e"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: parksimon0808 2128945025480597656, danqi_chen 2128957946726154547, tomas__ortega 2128948011510153654, AnthropicAI 2128932614069444731, ArtificialAnlys 2128897423720202341, zhiwen_fan_ 2128941467645460618, AmazonScience 2128980182312599838, vercel_dev 2129056611050070019, abhinavflac 2129007982927302979"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "GitHub search/repositories created:2026-12-04T16:00:00Z..2026-12-05T16:00:00Z (7 queries) and releases of 30 tracked repos (.reports/2026-12-05/gh_new_repos.json, gh_releases_window.txt)"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query search_query=(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.RO) AND submittedDate:[202612041600 TO 202612051600] -> 0 entries; newest indexed submission 2026-12-03T18:59:57Z (.reports/2026-12-05/arxiv.xml, arxiv_entries.json)"
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://princeton-pli.github.io/Goedel-Prover-V3; https://api.github.com/repos/princeton-pli/Goedel-Prover-V3 (commits, tree, readme); https://huggingface.co/api/models/PrincetonPLI/Goedel-Prover-V3 (+ /commits/main, -FP8, dataset); https://www.anthropic.com/research/measuring-capabilities-pacing-frontier (.reports/2026-12-05/verify_goedel.txt, verify2.txt)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-05.json"
+    },
+    {
+      "id": "ev-article",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/goedel-prover-v3-lean-agent.md"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-12-05/tests.json"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "pending"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261205-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "in_review"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "21 candidates with original URLs and timestamps (X 13, GitHub 6, arXiv 1 out of window, Hugging Face 1)",
+      "Placed Goedel-Prover-V3 in window from GitHub first-commit time, HF commit history and an X full-archive search for earlier mentions, not from repo creation dates",
+      "Recorded caveats honestly: self-reported scores, pass@4 vs pass@1, training code not yet released"
+    ],
+    "failures": [
+      "arXiv export only indexed submissions up to 2026-12-03T18:59:57Z, so no in-window arXiv papers were visible (weekend lag)",
+      "Several candidates (HarnessTax, AWS Project C2, Multiverse Ash, FlashRobo) were seen only via secondary posts and not verified on primary sources",
+      "AgentLab did not run the model (codeStatus not_run)"
+    ],
+    "lessonsLearned": [
+      "GitHub repo created_at can predate public release by days; use first commit time and first public announcement",
+      "Chronos-3 HF repos predate the blog post; window placement needs the first public artifact, which was not established"
+    ],
+    "nextActions": [
+      "chuangtc review on DEV then merge",
+      "Watch for an independent re-run of Goedel-Prover-V3 and its arXiv technical report and training code"
+    ]
+  }
+}

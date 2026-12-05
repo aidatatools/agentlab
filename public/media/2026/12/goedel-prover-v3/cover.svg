@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Abstract agent loop: write proof, compile with Lean, read errors, retry">
+<rect width="1200" height="630" fill="#0f172a"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="60" y="80" fill="#e2e8f0" font-size="34" font-weight="700">Goedel-Prover-V3</text>
+<text x="60" y="118" fill="#94a3b8" font-size="20">27B Lean agent loop on one GPU (illustration)</text>
+</g>
+<g fill="none" stroke-width="4">
+<circle cx="600" cy="370" r="170" stroke="#334155"/>
+<path d="M600 200 A170 170 0 0 1 770 370" stroke="#22d3ee"/>
+<path d="M770 370 A170 170 0 0 1 600 540" stroke="#a78bfa"/>
+<path d="M600 540 A170 170 0 0 1 430 370" stroke="#f472b6"/>
+<path d="M430 370 A170 170 0 0 1 600 200" stroke="#34d399"/>
+</g>
+<g font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#e2e8f0">
+<rect x="520" y="178" width="160" height="44" rx="8" fill="#0e7490"/><text x="548" y="207">write proof</text>
+<rect x="700" y="348" width="160" height="44" rx="8" fill="#6d28d9"/><text x="728" y="377">lake build</text>
+<rect x="520" y="518" width="160" height="44" rx="8" fill="#be185d"/><text x="545" y="547">read errors</text>
+<rect x="340" y="348" width="160" height="44" rx="8" fill="#047857"/><text x="380" y="377">retry</text>
+<text x="560" y="378" fill="#94a3b8" font-size="26">theorem</text>
+</g>
+<g font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#cbd5e1">
+<text x="900" y="250">PutnamBench 665/672</text>
+<text x="900" y="290">FATE-X 59/100</text>
+<text x="900" y="330">ArXivLean 17/46</text>
+<text x="900" y="370">(self-reported)</text>
+</g>
+<text x="60" y="610" fill="#64748b" font-family="Helvetica, Arial, sans-serif" font-size="14">AgentLab original illustration, not an official Princeton image</text>
+</svg>
