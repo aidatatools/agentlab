@@ -1,0 +1,567 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261205-goedel-prover-v3",
+  "candidates": [
+    {
+      "id": "c20261205-goedel-prover-v3",
+      "title": "Princeton PLI Goedel-Prover-V3: open 27B Lean 4 theorem-proving agent (SFT of Qwen3.8-27B on mini-Lean-agent trajectories) proving 665/672 PutnamBench, 59/100 FATE-X and 17/46 research-level ArXivLean theorems on a single GPU; Apache-2.0 weights, training data and inference/eval code released",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/parksimon0808/status/2128945025480597656",
+          "publishedAt": "2026-12-04T20:10:22Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://princeton-pli.github.io/Goedel-Prover-V3",
+          "publishedAt": "2026-12-04T19:45:46Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/PrincetonPLI/Goedel-Prover-V3",
+          "publishedAt": "2026-12-04T18:53:16Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/princeton-pli/Goedel-Prover-V3",
+          "publishedAt": "2026-12-04T19:45:46Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/danqi_chen/status/2128957946726154547",
+          "publishedAt": "2026-12-04T21:01:43Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/tomas__ortega/status/2128948011510153654",
+          "publishedAt": "2026-12-04T20:22:14Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 3,
+        "license": "Apache-2.0",
+        "commit": "9157fcfd78"
+      },
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 80,
+        "technicalDepth": 88,
+        "reproducibility": 86,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 82.9. Selected. In window: the GitHub repo princeton-pli/Goedel-Prover-V3 got its project website commit 2026-12-04T19:45:46Z and setup/inference/eval code at 19:54:48Z; (the repo itself was created 2026-11-29T22:53Z but its first commit is that 19:45:46Z website commit); the HF model repos (created 2026-12-03T21:22Z, no public mention before release) were last modified 18:53Z; the first public X announcement is Simon Park's post at 2026-12-04T20:10:22Z, followed by co-authors Tomas Ortega (20:22Z) and Danqi Chen (21:01Z); an X full-archive search found no earlier mention of Goedel-Prover-V3; not in any earlier AgentLab candidate file. Verified on primary sources: project page (authors from Princeton PLI and Rutgers incl. Sanjeev Arora, Danqi Chen, Liam Fowl; table PutnamBench 665@4, FATE-H 95@1, FATE-X 59@1, ArXivLean 0626 17@1 of 46; SFT of ~5,000 DeepSeek-V4.1-Flash trajectories, ~1B tokens, two curriculum iterations), HF API (PrincetonPLI/Goedel-Prover-V3 and -FP8 public, ungated, apache-2.0, base Qwen/Qwen3.8-27B, 27.36B safetensors params; dataset PrincetonPLI/Goedel-Prover-V3-train), GitHub repo tree (mini_lean harness, Apptainer sandbox, Comparator-based scoring, eval scripts for PutnamBench/FATE/ArXivLean, Apache-2.0). Caveats: all scores are self-reported (proofs are Lean-checked with Comparator, but no independent re-run yet); PutnamBench uses pass@4 while others are pass@1; data pipeline and training code are 'coming soon'; the comparison to Claude-Opus-5 and GPT-5.6-Sol relies on MathArena numbers; the ArXivLean set has only 46 problems."
+    },
+    {
+      "id": "c20261205-google-deepmind-formal-papers",
+      "title": "Google DeepMind formal-papers + PaperLib: open collection of AI-generated, Lean-kernel-checked formalizations of research papers, with unproved literature results isolated as tagged 'megatheorem' axioms",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "publishedAt": "2026-12-04T17:14:54Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 24,
+        "license": "Apache-2.0",
+        "commit": "73c76b4ba5"
+      },
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 72,
+        "technicalDepth": 70,
+        "reproducibility": 75,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.85. < 80. In window (repo created 2026-12-04T17:14:54Z, Copybara import 22:43Z, Apache-2.0). README states the formalizations were generated autonomously by AI and warns to expect mistakes in definitions and statements; megatheorems are axioms, so results depend on unproved statements. No official DeepMind announcement or scale numbers were verified this run."
+    },
+    {
+      "id": "c20261205-anthropic-pretraining-loss-curve",
+      "title": "Anthropic (Jared Kaplan) publishes its pretraining loss curve and argues loss is a flawed pacing metric; says most Claude models released in 2026, including frontier ones, used under 1e26 training FLOPs",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+          "publishedAt": "2026-12-04T19:21:03Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "publishedAt": "2026-12-04T19:21:03Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 88,
+        "technicalDepth": 65,
+        "reproducibility": 35,
+        "credibility": 92
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.45. < 80. In window (official post 2026-12-04T19:21Z, page dated Dec 4). Rare disclosure and policy argument (loss vs ECI, Goodhart risk, RL shift), not a new technical result; loss scale not comparable across labs and not reproducible."
+    },
+    {
+      "id": "c20261205-chronos-3",
+      "title": "Amazon Chronos-3: time-series foundation model that can be steered with natural-language context (~30% lower forecast error with text, per Amazon)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AmazonScience/status/2128980182312599838",
+          "publishedAt": "2026-12-04T22:30:04Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/amazon/chronos-3-base",
+          "publishedAt": "2026-11-30T12:28:21Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 62,
+        "technicalDepth": 62,
+        "reproducibility": 75,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.65. < 80. Amazon Science blog post shared 2026-12-04T22:30Z, but the amazon/chronos-3-* HF repos were created 2026-11-27..30 and first public time was not established, so window placement is uncertain. Error reduction is self-reported."
+    },
+    {
+      "id": "c20261205-sglang-v1-0-0",
+      "title": "SGLang v1.0.0: first 1.x release, sgl-router 0.1.0 and experimental Rust frontend, up to 59% more per-GPU throughput for DeepSeek-V4.1-Flash PD on GB300, 12 new models",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+          "publishedAt": "2026-12-04T22:25:32Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 62,
+        "technicalDepth": 60,
+        "reproducibility": 90,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.5. < 80. In window (release published 2026-12-04T22:25:32Z). Major infrastructure milestone but incremental; throughput numbers are project-reported."
+    },
+    {
+      "id": "c20261205-viewnext-open-source",
+      "title": "ViewNeXt (phai-lab): camera-controlled video from one or a few photos with a single minimally steered video diffusion model; code open-sourced",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/zhiwen_fan_/status/2128941467645460618",
+          "publishedAt": "2026-12-04T19:56:14Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/phai-lab/ViewNext",
+          "publishedAt": "2026-11-16T17:13:48Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 77,
+        "license": "Apache-2.0",
+        "commit": "0305932a90"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 65,
+        "reproducibility": 75,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.5. < 80. Open-source release in window (2026-12-04T19:56Z; repo pushed 19:58Z), but the method was announced earlier (quoted post 2123852747627786355, ~2026-11-20) and the repo was created 2026-11-16; quality claims not independently checked."
+    },
+    {
+      "id": "c20261205-flashrobo",
+      "title": "FlashRobo: near-real-time VLM reasoning for robot control with a fully open-source recipe",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/wei_tianxin/status/2128994012157866331",
+          "publishedAt": "2026-12-04T23:25:01Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://xiyuanyang45.github.io/FlashRobo/",
+          "publishedAt": "2026-12-04T23:25:01Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 60,
+        "technicalDepth": 62,
+        "reproducibility": 65,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.65. < 80. Announced in window (2026-12-04T23:25Z); paper and code not verified this run."
+    },
+    {
+      "id": "c20261205-harnesstax-berkeley",
+      "title": "HarnessTax (Berkeley): 8 models across Claude Code, Codex and the 4-tool Pi agent (7,092 runs); one harness cost 2.1x more for similar pass rates",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/levalore/status/2129155929631318313",
+          "publishedAt": "2026-12-05T10:08:26Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 55,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.25. < 80. Seen only via a secondary X summary (2026-12-05T10:08Z); arXiv id and submission time not verified (arXiv index ends before window)."
+    },
+    {
+      "id": "c20261205-arxiv-usdcraft-v2",
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.03411",
+          "publishedAt": "2026-12-02T08:43:31Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/_akhaliq/status/2128906109482082545",
+          "publishedAt": "2026-12-04T17:35:44Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 60,
+        "technicalDepth": 62,
+        "reproducibility": 55,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.15. Out of window: arXiv v1 submitted 2026-12-02T08:43:31Z (promoted on X in window at 2026-12-04T17:35Z)."
+    },
+    {
+      "id": "c20261205-telegram-dictator",
+      "title": "Telegram Dictator: open-source AI agent for macOS running in its own Linux VM, usable with ChatGPT, Claude, OpenRouter or local models",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Creator_Toolbox/status/2128970772353794297",
+          "publishedAt": "2026-12-04T21:52:41Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 70,
+        "technicalDepth": 45,
+        "reproducibility": 70,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.5. Out of window: X post in window (2026-12-04T21:52Z) but related repos (e.g. a fan site and a Windows port) were created 2026-12-03, so the release predates the window; below 80 regardless."
+    },
+    {
+      "id": "c20261205-copilot-fusion-aa-coding-index",
+      "title": "GitHub Copilot Fusion (multi-model orchestration) leads Artificial Analysis Coding Agent Index at 60, a third of the cost per task of Claude Opus 5.5 in Claude Code",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2128897423720202341",
+          "publishedAt": "2026-12-04T17:01:13Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 75,
+        "technicalDepth": 40,
+        "reproducibility": 30,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.75. < 80. AA result posted in window (2026-12-04T17:01Z); Copilot Fusion product launch date not verified; closed product, benchmark by a third party."
+    },
+    {
+      "id": "c20261205-aws-project-c2",
+      "title": "AWS Project C2: LLMs plus automated reasoning find concurrency bugs; 800+ bugs across 22 open-source projects with runnable reproductions (gated access)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Josephyala/status/2128935126650310732",
+          "publishedAt": "2026-12-04T19:31:02Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 60,
+        "reproducibility": 25,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.5. < 80. Secondary X summary only (2026-12-04T19:31Z); primary AWS source not verified; access gated."
+    },
+    {
+      "id": "c20261205-multiverse-ash-vla",
+      "title": "Multiverse Computing Ash: compressed vision-language-action robot model running on an 8 GB edge board",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/2logics/status/2129087909592461354",
+          "publishedAt": "2026-12-05T05:38:08Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 60,
+        "technicalDepth": 50,
+        "reproducibility": 50,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.0. < 80. Secondary report (2026-12-05T05:38Z, says released Friday); primary source and weights not verified."
+    },
+    {
+      "id": "c20261205-tinsel-alpha-stealth",
+      "title": "Tinsel Alpha: free stealth small model (1M context, multimodal input) on OpenRouter, Vercel AI Gateway and OpenCode for coding agents and tool calling; network traces suggest Meta",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/abhinavflac/status/2129007982927302979",
+          "publishedAt": "2026-12-05T00:20:32Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vercel_dev/status/2129056611050070019",
+          "publishedAt": "2026-12-05T03:33:46Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/abhinavflac/status/2129033284688707874",
+          "publishedAt": "2026-12-05T02:01:05Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 75,
+        "technicalDepth": 35,
+        "reproducibility": 45,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 52.5. < 80. In window (first sightings ~2026-12-05T00:00Z, Vercel post 03:33Z). Anonymous API model; maker attribution is community speculation; no weights or technical report."
+    },
+    {
+      "id": "c20261205-aa-iphone-18-local-llm",
+      "title": "Artificial Analysis: iPhone 18 Pro generates tokens ~50% faster than iPhone 17 Pro across 33 small local models (llama.cpp)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2129013124951118239",
+          "publishedAt": "2026-12-05T00:40:58Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 60,
+        "technicalDepth": 45,
+        "reproducibility": 55,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 50.75. < 80. In window (2026-12-05T00:40Z). Hardware benchmark, not an AI breakthrough."
+    },
+    {
+      "id": "c20261205-vercel-labs-tui",
+      "title": "vercel-labs/tui: fast terminal apps in TypeScript compiled to native",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/vercel-labs/tui",
+          "publishedAt": "2026-12-05T01:34:25Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "TypeScript",
+        "stars": 285,
+        "license": "Apache-2.0",
+        "commit": "809573f2d1"
+      },
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 55,
+        "technicalDepth": 45,
+        "reproducibility": 75,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.0. < 80. Repo created in window; developer tooling, not AI research."
+    },
+    {
+      "id": "c20261205-hf-looped-qwen4-35b-a3b",
+      "title": "sliderforthewin/Looped-Qwen4-35B-A3B: community looped-layer variant of Qwen4-35B-A3B",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+          "publishedAt": "2026-12-05T00:03:40Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 45,
+        "reproducibility": 60,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 46.25. < 80. HF repo created in window; community derivative, no evaluation verified."
+    },
+    {
+      "id": "c20261205-mcp-servers-v2-7-0",
+      "title": "modelcontextprotocol/servers v2.7.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+          "publishedAt": "2026-12-05T09:05:24Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 45,
+        "technicalDepth": 35,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 45.25. < 80. Routine release in window."
+    },
+    {
+      "id": "c20261205-openhands-v1-49-0",
+      "title": "OpenHands v1.49.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0",
+          "publishedAt": "2026-12-05T02:16:40Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 45,
+        "technicalDepth": 35,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 45.25. < 80. Routine release in window."
+    },
+    {
+      "id": "c20261205-hindsight-hs-date-1",
+      "title": "Hindsight hs-date-1: small date-parsing model for memory recall queries, 98.7% vs 55.9% for dateparser+rules (self-reported), 16 languages",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/hindsightdotai/status/2128890743389319293",
+          "publishedAt": "2026-12-04T16:34:40Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 45,
+        "technicalDepth": 40,
+        "reproducibility": 55,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.0. < 80. In window (2026-12-04T16:34Z). Narrow product model, self-reported numbers."
+    },
+    {
+      "id": "c20261205-claude-code-v2-1-337",
+      "title": "anthropics/claude-code v2.1.337 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+          "publishedAt": "2026-12-04T19:25:32Z",
+          "retrievedAt": "2026-12-06T01:21:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 40,
+        "technicalDepth": 25,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 40.5. < 80. Routine release in window."
+    }
+  ]
+}
