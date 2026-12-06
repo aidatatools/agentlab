@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261206-openai-exotic-four-spheres",
+      "title": "OpenAI openai/math: six manuscripts plus Lean formalization claiming exotic smooth four-spheres detected by Khovanov homology, i.e. a disproof of the smooth 4D Poincare conjecture",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/commit/14ea6cac63",
+          "publishedAt": "2026-12-05T00:56:16Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/pull/7",
+          "publishedAt": "2026-12-05T01:03:07Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/askalphaxiv/status/2129022270459035832",
+          "publishedAt": "2026-12-05T01:17:19Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 95,
+        "interestingness": 95,
+        "technicalDepth": 85,
+        "reproducibility": 65,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 86.2. Out of window: commit 14ea6cac63 at 2026-12-05T00:56:16Z, PR #7 merged 01:03:55Z, first X coverage 01:17Z, all inside the 2026-12-05 window (2026-12-04T16:00Z..2026-12-05T16:00Z), which that run missed. Scores are provisional: only commit/PR timestamps and README were checked this run; a third-party audit (gocheckyourself.org) reports the Lean proof compiles, human expert review pending. Flagged to Jason for a backfill decision; not published."
+    },
+    {
+      "id": "c20261206-anthropic-invariant-subspace-counterexample",
+      "title": "Anthropic anthropics/formal-math isp-hilbert-spaces: internal Claude model's bounded operator on l2 with no non-trivial closed invariant subspace (negative answer to the invariant subspace problem), paper plus Lean proof",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/formal-math/commit/9d13dac5",
+          "publishedAt": "2026-12-02T18:08:15Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Mr_Salio/status/2128203706143227945",
+          "publishedAt": "2026-12-02T19:04:38Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 92,
+        "interestingness": 90,
+        "technicalDepth": 85,
+        "reproducibility": 70,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 84.6. Out of window: commit 9d13dac5 at 2026-12-02T18:08:15Z, merged (PR #72) 18:16:55Z, inside the 2026-12-03 window, which that run missed. Scores provisional: only commit timestamps were checked this run; no independent expert review verified. Flagged to Jason for a backfill decision; not published."
+    },
+    {
+      "id": "c20261206-anthropic-openai-joint-statement-cryptography",
+      "title": "Anthropic and OpenAI joint statement: unreleased models separately found weaknesses in some internet cryptography (not NIST PQC); both move their own post-quantum migration up to H1 2027",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+          "publishedAt": "2026-12-05T17:21:26Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2129265016436334731",
+          "publishedAt": "2026-12-05T17:21:54Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publishedAt": "2026-12-05T17:21:26Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 95,
+        "technicalDepth": 30,
+        "reproducibility": 10,
+        "credibility": 92
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.85. < 80. In window (official X posts 2026-12-05T17:21:26Z and 17:21:54Z; page dated Dec 5). Verified on the official page: weaknesses are in the underlying mathematics, reported to the US government and referenced in its Dec 2 announcement, do not affect NIST post-quantum standards, are unrelated to Anthropic's lattice papers (covered 2026-12-01), and methods and timelines are deliberately not published. High importance but a policy/disclosure statement with no technical content, so depth and reproducibility are very low; the underlying NSA/industry announcements (Dec 2-3) fall outside this window."
+    },
+    {
+      "id": "c20261206-autoscreen-ai-co-scientist",
+      "title": "AutoScreen: AI co-scientist for CRISPR screen target discovery (Stanford Le Cong lab, Princeton Mengdi Wang et al.); NK-cell assays validated MUC1, PDPN, LRRC15",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/BioAIFrontier/status/2129425724259872825",
+          "publishedAt": "2026-12-06T04:00:30Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        },
+        {
+          "platform": "biorxiv",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.09.06.749678v1",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 65,
+        "technicalDepth": 65,
+        "reproducibility": 50,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.55. Out of window: bioRxiv preprint dated 2026-09 (doi 10.64898/2026.09.06.749678); X post in window (2026-12-06T04:00Z) is a summary of older work."
+    },
+    {
+      "id": "c20261206-light-loco-parkour",
+      "title": "Light Origins Light-Loco-Parkour: single onboard depth-based RL policy for humanoid climbing, vaulting and stepping via multi-skill distillation",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ctorobotics/status/2129591696740483177",
+          "publishedAt": "2026-12-06T15:00:01Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2608.02653",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 70,
+        "technicalDepth": 65,
+        "reproducibility": 45,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.25. Out of window: method on arXiv 2608.02653 (August 2026) and Light Origins blog; the in-window X post (2026-12-06T15:00Z) is a repost of older work."
+    },
+    {
+      "id": "c20261206-qwenaudio-search-asr",
+      "title": "QwenAudio Search-ASR: training speech agents to search for entity-aware speech recognition",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/QwenAudio/Search-ASR",
+          "publishedAt": "2026-12-06T05:41:44Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 9,
+        "license": "Apache-2.0",
+        "commit": "03ee706e73"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 55,
+        "technicalDepth": 65,
+        "reproducibility": 70,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.25. < 80. Repo created in window (2026-12-06T05:41Z), Apache-2.0; paper and results not verified this run."
+    },
+    {
+      "id": "c20261206-pawn-chess-transformer",
+      "title": "pawn: 0.94M-parameter chess transformer that plays without search, 74.6% on DeepMind's puzzle benchmark (self-reported)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/d3xvn/pawn",
+          "publishedAt": "2026-12-06T10:39:07Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 50,
+        "license": "MIT",
+        "commit": "35d3900d23"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 70,
+        "technicalDepth": 55,
+        "reproducibility": 80,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.5. < 80. Repo created in window (2026-12-06T10:39Z), MIT; result self-reported and not re-run."
+    },
+    {
+      "id": "c20261206-hf-ista-gsq-rco-qwen4",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF: GSQ-RCO low-bit GGUF quantizations (IQ2_S..Q2_K_XL) of Qwen4-35B-A3B",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "publishedAt": "2026-12-05T18:27:15Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 60,
+        "technicalDepth": 55,
+        "reproducibility": 80,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.0. < 80. HF repo created in window (2026-12-05T18:27Z), apache-2.0, 290 likes; quantization of an existing model, quality numbers not verified."
+    },
+    {
+      "id": "c20261206-narrowing-llm-capabilities",
+      "title": "Narrowing LLM Capabilities: Principles, Trade-offs and Safety (preprint on turning LLM generalists into specialists and its safety implications)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/danijarne/status/2129425148113772960",
+          "publishedAt": "2026-12-06T03:58:12Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/danieljarne/damage-repair/blob/main/paper.pdf",
+          "publishedAt": "2026-12-05T09:11:49Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 1,
+        "license": "Apache-2.0",
+        "commit": "c81bf44b24"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 60,
+        "technicalDepth": 60,
+        "reproducibility": 60,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.0. < 80. Announced in window (2026-12-06T03:58Z); PDF on GitHub (repo created 2026-11-30, last push 12-05T09:11Z), arXiv version not yet posted. Small-lab preprint, not independently checked."
+    },
+    {
+      "id": "c20261206-inkling-selfspec",
+      "title": "inkling-selfspec: lossless 1.9x faster Inkling-2-Mini decoding via 1-loop self-draft verified by the 3-loop model (pre-registered)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/TarunTomar122/inkling-selfspec",
+          "publishedAt": "2026-12-06T06:31:15Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 8,
+        "license": "Apache-2.0",
+        "commit": "9d71f93a76"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 55,
+        "reproducibility": 75,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.0. < 80. Repo created in window (2026-12-06T06:31Z); self-reported speedup."
+    },
+    {
+      "id": "c20261206-toolspace-agent-environments",
+      "title": "ToolSpace (Renmin, Fudan, SJTU): tool-graph-first synthesis of agent training environments",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/jiqizhixin/status/2129437679376855408",
+          "publishedAt": "2026-12-06T04:48:00Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 55,
+        "technicalDepth": 60,
+        "reproducibility": 50,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.75. < 80. Seen via an X summary in window (2026-12-06T04:48Z); arXiv id and submission date not verified (arXiv export had no in-window entries)."
+    },
+    {
+      "id": "c20261206-mote-zig-metal-qwen4",
+      "title": "mote: small Zig + Metal inference engine and terminal coding agent for Qwen4-35B-A3B on Apple Silicon",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ddalcu/mote",
+          "publishedAt": "2026-12-05T21:36:06Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Zig",
+        "stars": 36,
+        "license": "NOASSERTION",
+        "commit": "4a12bf7aad"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 60,
+        "technicalDepth": 55,
+        "reproducibility": 70,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.5. < 80. Repo created in window (2026-12-05T21:36Z); community engineering, speed claims not checked."
+    },
+    {
+      "id": "c20261206-hkuds-game-anything",
+      "title": "HKUDS/Game-Anything: turn any learning material into playable games with LLM agents",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "publishedAt": "2026-12-06T05:12:35Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "JavaScript",
+        "stars": 329,
+        "license": "MIT",
+        "commit": "5385cdc91b"
+      },
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 60,
+        "technicalDepth": 45,
+        "reproducibility": 70,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 51.5. < 80. Repo created in window (2026-12-06T05:12Z), 328 stars; application project."
+    },
+    {
+      "id": "c20261206-arena-open-weight-us-china-gap",
+      "title": "Arena Agent Arena Index: China's lead over the US in open-weight agentic models narrowed from ~250 to ~90 points (1194 vs 1106)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/arena/status/2129271233082757576",
+          "publishedAt": "2026-12-05T17:46:36Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 65,
+        "technicalDepth": 40,
+        "reproducibility": 40,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.25. < 80. In window (2026-12-05T17:46Z). Leaderboard analysis, not a new technical result."
+    },
+    {
+      "id": "c20261206-qwen4-langfix",
+      "title": "qwen4-langfix: training-free logit correction for Qwen4-35B-A3B language mixing in SGLang (24 languages)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/yi-sudo/qwen4-langfix",
+          "publishedAt": "2026-12-05T18:09:07Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 6,
+        "license": "Apache-2.0",
+        "commit": "635cd7704f"
+      },
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 45,
+        "reproducibility": 70,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.25. < 80. Repo created in window (2026-12-05T18:09Z); narrow fix, self-reported."
+    },
+    {
+      "id": "c20261206-deepseek-risk-policy-removed",
+      "title": "Report: DeepSeek removed its new L1-L3 systemic risk policy (which said L3 frontier models might not ship as open weights) from its Transparency Center; PDFs now return 403",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/superalesha/status/2129414103454093567",
+          "publishedAt": "2026-12-06T03:14:19Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/loktar00/status/2128532188907901096",
+          "publishedAt": "2026-12-03T16:49:54Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 72,
+        "technicalDepth": 30,
+        "reproducibility": 35,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.75. < 80. Removal report in window (2026-12-06T03:14Z); the policy itself was published 2026-12-03. Secondary report only; no DeepSeek statement verified."
+    },
+    {
+      "id": "c20261206-agentdream-claude-md",
+      "title": "agentdream: review agent memory notes (CLAUDE.md) like code; author reports 59/90 vs 90/90 task success across 270 Claude Code runs",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/deeponailabs/status/2129320216211714075",
+          "publishedAt": "2026-12-05T21:01:15Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 40,
+        "reproducibility": 40,
+        "credibility": 35
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 41.75. < 80. In window (2026-12-05T21:01Z); self-reported experiment; repository not located under deeponailabs/agentdream (404)."
+    },
+    {
+      "id": "c20261206-codex-0-176-alphas",
+      "title": "openai/codex rust-v0.176.0-alpha.19..25 prereleases",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
+          "publishedAt": "2026-12-06T07:32:11Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 35,
+        "technicalDepth": 25,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 39.25. < 80. Seven routine prereleases in window."
+    },
+    {
+      "id": "c20261206-ollama-v0-40-22-rc0",
+      "title": "ollama v0.40.22-rc0 prerelease",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+          "publishedAt": "2026-12-05T16:41:42Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 35,
+        "technicalDepth": 25,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 39.25. < 80. Routine prerelease in window."
+    },
+    {
+      "id": "c20261206-gemini-cli-nightly",
+      "title": "google-gemini/gemini-cli v0.73.0 nightly 20261206",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
+          "publishedAt": "2026-12-06T01:17:42Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 10,
+        "interestingness": 30,
+        "technicalDepth": 20,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 35.5. < 80. Routine nightly in window."
+    },
+    {
+      "id": "c20261206-gpt-6-3-astra-sightings",
+      "title": "Reports of ChatGPT users being routed to an unannounced 'GPT-6.3 Astra'",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/gadi_neelesh/status/2128122472042278958",
+          "publishedAt": "2026-12-02T13:41:50Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 70,
+        "technicalDepth": 10,
+        "reproducibility": 5,
+        "credibility": 30
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 35.25. Out of window and unverified: sightings began 2026-12-02; no OpenAI announcement."
+    },
+    {
+      "id": "c20261206-minimax-m4-partner-day",
+      "title": "MiniMax CEO Yan Junjie at Partner Day: M4 may be 'the best model in China', M3 was weak",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/bytelee_trade/status/2129480344638538079",
+          "publishedAt": "2026-12-06T07:37:32Z",
+          "retrievedAt": "2026-12-07T01:30:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 50,
+        "technicalDepth": 15,
+        "reproducibility": 10,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 28.0. < 80. In window (2026-12-06T07:37Z); executive remarks; M4 itself launched 2026-12-03 (scored in that run)."
+    }
+  ]
+}
