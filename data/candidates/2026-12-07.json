@@ -1,0 +1,641 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261207-vidu-s3-open-release",
+      "title": "ShengShu Vidu S3 open release: Avatar, Editing (Pro/Mini) real-time 1080p interactive video models, weights on Hugging Face (GensPI/Vidu-S3, ~820 GB) and code on GitHub under the Vidu S3 Community Model License",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/shengshu-ai/Vidu-S3",
+          "publishedAt": "2026-12-07T12:41:56Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/GensPI/Vidu-S3",
+          "publishedAt": "2026-12-07T13:28:11Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.05429",
+          "publishedAt": "2026-12-03T10:30:09Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 126,
+        "license": "NOASSERTION",
+        "commit": "8bbc0e7fa7"
+      },
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 80,
+        "technicalDepth": 80,
+        "reproducibility": 75,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 76.75. In window: GitHub repo created 2026-12-07T12:41:56Z, first commit 73e7f251 Publish Vidu S3 at 12:51:27Z; HF GensPI/Vidu-S3 last modified 13:28:11Z (repo created 12-02 privately; public release date Dec 7 as pre-announced). Verified on README and arXiv abstract: Avatar and Editing with Pro/Mini backbones plus refiners, real-time 1080p on multiple consumer GPUs; Game model described in paper. The tech report (arXiv 2612.05429 v1 2026-12-03T10:30:09Z) was already public before the window, so the in-window event is the weight/code release. Custom community license (not OSI), performance claims self-reported, no independent evaluation found; no official X post found by search. Below 80."
+    },
+    {
+      "id": "c20261207-ling-3-2-flash-open-weights",
+      "title": "inclusionAI/Ant Ling open-sources Ling-3.2-flash: native multimodal hybrid-linear MoE, 560B total / 25B active, 1M context, MIT license (DeepSWE 72.1%, AA Index 33, self-reported)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "publishedAt": "2026-12-07T02:55:30Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AntLingAGI/status/2129983905034100982",
+          "publishedAt": "2026-12-07T16:58:30Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/aitrackerbot/status/2129982579923108144",
+          "publishedAt": "2026-12-07T16:53:14Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 75,
+        "technicalDepth": 75,
+        "reproducibility": 80,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 74.25. Out of window (belongs to the 2026-12-08 window): HF repo created 2026-12-07T02:55:30Z and weights uploaded 06:09:37Z, but the first public signals are aitrackerbot 16:53:14Z (weights now public) and the official @AntLingAGI announcement 16:58:30Z, both after the window end 16:00Z; the HF API cannot show when the repo was made public. Ling-3.2-flash was previously API-only (scored 74.05 on 2026-11-06). Verified on the model card: 560B/25B, 63 KDA + 9 Gated MLA layers, 512 experts, MIT, vLLM/SGLang day-0. Benchmarks self-reported. Left for the next run; below 80 regardless."
+    },
+    {
+      "id": "c20261207-minimax-mflashkv",
+      "title": "MiniMax open-sources MFlashKV: NVMe I/O engine letting GPU (CUDA via DOCA GPUNetIO) and Ascend 950 kernels read/write 4 KiB SSD blocks for KV-cache offload, with paper PDF (MIT)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/RyanLeeMiniMax/status/2129608621751505135",
+          "publishedAt": "2026-12-06T16:07:16Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/MiniMax-AI/MFlashKV",
+          "publishedAt": "2026-12-06T15:11:07Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/MiniMax_AI/status/2129781908368441380",
+          "publishedAt": "2026-12-07T03:35:51Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "repository": {
+        "language": "C++",
+        "stars": 1149,
+        "license": "MIT",
+        "commit": "d9abc9d4d1"
+      },
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 75,
+        "technicalDepth": 80,
+        "reproducibility": 65,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.5. In window: announcement by RyanLee (MiniMax) 2026-12-06T16:07:16Z, official @MiniMax_AI follow-up 2026-12-07T03:35:51Z. Repo created 2026-12-05T06:13:39Z; first commit da9009ff 2026-12-06T15:11:07Z and README/paper commits until 15:36Z, minutes before the window, so it was published together with the announcement. Verified on README: MIT, C++17/CUDA SM90+ and Ascend 950, kernel module takes exclusive control of an NVMe controller. Claim of matching all-HBM at 14.2 ms median per output token in a 768-session MiniMax-M4 replay is self-reported. Strong systems release but needs special hardware; below 80."
+    },
+    {
+      "id": "c20261207-deepmind-formal-papers-recirculates",
+      "title": "Google DeepMind Formal Papers (~28k AI-generated Lean 4 formalizations) recirculating on X",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "publishedAt": "2026-12-04T17:14:54Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/shariqriazzz/status/2129635984992039399",
+          "publishedAt": "2026-12-06T17:56:00Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 72,
+        "technicalDepth": 70,
+        "reproducibility": 75,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.85. Duplicate (scores carried over from 2026-12-05): scored in data/candidates/2026-12-05.json (repo created 2026-12-04T17:14:54Z, 69.85). In-window X coverage (from 2026-12-06T17:56Z) and an X news story add counts (~27,940 papers, ~1,100 flagged counterexamples) but no new primary release. Below 80."
+    },
+    {
+      "id": "c20261207-hf-harness-adapters-rl-recipe",
+      "title": "Hugging Face: RL recipe to train LoRA harness adapters for local coding agents on HF Jobs (~$10), adapters for 6 harnesses on Inkling 2 Mini and Qwen4-35B-A3B, 38-59% fewer wasted reasoning tokens",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "publishedAt": "2026-12-07T00:00:00Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ben_burtenshaw/status/2129964790738981033",
+          "publishedAt": "2026-12-07T15:42:33Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 70,
+        "reproducibility": 85,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.75. In window: HF blog datePublished 2026-12-07, author post 2026-12-07T15:42:33Z. Follow-up to the Inkling-2-Mini pi adapter (2026-11-30); recipe, GRPO metrics and GGUF export are reproducible, but it is an incremental engineering guide. Below 80."
+    },
+    {
+      "id": "c20261207-zword-agent-reverse-engineering",
+      "title": "zword: Rust reverse-engineering engine with native MCP server for AI agents; decompiles whole binaries to typed C, claims 53-33 readability win vs Ghidra 12.2 (Apache-2.0)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/sai2fast/zword",
+          "publishedAt": "2026-12-07T06:58:03Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Rust",
+        "stars": 255,
+        "license": "Apache-2.0",
+        "commit": "13399e6369"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 70,
+        "reproducibility": 75,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.0. In window: repo created 2026-12-07T06:58:03Z, initial public release commit 9ab355d6 06:47:16Z (author Patrick Saif), 254 stars on day one. Code, fuzzing and benchmarks directories present; Ghidra comparison and speed numbers are self-reported by an individual developer, and day-one star counts appear during a wave of star-farmed repos. Below 80."
+    },
+    {
+      "id": "c20261207-neso-robot-use-rl",
+      "title": "Neso (MolinX): 4B/27B LLM agents controlling a robot arm via simulation RL without expert demos (LIBERO-Spatial 0.2% -> 70.6%)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.02557",
+          "publishedAt": "2026-12-01T18:32:32Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/paperswithcodee/status/2129848714340581612",
+          "publishedAt": "2026-12-07T08:01:18Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 70,
+        "reproducibility": 60,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.25. Out of window: arXiv v1 2026-12-01T18:32:32Z; the in-window post (2026-12-07T08:01Z) is a recap. Below 80."
+    },
+    {
+      "id": "c20261207-ai-agents-mass-profiling",
+      "title": "AI Agents Enable Mass Profiling (ETH Zurich/METR, Tramer): agents match professional investigators at profiling people from public sources at 18x lower cost",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.02638",
+          "publishedAt": "2026-12-01T19:18:08Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/paperswithcodee/status/2129697705232400714",
+          "publishedAt": "2026-12-06T22:01:15Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 75,
+        "technicalDepth": 60,
+        "reproducibility": 50,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.25. Out of window: arXiv v1 2026-12-01T19:18:08Z; in-window post (2026-12-06T22:01Z) is a recap. Below 80."
+    },
+    {
+      "id": "c20261207-minimax-m4-recirculates",
+      "title": "MiniMax M4 (2.74T total / 66B active, native multimodal) recirculating via Papers with Code",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/paperswithcodee/status/2129637305304457387",
+          "publishedAt": "2026-12-06T18:01:14Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 75,
+        "technicalDepth": 60,
+        "reproducibility": 35,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.0. Duplicate: M4 launched 2026-12-03 and was scored in data/candidates/2026-12-03.json (72.55); weights still promised for later. Below 80."
+    },
+    {
+      "id": "c20261207-nemotron-cascade-neurips-best-paper",
+      "title": "Report: NVIDIA Nemotron-Cascade paper wins a NeurIPS 2026 best paper award",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/luyibo888/status/2129909920489234853",
+          "publishedAt": "2026-12-07T12:04:31Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 60,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.0. Post in window (2026-12-07T12:04:31Z) but only a secondary Chinese summary was found; the NeurIPS award page and the paper were not verified this run. Below 80."
+    },
+    {
+      "id": "c20261207-unsloth-qwen4-gguf-training",
+      "title": "Unsloth v0.1.930-beta: GGUF LoRA training for Qwen4, INT8 full fine-tuning, faster Qwen4 on Mac/Windows; plus official Qwen4-35B-A3B MTP weight update (+15-20% speculative decoding)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.930-beta",
+          "publishedAt": "2026-12-07T13:00:03Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/commit/e45bb9529f2e6c3f4c2c91984926a3e1619f296d",
+          "publishedAt": "2026-12-07T12:22:50Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/danielhanchen/status/2129947240072724692",
+          "publishedAt": "2026-12-07T14:32:49Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 60,
+        "technicalDepth": 50,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.25. In window: release 2026-12-07T13:00:03Z; Qwen HF commit Update MTP weights (1207) 12:22:50Z; Daniel Han post 14:32:49Z. Useful tooling update, not a breakthrough. Below 80."
+    },
+    {
+      "id": "c20261207-mihoyo-game-agent-qwen3vl-8b",
+      "title": "Report: miHoYo trains Qwen3-VL-8B to play Honkai: Star Rail from pixels and keyboard/mouse (0% -> 80%+ side-quest objectives; ~50% vs GPT-6.1 Sol 17% on minigames)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/CrazyShyyt/status/2129838155457274133",
+          "publishedAt": "2026-12-07T07:19:21Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 55,
+        "reproducibility": 40,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.5. Secondary viral post in window (2026-12-07T07:19:21Z); the primary paper or official miHoYo source and its date were not located, so window placement and numbers are unverified. Below 80."
+    },
+    {
+      "id": "c20261207-ibm-cofrnets",
+      "title": "IBM CoFrNets: continued-fraction layers replacing transformer FFNs (30-50% fewer parameters, self-reported)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/IBM/CoFrNets",
+          "publishedAt": "2026-11-19T22:43:19Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/GitGem/status/2129889677192929561",
+          "publishedAt": "2026-12-07T10:44:05Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 60,
+        "reproducibility": 65,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.0. Out of window: IBM/CoFrNets repo created 2026-11-19T22:43:19Z; the in-window post (2026-12-07T10:44Z) is a promotion ahead of NeurIPS. Below 80."
+    },
+    {
+      "id": "c20261207-himalaya-ocr-0-96b",
+      "title": "HimalayaAI himalaya-ocr-0.96b: open-weights Nepali/English OCR fine-tuned from PaddleOCR-VL-1.6 with loop-aware decoding (Word F1 0.19 -> 0.66, self-reported)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/himalaya-ai/himalaya-ocr-0.96b",
+          "publishedAt": "2026-12-07T08:21:56Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/HimalayaAILabs/status/2129890814491000860",
+          "publishedAt": "2026-12-07T10:48:36Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 50,
+        "technicalDepth": 50,
+        "reproducibility": 80,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 51.0. In window (HF created 2026-12-07T08:21:56Z, Apache-2.0; post 10:48:36Z). Valuable low-resource language release; benchmark is the team's own. Below 80."
+    },
+    {
+      "id": "c20261207-kie-hvqa-audit",
+      "title": "kie-hvqa-audit: audit of the NeurIPS 2025 KIE-HVQA OCR-hallucination benchmark finding 49 verified label errors, with clean-subset protocol and LoRA baseline",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/muxinyu111/kie-hvqa-audit",
+          "publishedAt": "2026-12-07T02:50:42Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 41,
+        "license": null,
+        "commit": "7b650f0335"
+      },
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 50,
+        "technicalDepth": 50,
+        "reproducibility": 75,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.25. In window (repo created 2026-12-07T02:50:42Z, 41 stars). Individual benchmark audit; claims not independently checked. Below 80."
+    },
+    {
+      "id": "c20261207-openhands-v1-50",
+      "title": "OpenHands v1.50.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0",
+          "publishedAt": "2026-12-07T10:13:23Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 40,
+        "technicalDepth": 30,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 43.75. In window; routine release (settings shows package versions, chat and runtime fixes). Below 80."
+    },
+    {
+      "id": "c20261207-mistral-clipstral-demo",
+      "title": "Mistral Multimodal Embed (Clipstral) crop-diagnosis demo; Forged domain models on Mistral Forge",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2129962768455389488",
+          "publishedAt": "2026-12-07T15:34:31Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "publishedAt": "2026-11-18T10:39:58Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 45,
+        "technicalDepth": 30,
+        "reproducibility": 70,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.25. Out of window as a release: model on HF since 2026-11-18; the in-window post (2026-12-07T15:34:28Z) is a demo. Below 80."
+    },
+    {
+      "id": "c20261207-codex-0-176-alphas",
+      "title": "openai/codex rust-v0.176.0-alpha.26..35 prereleases",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35",
+          "publishedAt": "2026-12-07T14:10:42Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+          "publishedAt": "2026-12-06T18:30:13Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 35,
+        "technicalDepth": 25,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 39.25. In window; ten routine prereleases. Below 80."
+    },
+    {
+      "id": "c20261207-nvidia-nemotron-decision-teaser",
+      "title": "NVIDIA first look at Nemotron Decision Models (open 8B decision/routing models) from GTC D.C., coming later this month",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NVIDIAAI/status/2129634598934151597",
+          "publishedAt": "2026-12-06T17:50:29Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 60,
+        "technicalDepth": 15,
+        "reproducibility": 5,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 39.25. Post in window (2026-12-06T17:50:29Z) but it is a teaser: no weights, paper or benchmarks; secondary posts indicate Nemotron Decision was already announced around 2026-12-03. Below 80."
+    },
+    {
+      "id": "c20261207-gemini-cli-v0-72-1",
+      "title": "google-gemini/gemini-cli v0.72.1 and v0.73.0 nightly 20261207",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+          "publishedAt": "2026-12-07T09:17:40Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 10,
+        "interestingness": 30,
+        "technicalDepth": 20,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 35.5. In window; routine releases. Below 80."
+    },
+    {
+      "id": "c20261207-langgraph-cli-0-5",
+      "title": "langgraph-cli 0.5.0 and langchain-core 1.9.2 releases",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+          "publishedAt": "2026-12-07T14:57:46Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+          "publishedAt": "2026-12-07T02:05:32Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 10,
+        "interestingness": 30,
+        "technicalDepth": 20,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 35.5. In window; routine releases. Below 80."
+    },
+    {
+      "id": "c20261207-house-draft-nist-weights",
+      "title": "Report: bipartisan US House draft would let NIST AI center block release of model weights it finds unsafe",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Bigunclesolo/status/2129967335419138526",
+          "publishedAt": "2026-12-07T15:52:40Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 70,
+        "technicalDepth": 20,
+        "reproducibility": 10,
+        "credibility": 35
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 35.5. Single commentary post in window (2026-12-07T15:52:40Z); the draft text was not located. Below 80."
+    },
+    {
+      "id": "c20261207-sber-school-ai-model",
+      "title": "Report: Russian Ministry of Education, Ministry of Digital Development and Sber developing an AI model adapted for school education",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/KremlinC8/status/2129672724645888426",
+          "publishedAt": "2026-12-06T20:21:59Z",
+          "retrievedAt": "2026-12-08T01:23:38+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 45,
+        "technicalDepth": 10,
+        "reproducibility": 5,
+        "credibility": 35
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 23.5. Secondary news post in window (2026-12-06T20:21:59Z); no official Sber/ministry source verified; no model released. Russian-keyword X search returned only 2 posts. Below 80."
+    }
+  ]
+}
