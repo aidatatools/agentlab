@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261208-001",
+  "date": "2026-12-08",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-12-08 (Asia/Taipei; UTC window 2026-12-07T16:00:00Z to 2026-12-08T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (Weight Space Labs Theta)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-08-20261209T0124+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 24,
+    "selectedCandidateId": "c20261208-weightspacelabs-theta",
+    "selectionScore": 82.5,
+    "rankingArtifact": "data/candidates/2026-12-08.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261208-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261208-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261208-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261208-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261208-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261208-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git checkout main, pull --ff-only (main at af6653a), create branch daily/2026-12-08; tree clean at start; GitHub App key file present",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-08T17:25:36Z",
+      "finishedAt": "2026-12-08T17:25:36Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-07T16:00:00Z to 2026-12-08T16:00:00Z: X news search and full-archive post searches (open weights/releases, papers, repos, Lean/math, robotics, lab accounts, Chinese keywords, targeted follow-ups); GitHub repo search created in window (7 queries, many spam repos), releases of 30 tracked repos, commits in openai/math and anthropics/formal-math (0 in window); Hugging Face org listings (2 new repos) and trending; arXiv export API (cs.AI/LG/CL/CV/MA/RO + math, submittedDate window) totalResults 244, first 200 fetched, newest indexed submission 2026-12-07T18:59:56Z",
+      "tool": "gh + python urllib + X tools",
+      "status": "success",
+      "startedAt": "2026-12-08T17:25:36Z",
+      "finishedAt": "2026-12-08T17:26:30Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify top candidates on primary sources: Theta blog, GitHub repo metadata/commits/README, HF model card, API and commits, official X thread; Ling-3.2-flash HF API and official posts; arXiv abstracts 2612.11484/11525/11567/11712/11498; HF google/magenta-realtime-3 API; release pages; dedupe against all November/December candidate files",
+      "tool": "gh + curl + X tools + web fetch",
+      "status": "success",
+      "startedAt": "2026-12-08T17:25:36Z",
+      "finishedAt": "2026-12-08T17:33:49Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 24-candidate JSON; select Weight Space Labs Theta (weighted 82.5, only in-window candidate >= 80)",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-08T17:33:41Z",
+      "finishedAt": "2026-12-08T17:33:49Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Draft zh-TW article with status published, real publishedAt and verified sources; original SVG cover (AgentLab original illustration)",
+      "tool": "markdown + svg on minim4",
+      "status": "success",
+      "startedAt": "2026-12-08T17:33:41Z",
+      "finishedAt": "2026-12-08T17:33:49Z",
+      "evidenceIds": [
+        "ev-article"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-08T17:33:49Z",
+      "finishedAt": "2026-12-08T17:33:53Z",
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t7",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token (in-memory URL), open PR with gh pr create and request chuangtc",
+      "tool": "git + gh",
+      "status": "not_run",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "passed",
+      "artifact": ".reports/2026-12-08/validate.log"
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "passed",
+      "artifact": ".reports/2026-12-08/unittest.log"
+    },
+    {
+      "name": "npm run check",
+      "status": "passed",
+      "artifact": ".reports/2026-12-08/astro-check.log"
+    },
+    {
+      "name": "npm run build",
+      "status": "passed",
+      "artifact": ".reports/2026-12-08/astro-build.log"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-12-08 from origin/main af6653a"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: WeightSpaceLabs 2130286280332505465 and 2130286286124814504, AntLingAGI 2129983905034100982, TheInclusionAI 2130223617028092401, reflection_ai 2130038467321380880, spirit_ai2024 2129941345678905747, AIatMeta 2130332900449001661, swordBluesy 2130098013817405740, OpenAIDevs 2130036423755780118"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "GitHub search/repositories created:2026-12-07T16:00:00Z..2026-12-08T16:00:00Z (7 queries), releases of 30 tracked repos, commits in openai/math and anthropics/formal-math (.reports/2026-12-08/gh_new_repos.json, gh_releases_window.txt, discover.out)"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query search_query=(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.CV OR cat:cs.MA OR cat:cs.RO OR cat:math.*) AND submittedDate:[202612071600 TO 202612081600] -> totalResults 244 (200 fetched); newest indexed 2026-12-07T18:59:56Z (.reports/2026-12-08/arxiv.xml, arxiv_entries.json, arxiv_verify.xml)"
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://weightspacelabs.ai/theta; https://api.github.com/repos/weightspacelabs/theta/commits; https://github.com/weightspacelabs/theta/blob/main/README.md; https://huggingface.co/api/models/weightspacelabs/theta-3B/commits/main; https://huggingface.co/weightspacelabs/theta-3B; https://huggingface.co/api/models/inclusionAI/Ling-3.2-flash; https://huggingface.co/api/models/google/magenta-realtime-3; https://export.arxiv.org/api/query?id_list=2612.11525,2612.11484,2612.11567,2612.11712,2612.11498"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-08.json"
+    },
+    {
+      "id": "ev-article",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/weightspacelabs-theta-foundation-model-of-weights.md"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-12-08/tests.json"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "pending"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261208-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "in_review"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "24 candidates with original URLs and timestamps",
+      "Placed Theta in window by its official thread and GitHub creation (HF repos were pre-staged on 12-04)",
+      "Scored Ling-3.2-flash in its correct window as planned by the 12-07 run",
+      "arXiv export returned in-window entries (244)"
+    ],
+    "failures": [
+      "Spirit v1.8 (official post 2026-12-07T14:09Z) was missed by the 2026-12-07 run; scored here as out of window (73.75, below 80)",
+      "Several candidates (RAX, GlycoGen, HappyWan, BLIP-3D release date) verified only through X posts",
+      "GitHub API from the assistant's cloud fetch hit rate limits; GitHub checks were done with gh on minim4"
+    ],
+    "lessonsLearned": [
+      "Separate headline numbers from per-task tables (Theta 2.8x is the best-case configuration; 3B geomean is 1.46x)"
+    ],
+    "nextActions": [
+      "chuangtc review of the Theta article on DEV, then merge",
+      "2026-12-09 run should score Meta Muse Ember 1.1 (announced 2026-12-08T16:05Z)"
+    ]
+  }
+}
