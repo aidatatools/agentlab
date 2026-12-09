@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261209-001",
+  "date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-12-09 (Asia/Taipei; UTC window 2026-12-08T16:00:00Z to 2026-12-09T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (Meta FAIR Universal Brain Model)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-09-20261210T0120+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 25,
+    "selectedCandidateId": "c20261209-meta-universal-brain-model",
+    "selectionScore": 84.2,
+    "rankingArtifact": "data/candidates/2026-12-09.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261209-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261209-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261209-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261209-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261209-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261209-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git checkout main, pull --ff-only (main at 97d0db9), create branch daily/2026-12-09; tree clean at start; GitHub App key file present",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-09T17:20:58Z",
+      "finishedAt": "2026-12-09T17:20:58Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-08T16:00:00Z to 2026-12-09T16:00:00Z: X news search and full-archive post searches (open weights, papers, Lean/math, robotics, lab accounts, Chinese keywords, targeted follow-ups); GitHub repo search created in window (7 queries, mostly spam repos), releases of 30 tracked repos, commits in openai/math and anthropics/formal-math (0 in window); Hugging Face org listings (2 new repos) and trending; arXiv export API (cs.AI/LG/CL/CV/MA/RO + math, submittedDate window) totalResults 148, all fetched, newest indexed submission 2026-12-08T18:59:59Z",
+      "tool": "gh + python urllib + X tools",
+      "status": "success",
+      "startedAt": "2026-12-09T17:20:58Z",
+      "finishedAt": "2026-12-09T17:21:50Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify top candidates on primary sources: Universal Brain Model paper PDF, GitHub repo metadata/commits/README, HF model card and commits, official X thread; arXiv abstracts 2612.13653/13488/13457/13694/13691/13684/13502/13505; official X posts of World Labs, Nanbeige, Upstage, Niantic, OpenAI, Anthropic, Searchlight Cyber; dedupe against November/December candidate files",
+      "tool": "gh + curl + X tools + web fetch",
+      "status": "success",
+      "startedAt": "2026-12-09T17:20:58Z",
+      "finishedAt": "2026-12-09T17:28:47Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 25-candidate JSON; select Meta FAIR Universal Brain Model (weighted 84.2). Chebyshev-set preprint scored 83.3 but lacks independent verification, so not published",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-09T17:28:45Z",
+      "finishedAt": "2026-12-09T17:28:47Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Draft zh-TW article with status published, real publishedAt and verified sources; original SVG cover (AgentLab original illustration)",
+      "tool": "markdown + svg on minim4",
+      "status": "success",
+      "startedAt": "2026-12-09T17:28:45Z",
+      "finishedAt": "2026-12-09T17:28:47Z",
+      "evidenceIds": [
+        "ev-article"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "not_run",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t7",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token (in-memory URL), open PR with gh pr create and request chuangtc",
+      "tool": "git + gh",
+      "status": "not_run",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "not_run",
+      "artifact": null
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "not_run",
+      "artifact": null
+    },
+    {
+      "name": "npm run check",
+      "status": "not_run",
+      "artifact": null
+    },
+    {
+      "name": "npm run build",
+      "status": "not_run",
+      "artifact": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-12-09 from origin/main 97d0db9"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: JeanRemiKing 2130621090518974743, 2130621121800163811, 2130621124950081715, 2130686394724938230; theworldlabs 2130362451237748764; nanbeige 2130603795818389678; Marcus_J_W 2130399992393458108; AnthropicAI 2130380794904317956; SLCyberSec 2130371844012122620; OpenAI 2130429982266843333; upstageai 2130463733902397943; AIatMeta 2130332900449001661; GoogleDeepMind 2130347348953845824; NianticSpatial 2130347171857748032"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "GitHub search/repositories created:2026-12-08T16:00:00Z..2026-12-09T16:00:00Z (7 queries), releases of 30 tracked repos, commits in openai/math and anthropics/formal-math (.reports/2026-12-09/gh_new_repos.json, gh_releases_window.txt, discover.out)"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query search_query=(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.CV OR cat:cs.MA OR cat:cs.RO OR cat:math.*) AND submittedDate:[202612081600 TO 202612091600] -> totalResults 148 (148 fetched); newest indexed 2026-12-08T18:59:59Z (.reports/2026-12-09/arxiv.xml, arxiv_entries.json); id_list abstracts fetched for verification"
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf; https://raw.githubusercontent.com/facebookresearch/universal-brain/main/README.md; https://api.github.com/repos/facebookresearch/universal-brain/commits; https://huggingface.co/facebook/universal-brain-base/raw/main/README.md; https://huggingface.co/api/models/facebook/universal-brain-base/commits/main; https://export.arxiv.org/api/query?id_list=2612.13653,2612.13488,2612.13457,2612.13694,2612.13691,2612.13684,2612.13502,2612.13505"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-09.json"
+    },
+    {
+      "id": "ev-article",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/meta-universal-brain-model-five-brain-recording-devices.md"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-12-09/tests.json"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "pending"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261209-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "in_review"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "25 candidates with original URLs and timestamps",
+      "Placed Universal Brain Model in window by its official thread and GitHub repo creation (HF repos were pre-staged on 12-02)",
+      "Scored Meta Muse Ember 1.1 in its correct window as planned by the 12-08 run",
+      "arXiv export returned in-window entries (148); quant-ph paper 2612.13694 found via X"
+    ],
+    "failures": [
+      "arXiv export only indexed submissions up to 2026-12-08T18:59:59Z, so later in-window submissions are not covered",
+      "Alpoge abc-conjecture claim (announced 2026-12-07 per secondary posts) was missed by the 2026-12-07 run; recorded here as out of window",
+      "Unauthenticated GitHub API from the assistant's cloud fetch was rate limited; GitHub checks were done with gh on minim4",
+      "Several candidates (Kairos 3.2, Solar Mini 4.5 weights, Claude dwarf planet follow-up) verified only through X posts"
+    ],
+    "lessonsLearned": [
+      "Separate results of an unreleased large model from what the released checkpoints can reproduce",
+      "A >= 80 math preprint with Lean ancillaries still needs independent expert verification before publication"
+    ],
+    "nextActions": [
+      "chuangtc review of the Universal Brain Model article on DEV, then merge",
+      "Watch for independent verification of arXiv 2612.13653 (nonconvex Chebyshev sets, scored 83.3)"
+    ]
+  }
+}
