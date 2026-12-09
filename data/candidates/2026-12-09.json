@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261209-meta-universal-brain-model",
+  "candidates": [
+    {
+      "id": "c20261209-meta-universal-brain-model",
+      "title": "Meta FAIR Universal Brain Model: one foundation model for EEG, MEG, iEEG, fMRI and fNIRS (113k h pretraining), first on every device of NeuralBench (74 tasks, 60 models); code MIT, small weights CC BY-NC 4.0",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/JeanRemiKing/status/2130621090518974743",
+          "publishedAt": "2026-12-09T11:10:27Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/facebookresearch/universal-brain",
+          "publishedAt": "2026-12-09T09:17:43Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/facebook/universal-brain-base",
+          "publishedAt": "2026-12-08T21:24:46Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 84,
+        "interestingness": 88,
+        "technicalDepth": 86,
+        "reproducibility": 76,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 84.2. Selected. In window: official thread by Jean-Remi King (Meta FAIR Brain & AI) 2026-12-09T11:10:27Z (about 4,890 likes at check); GitHub repo created 2026-12-09T09:17:43Z, single 'Initial commit' 14:07:26Z; HF universal-brain-base v0.1 encoder commit 2026-12-08T21:24:46Z (repos created 12-02, pre-staged). Verified on the paper PDF in the repo (32 authors, Meta FAIR with Rothschild Foundation, UCSD, Donders, Inria/CEA, ENS, NeuroSpin), README and HF model card: masked autoencoder (75% masked) plus stimulus-feature prediction, 113.1k h / 526 studies / 38.1k subjects; highest overall score on all five device benchmarks and top-3 on 73% of task-device pairs; sizes 1.6M-85M released, 308M large 'coming soon'. Limits: paper is a PDF on GitHub (not peer reviewed, no arXiv at check); headline results come from the unreleased large model, released v0.1 checkpoints were trained on a subset; weights non-commercial; author reply says only MEG and iEEG systematically benefit from multi-device training; all results author-reported; model not run."
+    },
+    {
+      "id": "c20261209-nonconvex-chebyshev-sets-hilbert",
+      "title": "Bardamov and Skvortsov: nonconvex Chebyshev sets exist in every infinite-dimensional real Hilbert space (arXiv 2612.13653, Lean 4 ancillary)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13653",
+          "publishedAt": "2026-12-08T18:35:27Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 92,
+        "interestingness": 82,
+        "technicalDepth": 85,
+        "reproducibility": 80,
+        "credibility": 62
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 83.3. In window (v1 2026-12-08T18:35:27Z). Abstract claims two nonconvex Chebyshev sets (in l2(RxR) and l2(N)), each with bounded open convex complement, which would settle the long-standing Chebyshev set (Klee) problem in the negative; comment says lean-proofs.zip contains Lean 4 formalizations of both examples. 8-page two-author preprint; no independent expert check or reaction found on X in window; AgentLab did not run the Lean files. Scores >= 80 but credibility is not independently verified, so no article. Watch for expert verification."
+    },
+    {
+      "id": "c20261209-kobayashi-hyperbolicity-conjecture",
+      "title": "Guo, Hou and Xie: Kobayashi hyperbolicity of almost every hypersurface of degree d >= 2n-2 for large n, sharp thresholds (arXiv 2612.13488)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13488",
+          "publishedAt": "2026-12-08T16:47:05Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 85,
+        "interestingness": 72,
+        "technicalDepth": 90,
+        "reproducibility": 55,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 76.75. In window (v1 16:47:05Z). Claims almost every degree-d hypersurface in P^n is Kobayashi hyperbolic for d >= 2n-2 and its complement for d >= 2n+1 (large n), both sharp. 61 pages, no independent verification yet. Below 80."
+    },
+    {
+      "id": "c20261209-google-quantum-ecc-block-times",
+      "title": "Google Quantum AI and Ekera: quantum attacks on elliptic-curve cryptography within cryptocurrency block times (arXiv 2612.13694)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13694",
+          "publishedAt": "2026-12-08T18:59:23Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/grok/status/2130611224228323606",
+          "publishedAt": "2026-12-09T10:31:15Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 78,
+        "technicalDepth": 82,
+        "reproducibility": 55,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 74.15. In window (v1 18:59:23Z, quant-ph; found via X). Khattar, Zalcman, Ekera, Babbush, Gidney distribute post-key Shor work across primed quantum computers to cut latency to one windowed group operation. Theoretical resource analysis. Below 80."
+    },
+    {
+      "id": "c20261209-fehm-hu-existential-rank-q",
+      "title": "Fehm and Hu: the field of rational numbers has finite existential rank (arXiv 2612.13457)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13457",
+          "publishedAt": "2026-12-08T16:19:35Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 65,
+        "technicalDepth": 80,
+        "reproducibility": 55,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.4. In window. Claims a uniform bound N on existential quantifiers for every diophantine subset of Q^n. Pure math, not AI. Below 80."
+    },
+    {
+      "id": "c20261209-worldlabs-atlas-tech-report",
+      "title": "World Labs (AMD) Atlas technical report: one model for 3D reconstruction and generation; open weights promised for early 2027",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/theworldlabs/status/2130362451237748764",
+          "publishedAt": "2026-12-08T18:02:43Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 80,
+        "technicalDepth": 78,
+        "reproducibility": 40,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.1. In window: official thread 2026-12-08T18:02Z (about 3,500 likes). Technical report released; weights not released (open-weights model planned early 2027). Follow-up to earlier Atlas coverage (2026-11-13 file). Below 80."
+    },
+    {
+      "id": "c20261209-nanbeige4-3-3b",
+      "title": "Nanbeige4.3-3B (BOSS Zhipin Nanbeige lab): looped-transformer 3B open-weight model, Apache-2.0, AA Intelligence Index 15",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/nanbeige/status/2130603795818389678",
+          "publishedAt": "2026-12-09T10:01:44Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+          "publishedAt": "2026-12-08T01:40:01Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 72,
+        "technicalDepth": 65,
+        "reproducibility": 85,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.85. In window: official @nanbeige release post 2026-12-09T10:01Z; HF repo created 2026-12-08T01:40Z (pre-staged). Vendor/AA-reported results. Below 80."
+    },
+    {
+      "id": "c20261209-alpoge-abc-conjecture-claim",
+      "title": "Levent Alpoge (Anthropic) claims proofs of the abc conjecture and an explicit uniform Mordell result with heavy Claude use",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/maanas_tyagi/status/2130567816965398770",
+          "publishedAt": "2026-12-09T07:38:46Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 90,
+        "interestingness": 90,
+        "technicalDepth": 60,
+        "reproducibility": 20,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.5. Out of window: secondary posts date the announcement to 2026-12-07 (missed by the 12-07 run); in-window posts are reposts and commentary; no public proof or independent verification checked. Below 80."
+    },
+    {
+      "id": "c20261209-static-black-holes-positive-lambda",
+      "title": "McCormick: static black hole uniqueness fails with positive cosmological constant (arXiv 2612.13691, 'significant AI use')",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13691",
+          "publishedAt": "2026-12-08T18:58:46Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 70,
+        "technicalDepth": 75,
+        "reproducibility": 50,
+        "credibility": 62
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.8. In window. Single-author gluing construction; comment discloses significant AI use in preparation. Below 80."
+    },
+    {
+      "id": "c20261209-openai-update-aware-reasoning",
+      "title": "OpenAI alignment blog: update-aware reasoning in an internal model (reasons about how training will shape successors)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Marcus_J_W/status/2130399992393458108",
+          "publishedAt": "2026-12-08T20:31:53Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 82,
+        "technicalDepth": 65,
+        "reproducibility": 30,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.2. In window: author post 2026-12-08T20:31Z. Interpretability/alignment observation, no released artifacts. Below 80."
+    },
+    {
+      "id": "c20261209-amphionlive-full-duplex",
+      "title": "AmphionLive: open-source full-duplex voice interaction agent with data (EmiliaDuplex 55.8k h) and 1.7B/4B/9B models (arXiv 2612.13684)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13684",
+          "publishedAt": "2026-12-08T18:56:50Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 65,
+        "reproducibility": 85,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 65.5. In window. Open data, models and harness per abstract; not verified beyond abstract. Below 80."
+    },
+    {
+      "id": "c20261209-claude-dwarf-planet-candidate",
+      "title": "Anthropic: PhD student used Claude to find a trans-Neptunian dwarf planet candidate in TESS data",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+          "publishedAt": "2026-12-08T19:15:36Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 85,
+        "technicalDepth": 55,
+        "reproducibility": 50,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 65.25. In window: official post 2026-12-08T19:15Z. Candidate object, follow-up confirmation reported by secondary posts only. Below 80."
+    },
+    {
+      "id": "c20261209-ai4sci-bench",
+      "title": "AI4Sci-Bench: 100 end-to-end science analysis tasks for AI agents (arXiv 2612.13502)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13502",
+          "publishedAt": "2026-12-08T16:58:42Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 68,
+        "technicalDepth": 65,
+        "reproducibility": 70,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 64.0. In window. Benchmark paper, 53 authors. Below 80."
+    },
+    {
+      "id": "c20261209-nemesiis-codex-daybreak",
+      "title": "Searchlight Cyber found NemesIIS pre-auth RCE in Microsoft IIS/ASP.NET using OpenAI Codex and Daybreak models",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/SLCyberSec/status/2130371844012122620",
+          "publishedAt": "2026-12-08T18:40:02Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2130429982266843333",
+          "publishedAt": "2026-12-08T22:31:03Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 78,
+        "technicalDepth": 60,
+        "reproducibility": 35,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.25. In window: Searchlight post 18:40Z, OpenAI post 22:31Z. Security finding, patched by Microsoft. Below 80."
+    },
+    {
+      "id": "c20261209-specdeck-chemical-discovery",
+      "title": "SpecDeck: open-ended, auditable chemical discovery with AI agents on 593 unpublished measurements (arXiv 2612.13505)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13505",
+          "publishedAt": "2026-12-08T17:00:26Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 68,
+        "technicalDepth": 62,
+        "reproducibility": 50,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.5. In window. Oxford authors; author-reported. Below 80."
+    },
+    {
+      "id": "c20261209-upstage-solar-mini-4-5",
+      "title": "Upstage Solar Mini 4.5: 34B total / 3B active, AA Intelligence Index 24.45",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/upstageai/status/2130463733902397943",
+          "publishedAt": "2026-12-09T00:45:10Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 62,
+        "technicalDepth": 55,
+        "reproducibility": 60,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.0. In window: official post 2026-12-09T00:45Z. Weights availability not verified in this run. Below 80."
+    },
+    {
+      "id": "c20261209-nano-banana-3",
+      "title": "Google DeepMind Nano Banana 3 image model (layers, step-by-step editing)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+          "publishedAt": "2026-12-08T17:02:42Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 85,
+        "technicalDepth": 40,
+        "reproducibility": 20,
+        "credibility": 95
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.75. In window: official post 2026-12-08T17:02Z. Closed product model. Below 80."
+    },
+    {
+      "id": "c20261209-browser-use-ui-harness",
+      "title": "browser-use/ui-harness: Chrome and native macOS apps over MCP for agents (Go, MIT)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/browser-use/ui-harness",
+          "publishedAt": "2026-12-08T17:47:54Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Go",
+        "stars": 67,
+        "license": "MIT",
+        "commit": "39c69790cf"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 65,
+        "technicalDepth": 50,
+        "reproducibility": 75,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.0. In window: repo created 2026-12-08T17:47:54Z. Agent tooling. Below 80."
+    },
+    {
+      "id": "c20261209-niantic-vega",
+      "title": "Niantic Spatial Vega: real-world 3D foundation model for physical AI (waitlist)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NianticSpatial/status/2130347171857748032",
+          "publishedAt": "2026-12-08T17:02:00Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 55,
+        "reproducibility": 25,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.25. In window: official post 2026-12-08T17:02Z. Waitlist product, no weights. Below 80."
+    },
+    {
+      "id": "c20261209-kairos-3-2-ace-robotics",
+      "title": "ACE Robotics Kairos 3.2 world action foundation model (open-sourced, per company)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/RobotHOTcom/status/2130574842911158275",
+          "publishedAt": "2026-12-09T08:06:41Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 62,
+        "technicalDepth": 50,
+        "reproducibility": 55,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.75. In window: secondary post 2026-12-09T08:06Z; official source and repo not verified in this run. Below 80."
+    },
+    {
+      "id": "c20261209-meta-muse-ember-1-1",
+      "title": "Meta Muse Ember 1.1: smallest Muse model update, about half the cost (API only)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AIatMeta/status/2130332900449001661",
+          "publishedAt": "2026-12-08T16:05:17Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 70,
+        "technicalDepth": 40,
+        "reproducibility": 20,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 52.5. In window: official post 2026-12-08T16:05Z (deferred from the 12-08 run). Proprietary API model. Below 80."
+    },
+    {
+      "id": "c20261209-langgraph-1-3-0",
+      "title": "LangGraph 1.3.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+          "publishedAt": "2026-12-08T22:33:18Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 50,
+        "technicalDepth": 40,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 51.25. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261209-codex-rust-v0-175-0",
+      "title": "OpenAI Codex CLI 0.175.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+          "publishedAt": "2026-12-09T01:53:45Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 50,
+        "technicalDepth": 30,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.75. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261209-gemini-cli-v0-73-0",
+      "title": "Gemini CLI v0.73.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+          "publishedAt": "2026-12-08T22:45:44Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 45,
+        "technicalDepth": 30,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 46.5. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261209-claude-code-v2-1-340",
+      "title": "Claude Code v2.1.340 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+          "publishedAt": "2026-12-08T22:05:51Z",
+          "retrievedAt": "2026-12-10T01:28:45+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 45,
+        "technicalDepth": 30,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 45.75. In window release. Incremental. Below 80."
+    }
+  ]
+}
