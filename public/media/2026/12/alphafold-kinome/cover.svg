@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="AgentLab original illustration: a kinase adding phosphate tags to a substrate protein, feeding a signaling network">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07131f"/><stop offset="1" stop-color="#132a3a"/></linearGradient>
+    <radialGradient id="kin" cx="0.4" cy="0.4" r="0.7"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#6d28d9"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M140 260 C 120 170, 230 120, 300 160 C 370 120, 440 190, 400 260 C 450 330, 360 400, 290 360 C 220 410, 120 350, 140 260 Z" fill="url(#kin)" opacity="0.95"/>
+  <text x="270" y="270" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#ffffff" font-weight="bold">kinase</text>
+  <path d="M520 150 C 600 90, 660 230, 740 170 S 880 110, 920 210 S 1040 300, 980 360 S 820 420, 760 360" fill="none" stroke="#38bdf8" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#facc15" stroke="#0b1520" stroke-width="3">
+    <circle cx="640" cy="160" r="16"/><circle cx="845" cy="140" r="16"/><circle cx="985" cy="330" r="16"/>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#0b1520" font-weight="bold">
+    <text x="634" y="166">P</text><text x="839" y="146">P</text><text x="979" y="336">P</text>
+  </g>
+  <path d="M400 240 C 470 220, 560 190, 620 168" fill="none" stroke="#e2e8f0" stroke-width="3" stroke-dasharray="8 8"/>
+  <text x="980" y="420" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#cbd5e1">substrate protein</text>
+  <g stroke="#64748b" stroke-width="2" fill="none">
+    <path d="M200 520 L330 470"/><path d="M330 470 L470 520"/><path d="M470 520 L610 470"/><path d="M610 470 L750 530"/><path d="M750 530 L890 480"/><path d="M890 480 L1030 520"/><path d="M330 470 L470 440"/><path d="M610 470 L750 440"/>
+  </g>
+  <g fill="#34d399"><circle cx="200" cy="520" r="11"/><circle cx="330" cy="470" r="11"/><circle cx="470" cy="520" r="11"/><circle cx="610" cy="470" r="11"/><circle cx="750" cy="530" r="11"/><circle cx="890" cy="480" r="11"/><circle cx="1030" cy="520" r="11"/></g>
+  <g fill="#f472b6"><circle cx="470" cy="440" r="9"/><circle cx="750" cy="440" r="9"/></g>
+  <text x="60" y="80" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#e2e8f0" font-weight="bold">Which kinase flips which switch?</text>
+  <text x="60" y="600" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#64748b">AgentLab original illustration (not an official Google DeepMind image)</text>
+</svg>

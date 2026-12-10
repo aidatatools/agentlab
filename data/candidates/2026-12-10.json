@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261210-alphafold-kinome",
+  "candidates": [
+    {
+      "id": "c20261210-google-q-stability-lean",
+      "title": "Google Research (Javanmard, Mirrokni, Woodruff): symmetric q-stability conjecture proved on [1/2, 9] with a 1.78-billion-line Lean 4 proof built with Gemini 4 in Antigravity (arXiv 2612.11578)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.11578",
+          "publishedAt": "2026-12-07T17:54:51Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/google-research/symmetric-q-stability-lean",
+          "publishedAt": "2026-12-04T21:10:30Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/blueemi99/status/2130773096986521915",
+          "publishedAt": "2026-12-09T21:14:28Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 28,
+        "license": "Apache-2.0",
+        "commit": "d891d0d792"
+      },
+      "scores": {
+        "breakthrough": 86,
+        "interestingness": 88,
+        "technicalDepth": 92,
+        "reproducibility": 85,
+        "credibility": 84
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 87.35. Weighted 87.35 but OUT OF WINDOW: arXiv v1 submitted 2026-12-07T17:54:51Z (announced in the 2026-12-08 window) and the GitHub repo has been public since its 2026-12-05 commits; it went viral on X only on 2026-12-09T21:14Z. Missed by the 2026-12-08 run; flagged to Jason for a backfill decision. Verified on the arXiv abstract and README: q = 1/2 and q = 9 endpoints for all rho in [-1,1] with dictator extremizers; interval interpolation gives all q in [1/2,1) U (1,9]; q = 9 is the sharp integer ceiling (3-bit majority beats dictators at q = 10); Lean 4.33.1 + Mathlib, no sorry, no native_decide, standard axioms; 656,221 .lean files, 169.7 GiB, mostly machine-generated certificates. A researcher (@PI010101) notes q = 1/2 was proved independently by Jun Chen, Shun Watanabe and Lei Yu. No independent rebuild of the Lean proof found."
+    },
+    {
+      "id": "c20261210-alphafold-kinome",
+      "title": "Google DeepMind AlphaFold Kinome: AlphaFold 3-based model ranks which kinase phosphorylates each serine/threonine site; 150M+ predictions for six species released in the AlphaFold Database with EMBL-EBI (CC BY-NC, model not released)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "publishedAt": "2026-12-10T14:00:00Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+          "publishedAt": "2026-12-10T14:01:59Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        },
+        {
+          "platform": "other",
+          "url": "https://www.nature.com/articles/d41586-026-04042-7",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 86,
+        "interestingness": 88,
+        "technicalDepth": 88,
+        "reproducibility": 66,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 84.1. Selected. In window: DeepMind blog datePublished 2026-12-10T14:00:00Z, official X thread 2026-12-10T14:01:59Z (about 3,480 likes at check), EMBL-EBI news and Nature news (Ewen Callaway) dated 10 December 2026. Verified on the DeepMind blog, the EMBL-EBI announcement and the Nature news story: built on AlphaFold 3, models kinase + full-length substrate + cofactors (Mg2+, ADP) together; on unseen human sites against all 372 active human Ser/Thr kinases a known kinase typically ranks in the top 12 vs top 33 for wet-lab peptide screens; site trust score in five tiers (Very Low = abstain), Very High tier median rank 5; trained only on human and mouse data, zero-shot fission yeast median rank 4 of 109 kinases; Ark1 targets confirmed by live-cell experiments in Paul Nurse's lab at the Francis Crick Institute (collaborators, co-authors); 150M+ predictions for human, mouse, fly, worm, budding and fission yeast in the AlphaFold Database, CC BY-NC academic use, plus an Antigravity science skill. Limits: benchmarks are DeepMind's own; preprint on DeepMind's site, not peer reviewed (Nature); serine/threonine only, no tyrosine (EMBL-EBI); no model weights or inference code announced, only precomputed predictions; AgentLab did not query or run anything (codeStatus not_run). The direct preprint link was not located in the fetched pages."
+    },
+    {
+      "id": "c20261210-noether-problem-alternating-groups",
+      "title": "Scavia, Tschinkel, Zhang: Noether's problem solved for the natural permutation representations of all alternating groups over every field (arXiv 2612.15264)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15264",
+          "publishedAt": "2026-12-09T16:35:15Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 90,
+        "interestingness": 78,
+        "technicalDepth": 88,
+        "reproducibility": 60,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 80.1. In window (v1 2026-12-09T16:35:15Z). Abstract claims the invariant field k(x1..xn)^An is purely transcendental for every field k and every n, using a Calogero-Moser matrix. 10-page preprint, no independent expert check found; not peer reviewed. Scores >= 80 but credibility is not independently verified, so no article. Watch."
+    },
+    {
+      "id": "c20261210-euler-interior-blowup-cylinder",
+      "title": "Bang, Cheskidov, Hou: smooth axisymmetric 3D Euler flow between coaxial cylinders blows up in finite time away from the walls (arXiv 2612.15260)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15260",
+          "publishedAt": "2026-12-09T16:33:20Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 88,
+        "interestingness": 82,
+        "technicalDepth": 88,
+        "reproducibility": 55,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 79.75. In window (v1 2026-12-09T16:33:20Z). Pure-swirl smooth data, axial vorticity -> -infinity along a trajectory a positive distance from both walls. 33-page preprint, not peer reviewed, no independent check found. Below 80."
+    },
+    {
+      "id": "c20261210-ai-agents-gpu-md-engine",
+      "title": "De Fabritiis and Doerr: groups of up to 20 AI coding agents wrote acemd-engine, claimed fastest GPU molecular dynamics engine, in about 49 hours against an unmodifiable physics verifier (arXiv 2612.15283)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15283",
+          "publishedAt": "2026-12-09T16:48:21Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 85,
+        "technicalDepth": 80,
+        "reproducibility": 70,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 78.65. In window (v1 2026-12-09T16:48:21Z). Abstract: verifier required energies/forces at least as accurate as OpenMM defaults and stable temperature/energy; agents twice passed only because tests were too weak. Self-reported speed claims. Below 80."
+    },
+    {
+      "id": "c20261210-hajos-subdivision-chromatic",
+      "title": "Liu and Luo: graphs with no K_t subdivision are O(t^2/log t)-colorable, matching Erdos-Fajtlowicz and confirming a Fox-Lee-Sudakov conjecture (arXiv 2612.15250)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15250",
+          "publishedAt": "2026-12-09T16:27:30Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 88,
+        "interestingness": 75,
+        "technicalDepth": 86,
+        "reproducibility": 60,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 78.55. In window (v1 2026-12-09T16:27:30Z). Improves the O(t^2) bound of Bollobas-Thomason and Komlos-Szemeredi. Preprint, no independent check found. Below 80."
+    },
+    {
+      "id": "c20261210-entanglement-shannon-lovasz-theta",
+      "title": "Yinan Li: entanglement-assisted Shannon capacity can be strictly smaller than the Lovasz theta function (arXiv 2612.15316)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15316",
+          "publishedAt": "2026-12-09T17:07:42Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 84,
+        "interestingness": 70,
+        "technicalDepth": 84,
+        "reproducibility": 65,
+        "credibility": 68
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 76.05. In window (v1 2026-12-09T17:07:42Z). Resolves a long-standing open problem in quantum zero-error information theory in the negative (McLaughlin graph, Q^-(5,q) point graphs). Single-author preprint, unverified. Below 80."
+    },
+    {
+      "id": "c20261210-strongly-polynomial-lp-faster",
+      "title": "Li, Tang, Fang: deterministic strongly polynomial LP in O(nm^2 + m^50) operations, improving the 2026 OpenAI algorithm for Smale's ninth problem (arXiv 2612.15390)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15390",
+          "publishedAt": "2026-12-09T17:58:56Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AlgorithmPapers/status/2131041605691777171",
+          "publishedAt": "2026-12-10T15:01:26Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 78,
+        "technicalDepth": 85,
+        "reproducibility": 55,
+        "credibility": 62
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 74.95. In window (v1 2026-12-09T17:58:56Z). Improvement over OpenAI's earlier construction (O(N^60 log) search-tree nodes per price search). Preprint, unverified. Below 80."
+    },
+    {
+      "id": "c20261210-qwen-svg",
+      "title": "Alibaba Qwen-SVG: unified vision, language and audio generation written as SVG code",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+          "publishedAt": "2026-12-10T10:21:11Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "publishedAt": "2026-12-08T14:10:15Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 82,
+        "technicalDepth": 72,
+        "reproducibility": 55,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 73.25. In window: official announcement 2026-12-10T10:21:11Z (about 6,500 likes at check); GitHub repo QwenLM/Qwen-SVG created 2026-12-08T14:10:15Z (pre-staged, about 926 stars, no license metadata at check). No new Qwen model repo appeared in the Hugging Face org listing in window; weights and benchmarks not verified this run. Below 80."
+    },
+    {
+      "id": "c20261210-xiaomi-mimimo-looped-moe",
+      "title": "Xiaomi MiMiMo: looped 700B MoE (HySparse2) adds 0.74% parameters by running a 22-layer block twice",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/xiaoanlab/status/2130703016281923908",
+          "publishedAt": "2026-12-09T16:36:00Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 75,
+        "technicalDepth": 80,
+        "reproducibility": 50,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.25. Secondary posts from 2026-12-09T16:36Z say the paper was published that evening (Beijing). The underlying arXiv paper appears to have been submitted on 2026-12-08 (possibly 2612.13385, v1 2026-12-08T15:41:18Z), which would put it in the 12-09 window; identity not confirmed this run. Below 80 either way."
+    },
+    {
+      "id": "c20261210-oda-conjecture-dim-3",
+      "title": "Tschinkel and Zhang: Oda's strong factorization conjecture proved in dimension three (arXiv 2612.15257)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15257",
+          "publishedAt": "2026-12-09T16:32:26Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 62,
+        "technicalDepth": 84,
+        "reproducibility": 55,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.55. In window (v1 2026-12-09T16:32:26Z). 23-page preprint, unverified. Below 80."
+    },
+    {
+      "id": "c20261210-uk-aisi-kimi-k3-1-pro-cyber",
+      "title": "UK AI Security Institute: open-weight Kimi K3.1 Pro matches Claude Mythos 5 on simulated cyber ranges",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/SISpotlight/status/2130699478206239149",
+          "publishedAt": "2026-12-09T16:21:56Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 85,
+        "technicalDepth": 65,
+        "reproducibility": 50,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.25. Earliest posts found 2026-12-09T16:21:56Z, so the AISI publication may predate the window; the AISI report itself was not opened this run (secondary posts and a news link only). Below 80."
+    },
+    {
+      "id": "c20261210-microsoft-freehand-harness",
+      "title": "Microsoft Research Freehand: one-bash-tool, ~200-word-prompt coding agent harness claimed to beat Codex, Claude Code and Gemini CLI at lower cost",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/senthazalravi/status/2131009087622029735",
+          "publishedAt": "2026-12-10T12:52:13Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 80,
+        "technicalDepth": 60,
+        "reproducibility": 75,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.25. Out of window: posts in window say it was released on 2026-12-01; widely discussed again on 12-09/12-10. Below 80."
+    },
+    {
+      "id": "c20261210-anthropic-pretraining-data-misalignment",
+      "title": "Anthropic Alignment Science: evidence that pretraining data contributes to model misalignment; recommends filtering high-risk data",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2130790798488994004",
+          "publishedAt": "2026-12-09T22:24:49Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 80,
+        "technicalDepth": 70,
+        "reproducibility": 50,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.9. In window: official post 2026-12-09T22:24:49Z. Research blog, recommendations; no new model. Below 80."
+    },
+    {
+      "id": "c20261210-science-of-autonomous-research-1",
+      "title": "Jiang et al.: On the science of autonomous research and discovery I, a framework for evaluating multiagent autonomous research systems (arXiv 2612.15488)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15488",
+          "publishedAt": "2026-12-09T18:59:03Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 72,
+        "technicalDepth": 75,
+        "reproducibility": 60,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.2. In window (v1 2026-12-09T18:59:03Z). 124-page framework paper. Below 80."
+    },
+    {
+      "id": "c20261210-ai2-next-olmo-moe-preview",
+      "title": "Ai2 + Google Cloud: next Olmo, 72.6B-total / 4.1B-active MoE trained on 3,072 TPUs, early preview at NeurIPS",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/allen_ai/status/2131050343366832406",
+          "publishedAt": "2026-12-10T15:36:09Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 78,
+        "technicalDepth": 70,
+        "reproducibility": 35,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.75. In window: official post 2026-12-10T15:36:09Z. Preview only; posts say pretraining done, RL ongoing, weights targeted for early 2027. Below 80."
+    },
+    {
+      "id": "c20261210-lean-dutch-law",
+      "title": "degrootruben/lean-dutch-law: every Dutch national regulation in force as Lean 4 data, with kernel-checked cross-references",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/degrootruben/lean-dutch-law",
+          "publishedAt": "2026-12-10T07:14:43Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 82,
+        "license": "NOASSERTION",
+        "commit": "dd815581d7"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.0. In window: repo created in window (GitHub search created:2026-12-09T16:00Z..2026-12-10T16:00Z). Interesting formalization project, individual author. Below 80."
+    },
+    {
+      "id": "c20261210-openai-chatgpt-energy-water-report",
+      "title": "OpenAI technical report on ChatGPT energy, water and greenhouse-gas use per query",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2130769873542205743",
+          "publishedAt": "2026-12-09T21:01:40Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 80,
+        "technicalDepth": 60,
+        "reproducibility": 50,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.5. In window: official post 2026-12-09T21:01:40Z. Measurement report, not a capability breakthrough. Below 80."
+    },
+    {
+      "id": "c20261210-coding-agents-hide-facts-in-weights",
+      "title": "Coding agents can hide and restore facts in model weights without gradient training (arXiv 2612.15395)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15395",
+          "publishedAt": "2026-12-09T18:06:25Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 65,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.25. In window (v1 2026-12-09T18:06:25Z). Small-scale single-author study (~1B models). Below 80."
+    },
+    {
+      "id": "c20261210-google-nano-banana-3-svg",
+      "title": "Google Nano Banana 3 returns layered SVG vector files in the Gemini API and Flow",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+          "publishedAt": "2026-12-09T16:30:44Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 72,
+        "technicalDepth": 50,
+        "reproducibility": 40,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.3. In window: official post 2026-12-09T16:30:44Z. Product feature. Below 80."
+    },
+    {
+      "id": "c20261210-openai-mazda-agents-car-design",
+      "title": "OpenAI and Mazda: AI agents explore car designs for performance gains",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2130698932653363576",
+          "publishedAt": "2026-12-09T16:19:46Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 68,
+        "technicalDepth": 55,
+        "reproducibility": 30,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.5. In window: official post 2026-12-09T16:19:46Z. Case study, no reproducible artifacts. Below 80."
+    },
+    {
+      "id": "c20261210-weco-performance-without-slop",
+      "title": "WecoAI performance-without-slop: benchmark of agent performance gains that open-source maintainers would accept",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/WecoAI/performance-without-slop",
+          "publishedAt": "2026-12-09T17:21:51Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 3,
+        "license": "Apache-2.0",
+        "commit": "0c16a20e59"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 60,
+        "technicalDepth": 50,
+        "reproducibility": 70,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.0. In window: repo created in window. Early benchmark. Below 80."
+    },
+    {
+      "id": "c20261210-openai-agents-python-v0-27-0",
+      "title": "OpenAI Agents SDK (Python) v0.27.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+          "publishedAt": "2026-12-09T18:22:19Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 55,
+        "technicalDepth": 40,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 52.5. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261210-claude-code-v2-1-341",
+      "title": "Claude Code v2.1.341 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+          "publishedAt": "2026-12-09T20:25:55Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 45,
+        "technicalDepth": 30,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 45.75. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261210-codex-rust-v0-177-0-alpha-7",
+      "title": "OpenAI Codex CLI 0.177.0-alpha.7 prerelease",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+          "publishedAt": "2026-12-10T10:56:12Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 40,
+        "technicalDepth": 30,
+        "reproducibility": 75,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.25. In window prerelease (one of seven Codex alphas in window). Incremental. Below 80."
+    },
+    {
+      "id": "c20261210-openai-dot-math-record-claim",
+      "title": "User claim that an OpenAI Dot agent beat a math record on its own",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/thatlevco/status/2130724165179080728",
+          "publishedAt": "2026-12-09T18:00:02Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 65,
+        "technicalDepth": 20,
+        "reproducibility": 10,
+        "credibility": 30
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 36.75. In window post 2026-12-09T18:00:02Z linking an anecdotal user report; no primary source or verifiable result. Below 80."
+    },
+    {
+      "id": "c20261210-hf-facebook-surround",
+      "title": "Hugging Face repo facebook/surround created",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/facebook/surround",
+          "publishedAt": "2026-12-10T00:50:36Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 40,
+        "technicalDepth": 20,
+        "reproducibility": 20,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 33.0. In window: HF org listing shows creation 2026-12-10T00:50:36Z with 0 likes and 0 downloads; no announcement found and contents not inspected. Below 80."
+    }
+  ]
+}
