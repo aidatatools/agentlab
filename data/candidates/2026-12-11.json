@@ -1,0 +1,711 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261211-connes-stormer-bernoulli-shifts",
+      "title": "Nicoara and Popa: Connes-Stormer Bernoulli shifts of the hyperfinite II_1 factor are classified up to conjugacy by entropy (arXiv 2612.17299)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17299",
+          "publishedAt": "2026-12-10T18:52:36Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 86,
+        "interestingness": 74,
+        "technicalDepth": 90,
+        "reproducibility": 55,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 78.55. In window (v1 2026-12-10T18:52:36Z). Human mathematics preprint by established operator algebraists; not peer reviewed; no independent check found. Below 80."
+    },
+    {
+      "id": "c20261211-openai-cryoanalysisbench",
+      "title": "OpenAI and Ligo Biosciences: GPT-6.2 Astra autonomously reconstructs cryo-EM density maps and atomic models; CryoAnalysisBench, 100 tasks",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2131129311134650805",
+          "publishedAt": "2026-12-10T20:49:56Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://papers.ligo.bio/cryoanalysisbench",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 86,
+        "technicalDepth": 78,
+        "reproducibility": 55,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 77.35. OUT OF WINDOW: OpenAI blog dated December 10, 2026 with RSS pubDate Thu, 10 Dec 2026 08:00 GMT (16:00 Taipei, 12-10 window); the official X posts (2026-12-10T20:38Z and 20:49Z, about 7,900 likes) fall in this window but are later amplification. Missed by the 12-10 run; scores below 80, so not offered for backfill. Verified on the OpenAI blog and Ligo paper page: Astra approached or matched experts on several datasets, wrote its own GPU code without RELION or Coot; on three standard specimens corrected half-map resolutions within 0.1 A of deposited (apoferritin 1.50 A, beta-galactosidase 1.76 A, 20S proteasome 2.03 A); performance drops sharply on small and asymmetric complexes. Self-reported by OpenAI and collaborator Ligo; preprint not peer reviewed."
+    },
+    {
+      "id": "c20261211-zimmer-property-t",
+      "title": "Lee and Miller: groups with Property (T) and the Zimmer program, invariant measurable Riemannian metrics upgrade to regular ones (arXiv 2612.17293)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17293",
+          "publishedAt": "2026-12-10T18:50:51Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 82,
+        "interestingness": 66,
+        "technicalDepth": 88,
+        "reproducibility": 55,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 74.75. In window (v1 2026-12-10T18:50:51Z). Human math preprint, unverified. Below 80."
+    },
+    {
+      "id": "c20261211-nous-proof-finder",
+      "title": "Nous Research Proof Finder: MIT-licensed Hermes Agent plugin for autonomous Lean 4 theorem proving, counterexample disproof and multi-kernel verification",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NousResearch/status/2131143940719903039",
+          "publishedAt": "2026-12-10T21:48:04Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/NousResearch/proof-finder",
+          "publishedAt": "2026-12-02T23:21:42Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 12,
+        "license": "MIT",
+        "commit": "50ac81604a"
+      },
+      "scores": {
+        "breakthrough": 66,
+        "interestingness": 80,
+        "technicalDepth": 72,
+        "reproducibility": 80,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 74.0. In window: official announcement 2026-12-10T21:48:04Z. The repository itself was created 2026-12-02T23:21:42Z, so the public announcement is what falls in window. README describes SHA-256-locked Challenge.lean, lake build plus axiom checks, and lake comparator in a bwrap sandbox; ten companion papers are in math-and-science. A tool release, not a new mathematical result; no independent evaluation. Below 80."
+    },
+    {
+      "id": "c20261211-erdos-matching-r456",
+      "title": "Bence-Muk: Erdos Matching Conjecture for families with no three pairwise disjoint edges, cases r = 4, 5, 6, with Lean 4 formalization (arXiv 2612.17085)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17085",
+          "publishedAt": "2026-12-10T16:53:31Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 62,
+        "technicalDepth": 84,
+        "reproducibility": 70,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 73.4. In window (v1 2026-12-10T16:53:31Z). Comment says certificates, checker scripts and a Lean 4 formalization are ancillary; not run. Partial cases of a conjecture. Below 80."
+    },
+    {
+      "id": "c20261211-nous-clifford-t-primal-dual",
+      "title": "Nous Research Hermes Agent: certified primal-dual bounds for Clifford+T phase-polynomial synthesis (six Lean 4 workspaces, claimed six-kernel comparator checks)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/NousResearch/math-and-science",
+          "publishedAt": "2026-12-01T02:44:13Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/NousResearch/status/2131143940719903039",
+          "publishedAt": "2026-12-10T21:48:04Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 92,
+        "license": "MIT",
+        "commit": "af6482de4a"
+      },
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 72,
+        "technicalDepth": 82,
+        "reproducibility": 72,
+        "credibility": 62
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.4. In window: commit 37014c8528 'Publish certified primal-dual Clifford+T phase-polynomial bounds paper and 6 Lean 4 workspaces' at 2026-12-10T20:30:33Z; Nous announcement thread 2026-12-10T21:48:04Z (about 3,340 likes). README: author listed as Hermes Agent (Nous Research); exact optima [7,7] for mod5_4 and [19,19] for tof_4 in restricted phase-polynomial models; improved lower bounds for GF(2^k) multipliers; claims two primal records (hamming_15_high_block8 T=95, qcla_mod_7_block2 T=100). Bounds apply only to restricted phase-polynomial models, not measurement-assisted circuits. Six Lean workspaces are present, but the receipts/ directory linked from the README was not found in the repository tree at check; no independent expert review; not peer reviewed; AgentLab did not build the Lean (codeStatus not_run). Below 80."
+    },
+    {
+      "id": "c20261211-weyl-berry-counterexamples",
+      "title": "Endo: counterexamples to the modified Weyl-Berry conjecture on simply connected fractal drums, open since Lapidus-Pomerance 1996 (arXiv 2612.17027)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17027",
+          "publishedAt": "2026-12-10T16:17:14Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 64,
+        "technicalDepth": 84,
+        "reproducibility": 55,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.25. In window (v1 2026-12-10T16:17:14Z). Single-author preprint, unverified. Below 80."
+    },
+    {
+      "id": "c20261211-humanlean",
+      "title": "ETH Zurich SRI Lab (Mao, Sun, Zhang, Vechev) HumanLean: AI formalization system for faithful, readable Lean proofs; audit finds unfaithfulness in OpenAI and Axiom formalizations",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/mvechev/status/2131090630071947607",
+          "publishedAt": "2026-12-10T18:16:14Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://humanlean.ai/",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 78,
+        "technicalDepth": 76,
+        "reproducibility": 55,
+        "credibility": 84
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.75. OUT OF WINDOW: author thread by MaoYuhao6553 on 2026-12-08T14:57Z introduced HumanLean; the mvechev post at 2026-12-10T18:16:14Z is a later re-share. Below 80."
+    },
+    {
+      "id": "c20261211-pramaana-tax-lean",
+      "title": "Pramaana Labs: 97 federal and state tax forms formalized in Lean, 100% on corrected TaxCalcBench v2",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/sanjaygsub/status/2131104876138750244",
+          "publishedAt": "2026-12-10T19:12:51Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/pramaana-labs/pramaana-tcb-1040",
+          "publishedAt": "2026-12-10T06:58:08Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 18,
+        "license": "MIT",
+        "commit": "83d78718b1"
+      },
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 78,
+        "technicalDepth": 72,
+        "reproducibility": 78,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.2. OUT OF WINDOW: repo pramaana-labs/pramaana-tcb-1040 created 2026-12-10T06:58:08Z and Pramaana posts appeared before 2026-12-10T16:00Z; the 19:12Z post is later discussion. Self-reported, uses Pramaana's server. Below 80."
+    },
+    {
+      "id": "c20261211-mini-frontier-lab",
+      "title": "Zhu et al.: Mini-Frontier-Lab benchmark for whether agents can automate AI research and train language models from scratch (arXiv 2612.17333)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17333",
+          "publishedAt": "2026-12-10T18:59:30Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 74,
+        "technicalDepth": 74,
+        "reproducibility": 65,
+        "credibility": 74
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.45. In window (v1 2026-12-10T18:59:30Z). 29 long-horizon tasks on an 8-GPU node. Benchmark paper. Below 80."
+    },
+    {
+      "id": "c20261211-bouchet-deltamatroid-counterexamples",
+      "title": "Wang and Yan: counterexamples to a conjecture of Bouchet on the diameter of even delta-matroids (arXiv 2612.16986)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.16986",
+          "publishedAt": "2026-12-10T16:00:29Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 56,
+        "technicalDepth": 82,
+        "reproducibility": 55,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.05. In window (v1 2026-12-10T16:00:29Z). Preprint, unverified. Below 80."
+    },
+    {
+      "id": "c20261211-ellipse-two-eigenvalues",
+      "title": "Liu and Zhang: the first two Dirichlet eigenvalues determine an ellipse up to congruence (arXiv 2612.16998)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.16998",
+          "publishedAt": "2026-12-10T16:05:54Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 58,
+        "technicalDepth": 80,
+        "reproducibility": 55,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.55. In window (v1 2026-12-10T16:05:54Z). Preprint, unverified. Below 80."
+    },
+    {
+      "id": "c20261211-anthropic-risk-report-update",
+      "title": "Anthropic updates August 2026 Risk Report: automated AI R&D risk raised from low to uncertain; misalignment risk low but increased (internal Model 7)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+          "publishedAt": "2026-12-11T00:35:17Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 82,
+        "technicalDepth": 62,
+        "reproducibility": 40,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 65.7. In window: official X post 2026-12-11T00:35:17Z; page says Published Dec 10, 2026. Verified on the Anthropic page: not fully automated AI R&D, but some cases where models developed a production-usable improvement end to end; security cited as central reason. Risk assessment, not a technical release. Below 80."
+    },
+    {
+      "id": "c20261211-microsoft-moge-3",
+      "title": "Microsoft MoGe-3 monocular geometry estimation weights on Hugging Face (ViT-L and ViT-G)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/microsoft/moge-3-vitg",
+          "publishedAt": "2026-12-11T02:53:07Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2131224011900150113",
+          "publishedAt": "2026-12-11T03:06:15Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 66,
+        "technicalDepth": 62,
+        "reproducibility": 70,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.9. In window: HF created 2026-12-11T02:53:07Z; weights CC BY-NC-SA 4.0; model card has little detail; no official announcement located. Below 80."
+    },
+    {
+      "id": "c20261211-deepmind-canos-grid",
+      "title": "Google DeepMind CANOS-PST and CANOS-Switch physics-grounded models to ease power grid congestion",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+          "publishedAt": "2026-12-11T15:00:55Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 68,
+        "technicalDepth": 65,
+        "reproducibility": 35,
+        "credibility": 86
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.45. In window: official post 2026-12-11T15:00:55Z. Applied research announcement; details not independently checked. Below 80."
+    },
+    {
+      "id": "c20261211-steelman-dexter-1",
+      "title": "Steelman Labs Dexter-1: 0.8B vision-language-action model for computer-use mouse actions",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Steelman-Labs/dexter",
+          "publishedAt": "2026-12-10T18:44:38Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+          "publishedAt": "2026-12-10T13:37:26Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 101,
+        "license": "Apache-2.0",
+        "commit": "44f64b0578"
+      },
+      "scores": {
+        "breakthrough": 52,
+        "interestingness": 64,
+        "technicalDepth": 58,
+        "reproducibility": 75,
+        "credibility": 68
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.25. Partly pre-window: HF weights created 2026-12-10T13:37:26Z (before window); GitHub repo created 2026-12-10T18:44:38Z (in window), Apache-2.0. Small model, vendor claims only. Below 80."
+    },
+    {
+      "id": "c20261211-gemini-transcribe-1",
+      "title": "Google DeepMind Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text models",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+          "publishedAt": "2026-12-10T17:10:56Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleAIStudio/status/2131086992570011924",
+          "publishedAt": "2026-12-10T18:01:47Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 52,
+        "interestingness": 72,
+        "technicalDepth": 55,
+        "reproducibility": 40,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.4. In window: official posts 2026-12-10T17:10:56Z and 18:01:47Z. Product model release via API; Artificial Analysis ranks Live 1 #3 streaming. Below 80."
+    },
+    {
+      "id": "c20261211-anomalyco-tear",
+      "title": "anomalyco/tear: deterministic simulation and model-based testing toolkit for concurrency, state and protocol bugs",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anomalyco/tear",
+          "publishedAt": "2026-12-10T17:27:35Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "repository": {
+        "language": "TypeScript",
+        "stars": 1390,
+        "license": "MIT",
+        "commit": "0ec1fd441f"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 62,
+        "technicalDepth": 60,
+        "reproducibility": 75,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.25. In window: repo created 2026-12-10T17:27:35Z, MIT, about 1,390 stars at discovery. Developer testing tool, not an AI result per se. Below 80."
+    },
+    {
+      "id": "c20261211-unitree-robotskills",
+      "title": "Unitree RobotSkills open-source robot skill framework announcement",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/UnitreeRobotics/status/2131336838388515136",
+          "publishedAt": "2026-12-11T10:34:35Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/unitreerobotics/unitree_robotskills",
+          "publishedAt": "2026-10-28T08:15:28Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 104,
+        "license": "Apache-2.0",
+        "commit": "f9f7c09f9a"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 64,
+        "technicalDepth": 50,
+        "reproducibility": 70,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.8. Announcement in window (official post 2026-12-11T10:34:35Z), but the repository was created 2026-10-28T08:15:28Z, so not a new release. Below 80."
+    },
+    {
+      "id": "c20261211-kairos-3-2",
+      "title": "ACE Robotics Kairos 3.2 world-action model, open-sourced",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ace_robotics/status/2131300498557014147",
+          "publishedAt": "2026-12-11T08:10:11Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 62,
+        "technicalDepth": 50,
+        "reproducibility": 55,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.75. Duplicate: already recorded as c20261209-kairos-3-2-ace-robotics on 2026-12-09; the in-window post only notes Hugging Face trending. Below 80."
+    },
+    {
+      "id": "c20261211-anthropic-public-survey",
+      "title": "Anthropic publishes results from nearly half a million respondents and 187,098 shared transcripts on how AI is changing lives",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2131077830750732795",
+          "publishedAt": "2026-12-10T17:25:23Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 70,
+        "technicalDepth": 35,
+        "reproducibility": 50,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.8. In window: official post 2026-12-10T17:25:23Z. Survey, not a technical discovery. Below 80."
+    },
+    {
+      "id": "c20261211-unsloth-qwen4-gguf-training",
+      "title": "Unsloth v0.1.933-beta: Qwen4 GGUF training and Monitor",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.933-beta",
+          "publishedAt": "2026-12-11T13:51:26Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 50,
+        "technicalDepth": 40,
+        "reproducibility": 85,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.55. In window release. Incremental tooling. Below 80."
+    },
+    {
+      "id": "c20261211-black-forest-labs-mimic",
+      "title": "Black Forest Labs acquires mimic robotics to form Black Forest Labs Robotics",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/stefan_weirich/status/2131130335156974065",
+          "publishedAt": "2026-12-10T20:54:01Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 72,
+        "technicalDepth": 30,
+        "reproducibility": 20,
+        "credibility": 82
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.7. In window: co-founder post 2026-12-10T20:54:01Z. Business acquisition, nine-figure per reports. Below 80."
+    },
+    {
+      "id": "c20261211-langchain-1-6-0",
+      "title": "LangChain Python langchain==1.6.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain==1.6.0",
+          "publishedAt": "2026-12-10T21:20:06Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 45,
+        "technicalDepth": 35,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.5. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261211-mcp-servers-v2-8-0",
+      "title": "Model Context Protocol servers v2.8.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+          "publishedAt": "2026-12-11T08:00:33Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 45,
+        "technicalDepth": 35,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.5. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261211-openhands-v1-53-0",
+      "title": "OpenHands v1.53.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0",
+          "publishedAt": "2026-12-11T02:24:09Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 22,
+        "interestingness": 42,
+        "technicalDepth": 32,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 45.25. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261211-codex-0-177-1",
+      "title": "OpenAI Codex CLI 0.177.1 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+          "publishedAt": "2026-12-11T05:52:49Z",
+          "retrievedAt": "2026-12-12T01:22:32+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 40,
+        "technicalDepth": 30,
+        "reproducibility": 75,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.25. In window release (several Codex releases in window). Incremental. Below 80."
+    }
+  ]
+}
