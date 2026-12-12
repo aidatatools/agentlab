@@ -1,0 +1,639 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261212-google-q-stability-announcement",
+      "title": "Google Research announces formally verified resolution of the symmetric q-stability conjecture (Gemini 4 Neon agents; follow-up X thread)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleResearch/status/2131446601986240587",
+          "publishedAt": "2026-12-11T17:50:44Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.11578",
+          "publishedAt": "2026-12-07T17:54:51Z",
+          "retrievedAt": "2026-12-11T01:30:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 86,
+        "interestingness": 88,
+        "technicalDepth": 92,
+        "reproducibility": 85,
+        "credibility": 84
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 87.35. DUPLICATE / OUT OF WINDOW: the in-window GoogleResearch thread (2026-12-11T17:50:44Z, about 4,200 likes) announces the result already recorded as c20261210-google-q-stability-lean on 2026-12-10 (arXiv 2612.11578 v1 dated 2026-12-07, 12-08 window, missed by the 12-08 run). Jason declined backfilling it on 2026-12-11, so it is not re-offered. Scores copied from the 2026-12-10 record."
+    },
+    {
+      "id": "c20261212-fm-pochi-32b",
+      "title": "FM-Pochi-32B: fully open (weights, data, code, traces) 32B model scoring 21/42 on IMO 2026, above the bronze line (arXiv 2612.17241)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17241",
+          "publishedAt": "2026-12-10T18:21:41Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/fieldsmodelorg/FM-Pochi-32B-IMO26",
+          "publishedAt": "2026-07-14T18:07:47Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/arXivBangers/status/2131544627542888821",
+          "publishedAt": "2026-12-12T00:20:16Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 80,
+        "technicalDepth": 78,
+        "reproducibility": 90,
+        "credibility": 68
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 77.5. OUT OF WINDOW: arXiv 2612.17241 v1 2026-12-10T18:21:41Z belongs to the 12-11 window and was missed by that run; weights on HF since 2026-07-14 (Apache-2.0). Authors' own grading (one human expert grader per X reports). Below 80, so not offered for backfill."
+    },
+    {
+      "id": "c20261212-openai-gpt-6-3-astra",
+      "title": "OpenAI GPT-6.3 Astra: new flagship closed model with native audio/video understanding, Persistent mode up to 24 hours, Terminal-Bench 4.1 67.3%",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "publishedAt": "2026-12-11T19:00:00Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/sama/status/2131470192236515461",
+          "publishedAt": "2026-12-11T19:24:29Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2131478545449046096",
+          "publishedAt": "2026-12-11T19:57:40Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 92,
+        "technicalDepth": 70,
+        "reproducibility": 35,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.65. In window: OpenAI news RSS pubDate Fri, 11 Dec 2026 19:00 GMT; Sam Altman post 2026-12-11T19:24:29Z (about 54,000 likes). Verified on the OpenAI page: benchmark table vs Opus 5.5, Fable 5.2 and Gemini 4 Neon (Terminal-Bench 4.1 67.3% at $4.40/task vs Fable 5.2 65.8% at $49.98; AA Intelligence Index 64.0 vs Fable 64.8; Vals Code Migration 89.6%), first Astra to perceive motion and sound directly, 3x usage limits, API 25% faster. Closed weights, all numbers vendor-reported; incremental flagship update (precedent: GPT-6.2 Astra scored 62.5). Below 80."
+    },
+    {
+      "id": "c20261212-openeurollm-prelude-9b",
+      "title": "OpenEuroLLM Prelude 9B: fully open multilingual base model (35+ languages, ~10T tokens, Apache-2.0, intermediate checkpoints and logs)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/virtuanista/status/2131525687320461326",
+          "publishedAt": "2026-12-11T23:05:00Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/openeurollm/prelude-base",
+          "publishedAt": "2026-07-20T13:33:29Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 74,
+        "technicalDepth": 70,
+        "reproducibility": 90,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.4. Release timing approximate: HF repo openeurollm/prelude-base (Apache-2.0) existed since July and was last modified 2026-12-11T10:27Z; a 2026-12-11T19:00Z post said it would be released soon and reports of the release appear from 2026-12-11T23:05Z. Self-reported evaluations; not a frontier result. Below 80."
+    },
+    {
+      "id": "c20261212-airoa-yubi-16k-dataset",
+      "title": "AIRoA opens the 16,151-hour YUBI bimanual manipulation dataset used to pre-train AIRoA-0 (no teleoperation, LeRobot format)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/airoa_org/status/2131418744710980052",
+          "publishedAt": "2026-12-11T16:00:03Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/airoa-org/yubi-a0-16k-05-1k5",
+          "publishedAt": "2026-11-24T01:33:49Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 75,
+        "technicalDepth": 65,
+        "reproducibility": 85,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.3. In window: official post 2026-12-11T16:00:03Z. About 10.65M subtask segments, 1.74B timesteps at 30 Hz, collected with a handheld open-source gripper; research and commercial use. HF dataset shards were created earlier (2026-10-17 to 2026-11-24) and last modified 2026-12-11 ~12:00Z, so the public opening is the in-window event. Dataset release, no new model result. Below 80."
+    },
+    {
+      "id": "c20261212-inkling-2-mini-base",
+      "title": "Thinking Machines releases Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini, with open weights (Apache-2.0)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/thinkymachines/status/2131512385060155713",
+          "publishedAt": "2026-12-11T22:12:08Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+          "publishedAt": "2026-12-09T21:59:57Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 78,
+        "technicalDepth": 62,
+        "reproducibility": 85,
+        "credibility": 86
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.75. In window: official post 2026-12-11T22:12:08Z (about 5,600 likes); blog dated Dec 11, 2026. HF repo created 2026-12-09T21:59Z (not public announcement). Verified on the Thinking Machines page: base checkpoint before SFT/RL, for research into character and alignment. Useful research artifact, not a new capability. Below 80."
+    },
+    {
+      "id": "c20261212-left-to-solve-gpt63-conjecture",
+      "title": "Claim: GPT-6.3 Astra resolves an open combinatorics conjecture from Left to Solve with a Lean-checked proof in about 30 minutes",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/SwaymaKdotAI/status/2131611610854891936",
+          "publishedAt": "2026-12-12T04:46:26Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 80,
+        "technicalDepth": 72,
+        "reproducibility": 60,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.4. In window: post 2026-12-12T04:46:26Z (about 230 likes). Third-party claim; the specific problem, proof and Lean build were not independently verified by AgentLab; several similar user claims (ISAAC 2026 open question, Erdős #827 variant) also appeared. Below 80."
+    },
+    {
+      "id": "c20261212-google-deepsomatic-hg008",
+      "title": "Google Research, NIST and Genome in a Bottle: open-source DeepSomatic helps build HG008, a near-complete pancreatic cancer genome benchmark resolving 8,000 missed somatic mutations",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleResearch/status/2131499203759333407",
+          "publishedAt": "2026-12-11T21:19:46Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 62,
+        "technicalDepth": 70,
+        "reproducibility": 70,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.2. In window: official post 2026-12-11T21:19:46Z. Benchmark contribution; details not independently checked beyond the post. Below 80."
+    },
+    {
+      "id": "c20261212-meta-psival",
+      "title": "Meta introduces PSIVal, a long-horizon benchmark for personal superintelligence agents over months of simulated time",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AIatMeta/status/2131450635992412449",
+          "publishedAt": "2026-12-11T18:06:46Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 74,
+        "technicalDepth": 66,
+        "reproducibility": 50,
+        "credibility": 84
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 64.1. In window: official post 2026-12-11T18:06:46Z. Benchmark; reports say Meta's own best model mostly fails it. Below 80."
+    },
+    {
+      "id": "c20261212-seek-math",
+      "title": "SEEK-MATH open-sourced: framework for long-horizon autonomous mathematical research agents (Stanford, EulerVertex, UCI, ASU)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/EulerVertex/status/2131535911028764900",
+          "publishedAt": "2026-12-11T23:45:37Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 66,
+        "technicalDepth": 66,
+        "reproducibility": 72,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.9. In window: post 2026-12-11T23:45:37Z (low engagement). Paper, code and plugins said to be live; repository not located by GitHub search at check. Below 80."
+    },
+    {
+      "id": "c20261212-grafana-o11y-1-flash",
+      "title": "Grafana Labs O11y-1 Flash: Apache-2.0 open-weight 27B observability agent model (Qwen3.8-27B fine-tune) plus a decision/judge model",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/betterhn300/status/2131451231331631501",
+          "publishedAt": "2026-12-11T18:09:08Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 66,
+        "technicalDepth": 58,
+        "reproducibility": 82,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.4. OUT OF WINDOW: Grafana blog datePublished 2026-12-10 and grafanalabs/o11y-1-flash-fp8 created on HF 2026-12-09T03:26Z; in-window posts are Hacker News amplification (2026-12-11T17:16Z onward). Below 80."
+    },
+    {
+      "id": "c20261212-polish-law-lean",
+      "title": "polish-law-lean: agent pipeline that read all Polish statutes in force and found drafting defects, selected findings checked in Lean 4",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/mateuszkardas/polish-law-lean",
+          "publishedAt": "2026-12-11T19:30:47Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 24,
+        "license": "NOASSERTION",
+        "commit": "1ab453a056"
+      },
+      "scores": {
+        "breakthrough": 52,
+        "interestingness": 70,
+        "technicalDepth": 62,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.5. In window: repo created 2026-12-11T19:30:47Z (24 stars at check). Personal project; findings not independently reviewed. Below 80."
+    },
+    {
+      "id": "c20261212-infatoshi-cs2-c",
+      "title": "Infatoshi/cs2.c: clean-room C/C++/CUDA Counter-Strike 2 engine and ray-traced renderer",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Infatoshi/cs2.c",
+          "publishedAt": "2026-12-11T18:08:59Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Cuda",
+        "stars": 141,
+        "license": "MIT",
+        "commit": "f871e70970"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 72,
+        "technicalDepth": 70,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.0. In window: repo created 2026-12-11T18:08:59Z (141 stars at check). Graphics engineering, AI involvement not established. Below 80."
+    },
+    {
+      "id": "c20261212-anomalyco-blood",
+      "title": "anomalyco/blood: safe systems programming language with typed effects and a self-hosting compiler",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anomalyco/blood",
+          "publishedAt": "2026-12-12T01:26:58Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "repository": {
+        "language": null,
+        "stars": 814,
+        "license": "MIT",
+        "commit": "16bcbeefbb"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 66,
+        "technicalDepth": 64,
+        "reproducibility": 72,
+        "credibility": 58
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.9. In window: repo created 2026-12-12T01:26:58Z (about 810 stars at check), MIT. Not an AI result. Below 80."
+    },
+    {
+      "id": "c20261212-nvidia-egohand-v2",
+      "title": "NVIDIA EgoHand-v2-EA model on Hugging Face (early access)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
+          "publishedAt": "2026-12-11T20:41:39Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 55,
+        "reproducibility": 55,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.5. In window: HF created 2026-12-11T20:41:39Z; license other; little documentation and no announcement located. Below 80."
+    },
+    {
+      "id": "c20261212-pplx-decider-nim",
+      "title": "Perplexity's first model on NVIDIA NIM: pplx-decider decision model, hosted endpoint and downloadable",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NVIDIAAI/status/2131531993108344877",
+          "publishedAt": "2026-12-11T23:30:03Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 55,
+        "technicalDepth": 45,
+        "reproducibility": 60,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 51.75. In window: official post 2026-12-11T23:30:03Z. Distribution announcement. Below 80."
+    },
+    {
+      "id": "c20261212-basis-mosshi",
+      "title": "BasisResearch/mosshi: an ssh replacement optimised for agents (Lean)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/BasisResearch/mosshi",
+          "publishedAt": "2026-12-12T03:35:33Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 9,
+        "license": "Apache-2.0",
+        "commit": "ca10d242f6"
+      },
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 50,
+        "reproducibility": 70,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 51.25. In window: repo created 2026-12-12T03:35:33Z, Apache-2.0. Early tool. Below 80."
+    },
+    {
+      "id": "c20261212-cryptography-letter",
+      "title": "Over 100 cryptographers (incl. Martin Hellman, Bruce Schneier, Dan Boneh) ask OpenAI and Anthropic to restore safeguarded model access for defensive cryptanalysis",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://cryptography-letter.ai/",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/elvismei627/status/2131511055071264827",
+          "publishedAt": "2026-12-11T22:06:51Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 78,
+        "technicalDepth": 30,
+        "reproducibility": 40,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 50.5. In window: The Register article dated 2026-12-11; X discussion from 2026-12-11T22:06Z. Policy statement, signatory counts differ across reports. Below 80."
+    },
+    {
+      "id": "c20261212-deepseek-harness-0-3-0-rc1",
+      "title": "DeepSeek Harness dsh-v0.3.0-rc.1 pre-release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+          "publishedAt": "2026-12-12T12:06:13Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 28,
+        "interestingness": 50,
+        "technicalDepth": 40,
+        "reproducibility": 80,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.7. In window pre-release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261212-unsloth-0-1-934",
+      "title": "Unsloth v0.1.934-beta: Qwen4 fixes and Monitor",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta",
+          "publishedAt": "2026-12-12T11:04:01Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 22,
+        "interestingness": 45,
+        "technicalDepth": 35,
+        "reproducibility": 85,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 46.4. In window release. Incremental tooling. Below 80."
+    },
+    {
+      "id": "c20261212-nous-hermes-desktop",
+      "title": "Nous Research redesigned Hermes Desktop app for agent work",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NousResearch/status/2131501817972580595",
+          "publishedAt": "2026-12-11T21:30:09Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 55,
+        "technicalDepth": 30,
+        "reproducibility": 70,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 45.75. In window: official post 2026-12-11T21:30:09Z. Product update. Below 80."
+    },
+    {
+      "id": "c20261212-langgraph-1-3-3",
+      "title": "LangGraph 1.3.3 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+          "publishedAt": "2026-12-12T00:30:23Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 22,
+        "interestingness": 42,
+        "technicalDepth": 32,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 45.25. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261212-claude-code-2-1-346",
+      "title": "Claude Code v2.1.346 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+          "publishedAt": "2026-12-11T19:54:56Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 42,
+        "technicalDepth": 30,
+        "reproducibility": 75,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.75. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261212-codex-0-177-3",
+      "title": "OpenAI Codex CLI 0.177.3 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+          "publishedAt": "2026-12-11T23:26:08Z",
+          "retrievedAt": "2026-12-13T01:25:23+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 40,
+        "technicalDepth": 30,
+        "reproducibility": 75,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.25. In window release. Incremental. Below 80."
+    }
+  ]
+}
