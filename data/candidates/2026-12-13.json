@@ -1,0 +1,613 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261213-openai-math-dec12-erh-abc-schanuel",
+  "candidates": [
+    {
+      "id": "c20261213-openai-math-dec12-erh-abc-schanuel",
+      "title": "OpenAI adds 12 AI-generated manuscripts with Lean 4 proofs to openai/math claiming the extended Riemann hypothesis, the abc conjecture and Schanuel's conjecture; independent Lean checks by Andrew Sutherland (MIT) and Michael Rubinstein pass for ERH",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/commit/2c4c41bc28",
+          "publishedAt": "2026-12-12T16:59:06Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "publishedAt": "2026-12-12T17:28:30Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "publishedAt": "2026-12-12T21:00:00Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://mrubinst.github.io/openai-erh-lean-check/",
+          "publishedAt": "2026-12-12T22:19:00Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/abc/",
+          "publishedAt": "2026-12-12T21:39:00Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/schanuel/",
+          "publishedAt": "2026-12-12T22:01:00Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/RohanArun/status/2131812404266709053",
+          "publishedAt": "2026-12-12T18:04:18Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 19940,
+        "license": "Apache-2.0",
+        "commit": "0a7d702ba7"
+      },
+      "scores": {
+        "breakthrough": 97,
+        "interestingness": 98,
+        "technicalDepth": 92,
+        "reproducibility": 85,
+        "credibility": 82
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 92.95. In window: commit 2c4c41bc28 'Add December 12 mathematics manuscripts and Lean formalizations' at 2026-12-12T16:59:06Z, merged (PR #8) 17:28:30Z; history.md lists 12 manuscripts (families 382-384). Verified on primary sources: repo README/history; Sutherland MIT pages at commit 0a7d702 (ERH and HeckeArtin pass every check incl. lake comparator with paranoid, nanoda, con-leche, con-ron; abc 3 of 4 challenges pass, MinimalFourTermException fails comparator; Schanuel 9 challenges pass, run still marked running at 22:01 UTC); Rubinstein independent ERH check (all checks passed, statements read by hand). Limits: whether Lean statements match the papers is not settled by machine checks; manuscripts not peer reviewed; produced by an unreleased model; Lean not run by AgentLab. Selected."
+    },
+    {
+      "id": "c20261213-ace-music-v1-flash",
+      "title": "ACE Music V1 Flash open-weights music generator runs locally on 8 GB VRAM",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HealthRanger/status/2131816129186107591",
+          "publishedAt": "2026-12-12T18:19:07Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "publishedAt": "2026-12-11T04:24:00Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 70,
+        "technicalDepth": 55,
+        "reproducibility": 85,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.25. OUT OF WINDOW: HF repo created 2026-12-11T04:24Z; in-window posts are user demos. Below 80."
+    },
+    {
+      "id": "c20261213-unitree-robotskills",
+      "title": "Unitree RobotSkills: open-source skill framework letting coding agents drive Unitree robots (G1-D, R1-D, R1-7a)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/The_Clement_J/status/2132131385523531930",
+          "publishedAt": "2026-12-13T15:11:50Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/unitreerobotics/unitree_robotskills",
+          "publishedAt": "2026-10-28T08:15:28Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 193,
+        "license": "Apache-2.0",
+        "commit": "8385ad7a61"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 70,
+        "technicalDepth": 55,
+        "reproducibility": 78,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.4. Repository created 2026-10-28 (last push 2026-12-12T17:08Z); in-window posts report an open-sourcing but the repo predates the window, so the release date is unclear. Not verified as new in window. Below 80."
+    },
+    {
+      "id": "c20261213-decepticon-red-team",
+      "title": "Decepticon autonomous red-team hacking agent (viral Chinese thread)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/yxl44/status/2132030939870224412",
+          "publishedAt": "2026-12-13T08:32:41Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "publishedAt": "2025-06-06T12:55:02Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 11570,
+        "license": "Apache-2.0",
+        "commit": "76849b1043"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 70,
+        "technicalDepth": 55,
+        "reproducibility": 78,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.7. OUT OF WINDOW: repository created 2025-06-06; the in-window thread (2026-12-13T08:32Z) is amplification. Below 80."
+    },
+    {
+      "id": "c20261213-aixdecision-4b",
+      "title": "aiXcoder aiXdecision-4B: Apache-2.0 4B model for agent decisions (tool choice, context compression, routing)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MyDaebakCafe/status/2131807563771494483",
+          "publishedAt": "2026-12-12T17:45:04Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/aixcoder-plugin/aiXdecision-4b",
+          "publishedAt": "2026-12-03T06:53:52Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 63,
+        "license": "Apache-2.0",
+        "commit": "4ed95f4139"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 60,
+        "technicalDepth": 55,
+        "reproducibility": 72,
+        "credibility": 62
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.5. OUT OF WINDOW: repo created 2026-12-03; quoted announcement post 2026-12-11T06:36Z. Self-reported benchmark (92.5% on its own SWE Decision Bench). Below 80."
+    },
+    {
+      "id": "c20261213-astra-strassen-direct-sum-claim",
+      "title": "Claim on X that GPT-6.3 Astra refuted Strassen's direct sum conjecture over F_2 with a Lean 4 formalization",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/SatoriSociety/status/2131866527012167814",
+          "publishedAt": "2026-12-12T21:39:22Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 78,
+        "technicalDepth": 50,
+        "reproducibility": 20,
+        "credibility": 25
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.0. In window: post 2026-12-12T21:39:22Z (low engagement). No primary source (paper, repository or OpenAI post) located; unverified. Below 80."
+    },
+    {
+      "id": "c20261213-quanta-ai-avalanche",
+      "title": "Quanta Magazine: The AI Avalanche Continues to Sweep Over Math",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+          "publishedAt": "2026-12-11T00:00:00Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/igor_os777/status/2132119619833942139",
+          "publishedAt": "2026-12-13T14:25:04Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 80,
+        "technicalDepth": 40,
+        "reproducibility": 40,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.0. OUT OF WINDOW: article URL dated 2026-12-11 (time not checked, so treated as date only); covers Dec 2-7 results. Context only. Below 80."
+    },
+    {
+      "id": "c20261213-kern-bench",
+      "title": "xiaguan/kern-bench: one-GPU, one-hour benchmark for coding agents optimizing an inference engine with independent correctness checks",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/xiaguan/kern-bench",
+          "publishedAt": "2026-12-12T16:34:10Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 2,
+        "license": "Apache-2.0",
+        "commit": "a857450dc1"
+      },
+      "scores": {
+        "breakthrough": 48,
+        "interestingness": 55,
+        "technicalDepth": 62,
+        "reproducibility": 72,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.85. In window: repo created 2026-12-12T16:34:10Z (2 stars at check), Apache-2.0. Early project. Below 80."
+    },
+    {
+      "id": "c20261213-braidkv",
+      "title": "BraidKV: bandwidth-aware KV cache placement across HBM/DRAM/SSD for agentic workloads (up to 90.7% less GPU stall)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/YuvrajInfer/status/2132003351558803482",
+          "publishedAt": "2026-12-13T06:43:04Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 58,
+        "technicalDepth": 70,
+        "reproducibility": 40,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.5. In window post 2026-12-13T06:43Z summarising a paper; primary paper not located (arXiv weekend lag). Unverified. Below 80."
+    },
+    {
+      "id": "c20261213-unlimited-svg-bench",
+      "title": "ernie-research/Unlimited-SVG-Bench: image-to-SVG benchmark with 500 references and 22,796 scored visual checks",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ernie-research/Unlimited-SVG-Bench",
+          "publishedAt": "2026-12-13T14:09:53Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 2,
+        "license": null,
+        "commit": "c46bc16487"
+      },
+      "scores": {
+        "breakthrough": 42,
+        "interestingness": 52,
+        "technicalDepth": 58,
+        "reproducibility": 68,
+        "credibility": 68
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.2. In window: repo created 2026-12-13T14:09:53Z; no license file; benchmark companion to baidu/Unlimited-SVG. Below 80."
+    },
+    {
+      "id": "c20261213-tkellogg-zap",
+      "title": "tkellogg/zap: selective working memory for long-running agents (Inkling 2 Mini with trained adapters)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/tkellogg/zap",
+          "publishedAt": "2026-12-13T00:40:15Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "repository": {
+        "language": "HTML",
+        "stars": 8,
+        "license": "Apache-2.0",
+        "commit": "279f0f3492"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 55,
+        "technicalDepth": 55,
+        "reproducibility": 72,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.05. In window: repo created 2026-12-13T00:40:15Z, Apache-2.0. Personal research project. Below 80."
+    },
+    {
+      "id": "c20261213-microduck-shipping",
+      "title": "Hugging Face / Pollen Robotics Microduck open-source robot reported shipping first units",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ahsuzm/status/2131944445570683082",
+          "publishedAt": "2026-12-13T02:49:00Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/WiseAI1688/status/2132019108749414479",
+          "publishedAt": "2026-12-13T07:45:41Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 70,
+        "technicalDepth": 35,
+        "reproducibility": 70,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.0. In window posts (2026-12-13T02:49Z) cite a Clem Delangue statement on 12-12; primary post not retrieved. Shipping news, not a research result. Below 80."
+    },
+    {
+      "id": "c20261213-proofatlas-326",
+      "title": "Proposed solution to ProofAtlas Problem #326 (limit shapes in planar first-passage percolation), verified in Lean 4",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/firatlux/status/2131855699617443951",
+          "publishedAt": "2026-12-12T20:56:21Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 50,
+        "technicalDepth": 62,
+        "reproducibility": 60,
+        "credibility": 35
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 52.4. In window post 2026-12-12T20:56Z; individual claim, no independent review. Below 80."
+    },
+    {
+      "id": "c20261213-rustxng",
+      "title": "sahenjp/RustXNG: self-hosted metasearch and grounding engine for AI agents (SearXNG in Rust)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/sahenjp/RustXNG",
+          "publishedAt": "2026-12-13T09:01:28Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Rust",
+        "stars": 82,
+        "license": "AGPL-3.0",
+        "commit": "ebf1ed6e7e"
+      },
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 55,
+        "technicalDepth": 45,
+        "reproducibility": 75,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.5. In window: repo created 2026-12-13T09:01:28Z, AGPL-3.0. Tooling. Below 80."
+    },
+    {
+      "id": "c20261213-openhands-1-54-0",
+      "title": "OpenHands v1.54.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0",
+          "publishedAt": "2026-12-12T19:42:56Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 45,
+        "technicalDepth": 35,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.5. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261213-casselgren-masre-3-1",
+      "title": "Claimed solution of Casselgren and Masre Problem 3.1 (degree-eccentricity index of trees) with Lean 4 bounds",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/aksbhaskar/status/2132062579489141017",
+          "publishedAt": "2026-12-13T10:38:25Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 45,
+        "technicalDepth": 55,
+        "reproducibility": 60,
+        "credibility": 35
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 46.75. In window post 2026-12-13T10:38Z; individual claim, not independently reviewed. Below 80."
+    },
+    {
+      "id": "c20261213-leanclient-proof-bounties",
+      "title": "LeanClient opens Lean 4 proof bounties on Solana mainnet paid when two checkers accept",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/SolanaCompass/status/2132017175888269781",
+          "publishedAt": "2026-12-13T07:38:00Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 40,
+        "reproducibility": 55,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 44.5. In window post 2026-12-13T07:38Z; second-hand description. Below 80."
+    },
+    {
+      "id": "c20261213-codex-0-177-4",
+      "title": "OpenAI Codex CLI 0.177.4 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+          "publishedAt": "2026-12-12T21:59:07Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 40,
+        "technicalDepth": 30,
+        "reproducibility": 75,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.25. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261213-alpoge-response",
+      "title": "Levent Alpöge reply on the status of his Claude-assisted number theory results after the OpenAI release",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/__alpoge__/status/2131996806007664780",
+          "publishedAt": "2026-12-13T06:17:03Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 72,
+        "technicalDepth": 20,
+        "reproducibility": 10,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 41.5. In window: post 2026-12-13T06:17:03Z (about 4,200 likes). Terse statement (says expert Lean was sent and compiled, RFC 3161 timestamps); no new proofs released. Below 80."
+    },
+    {
+      "id": "c20261213-harnessrouter-memory",
+      "title": "HarnessRouter claims #1 agent memory on LongMemEval-S, LoCoMo and BEAM",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HARNESSROUTER/status/2131788669820559529",
+          "publishedAt": "2026-12-12T16:30:00Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 50,
+        "technicalDepth": 40,
+        "reproducibility": 40,
+        "credibility": 30
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 40.0. In window post 2026-12-12T16:30Z; self-reported benchmark claims, not verified. Below 80."
+    },
+    {
+      "id": "c20261213-gemini-cli-nightly-20261213",
+      "title": "Gemini CLI v0.75.0 nightly 20261213",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+          "publishedAt": "2026-12-13T01:28:47Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 30,
+        "technicalDepth": 25,
+        "reproducibility": 70,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 36.5. In window nightly pre-release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261213-aaronson-warning",
+      "title": "Posts relay Scott Aaronson warning of rapid AI progress in mathematics and theory",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/choblin29/status/2132064877908725851",
+          "publishedAt": "2026-12-13T10:47:33Z",
+          "retrievedAt": "2026-12-14T01:30:47+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 65,
+        "technicalDepth": 15,
+        "reproducibility": 20,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 34.75. In window post 2026-12-13T10:47Z; second-hand commentary, primary blog post not retrieved. Below 80."
+    }
+  ]
+}
