@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261213-001",
+  "date": "2026-12-13",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-12-13 (Asia/Taipei; UTC window 2026-12-12T16:00:00Z to 2026-12-13T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (OpenAI openai/math Dec 12 release: ERH, abc, Schanuel with independent Lean checks)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-13-20261214T0123+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 22,
+    "selectedCandidateId": "c20261213-openai-math-dec12-erh-abc-schanuel",
+    "selectionScore": 92.95,
+    "rankingArtifact": "data/candidates/2026-12-13.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261213-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261213-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261213-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261213-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261213-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261213-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git checkout main, pull --ff-only (main at ef9893d, PR #66 merged), create branch daily/2026-12-13; tree clean at start; GitHub App key file present",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-13T17:23:40Z",
+      "finishedAt": "2026-12-13T17:23:40Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-12T16:00:00Z to 2026-12-13T16:00:00Z: public X full-archive searches (lab and leader accounts, open weights, math/Lean, robotics, Chinese and Russian keywords, targeted follow-ups); GitHub repo search created in window (7 queries, mostly spam), releases of 30 tracked repos (5 in window), commits in openai/math (2 in window) and anthropics/formal-math (0); Hugging Face org listings (0 new) and trending; arXiv export API returned totalResults 0 for the window (newest indexed submission 2026-12-10T18:59:59Z, weekend lag)",
+      "tool": "gh + python urllib + X tools",
+      "status": "success",
+      "startedAt": "2026-12-13T17:23:40Z",
+      "finishedAt": "2026-12-13T17:25:16Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify top candidates on primary sources: openai/math commit 2c4c41bc28 (gh api), README and history.md (raw.githubusercontent.com); Sutherland MIT verification pages for ERH, abc and Schanuel; Rubinstein independent ERH check page; X posts by date; GitHub repo metadata for Unitree RobotSkills, aiXdecision-4b, Decepticon, kern-bench, Unlimited-SVG-Bench, zap, RustXNG",
+      "tool": "gh + http fetch + X tools + web search",
+      "status": "success",
+      "startedAt": "2026-12-13T17:25:16Z",
+      "finishedAt": "2026-12-13T17:30:47Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 22-candidate JSON; select the OpenAI openai/math Dec 12 release (weighted 92.95): in window, verified against the repository and two independent Lean checks",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-13T17:30:47Z",
+      "finishedAt": "2026-12-13T17:30:56Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Draft zh-TW article with status published, real publishedAt and verified sources; original SVG cover (AgentLab original illustration)",
+      "tool": "markdown + svg on minim4",
+      "status": "success",
+      "startedAt": "2026-12-13T17:30:47Z",
+      "finishedAt": "2026-12-13T17:30:47Z",
+      "evidenceIds": [
+        "ev-article"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-13T17:30:56Z",
+      "finishedAt": "2026-12-13T17:31:00Z",
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t7",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token (in-memory URL), open PR with gh pr create and request chuangtc",
+      "tool": "git + gh",
+      "status": "success",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "passed",
+      "artifact": ".reports/2026-12-13/validate.log"
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "passed",
+      "artifact": ".reports/2026-12-13/unittest.log"
+    },
+    {
+      "name": "npm run check",
+      "status": "passed",
+      "artifact": ".reports/2026-12-13/astro-check.log"
+    },
+    {
+      "name": "npm run build",
+      "status": "passed",
+      "artifact": ".reports/2026-12-13/astro-build.log"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-12-13 from origin/main ef9893d"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: RohanArun 2131812404266709053; Jack______M 2131870956973105622; superalesha 2132014992941809979; Torrezzzes 2132089158990516641; vaibhavbalkundi 2131929943269425231; __alpoge__ 2131996806007664780; SatoriSociety 2131866527012167814; sama 2131870791688175710; MyDaebakCafe 2131807563771494483; The_Clement_J 2132131385523531930; ahsuzm 2131944445570683082; yxl44 2132030939870224412"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "GitHub search/repositories created:2026-12-12T16:00:00Z..2026-12-13T16:00:00Z (7 queries), releases of 30 tracked repos, commits in openai/math and anthropics/formal-math (.reports/2026-12-13/gh_new_repos.json, gh_releases_window.txt, discover.out)"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query search_query=(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.CV OR cat:cs.MA OR cat:cs.RO OR cat:math.*) AND submittedDate:[202612121600 TO 202612131600] -> totalResults 0; newest indexed 2026-12-10T18:59:59Z (.reports/2026-12-13/arxiv.xml, arxiv_entries.json)"
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://api.github.com/repos/openai/math/commits/2c4c41bc28; https://raw.githubusercontent.com/openai/math/main/README.md; https://raw.githubusercontent.com/openai/math/main/history.md; https://math.mit.edu/~drew/erh/; https://math.mit.edu/~drew/abc/; https://math.mit.edu/~drew/schanuel/; https://mrubinst.github.io/openai-erh-lean-check/; GitHub repo metadata via gh"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-13.json"
+    },
+    {
+      "id": "ev-article",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/openai-math-erh-abc-schanuel-lean-verified.md"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-12-13/tests.json"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "https://github.com/aidatatools/agentlab/pull/67"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261213-001",
+    "githubCommit": "29756c3",
+    "githubPullRequest": "https://github.com/aidatatools/agentlab/pull/67",
+    "deploymentUrl": null,
+    "publicationStatus": "in_review"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "22 candidates with original URLs and timestamps",
+      "The openai/math commit check caught the Dec 12 release inside the window (commit 2026-12-12T16:59:06Z)",
+      "Verified the claims against three independent verification pages instead of X summaries"
+    ],
+    "failures": [
+      "arXiv had no in-window submissions indexed yet (export API newest 2026-12-10T18:59:59Z), so the window's papers are not covered",
+      "Schanuel verification page still showed running checks at its last update; abc MinimalFourTermException fails comparator",
+      "Strassen direct sum claim and BraidKV paper had no primary source located"
+    ],
+    "lessonsLearned": [
+      "Keep checking openai/math and anthropics/formal-math commits every run",
+      "Machine checks verify Lean statements, not their fidelity to the papers; say so in every article"
+    ],
+    "nextActions": [
+      "chuangtc review of the article on DEV, then merge",
+      "Watch the Sutherland Schanuel page for completed checks and any fix of the abc MinimalFourTermException mismatch; update the article if results change"
+    ]
+  }
+}
