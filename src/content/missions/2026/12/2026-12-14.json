@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261214-001",
+  "date": "2026-12-14",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-12-14 (Asia/Taipei; UTC window 2026-12-13T16:00:00Z to 2026-12-14T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (DeepSeek-V4.1-Flash-1214 open weights)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-14-20261215T0119+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 23,
+    "selectedCandidateId": "c20261214-deepseek-v41-flash-1214",
+    "selectionScore": 86.7,
+    "rankingArtifact": "data/candidates/2026-12-14.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261214-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261214-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261214-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261214-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261214-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261214-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git checkout main, pull --ff-only (main at 138d3e4, PR #67 merged), create branch daily/2026-12-14; tree clean at start; GitHub App key file present",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-14T17:19:54Z",
+      "finishedAt": "2026-12-14T17:19:54Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-13T16:00:00Z to 2026-12-14T16:00:00Z: public X full-archive searches (lab and leader accounts, open weights, math/Lean, robotics, Chinese keywords, release phrases, targeted follow-ups); GitHub repo search created in window (7 queries, mostly spam), releases of 30 tracked repos (3 in window), commits in openai/math and anthropics/formal-math (0 in window); Hugging Face org listings (1 new: Unsloth GGUF) and trending; arXiv export API returned totalResults 0 for the window (newest indexed submission 2026-12-11T18:59:57Z, weekend lag)",
+      "tool": "gh + python urllib + X tools",
+      "status": "success",
+      "startedAt": "2026-12-14T17:19:54Z",
+      "finishedAt": "2026-12-14T17:20:45Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify top candidates on primary sources: Hugging Face API, commit history, model card, LICENSE and config.json for deepseek-ai/DeepSeek-V4.1-Flash-1214; base V4.1-Flash model card; DeepSeek API docs news page; HF commits for OpenMOSS-Team/ETA0-27B; HF metadata for Cloudflare/clef-2; X posts by date",
+      "tool": "http fetch + X tools + gh",
+      "status": "success",
+      "startedAt": "2026-12-14T17:20:45Z",
+      "finishedAt": "2026-12-14T17:25:04Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 23-candidate JSON; select DeepSeek-V4.1-Flash-1214 (weighted 86.7): in window, verified against Hugging Face and the official announcement",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-14T17:25:04Z",
+      "finishedAt": "2026-12-14T17:25:17Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Draft zh-TW article with status published, real publishedAt and verified sources; original SVG cover (AgentLab original illustration)",
+      "tool": "markdown + svg on minim4",
+      "status": "success",
+      "startedAt": "2026-12-14T17:25:04Z",
+      "finishedAt": "2026-12-14T17:25:17Z",
+      "evidenceIds": [
+        "ev-article"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-14T17:25:17Z",
+      "finishedAt": "2026-12-14T17:25:21Z",
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t7",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token (in-memory URL), open PR with gh pr create and request chuangtc",
+      "tool": "git + gh",
+      "status": "success",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "passed",
+      "artifact": ".reports/2026-12-14/validate.log"
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "passed",
+      "artifact": ".reports/2026-12-14/unittest.log"
+    },
+    {
+      "name": "npm run check",
+      "status": "passed",
+      "artifact": ".reports/2026-12-14/astro-check.log"
+    },
+    {
+      "name": "npm run build",
+      "status": "passed",
+      "artifact": ".reports/2026-12-14/astro-build.log"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-12-14 from origin/main 138d3e4"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: deepseek_ai 2132452693746864478; teortaxesTex 2132448080964571222; Zaddyzaddy 2132477138783604955; allen_ai 2131439888193011754; Planning2026 2132145521129390391; yb2698 2132470697746391252; NamelessAsh1 2132469562218357087; HarryXu12 2132477579512955146; MiniMax_AI 2132492682094133596; MetricGeometry 2130596532088950845"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "GitHub search/repositories created:2026-12-13T16:00:00Z..2026-12-14T16:00:00Z (7 queries), releases of 30 tracked repos, commits in openai/math and anthropics/formal-math (.reports/2026-12-14/gh_new_repos.json, gh_releases_window.txt, discover.out)"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query search_query=(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.CV OR cat:cs.MA OR cat:cs.RO OR cat:math.*) AND submittedDate:[202612131600 TO 202612141600] -> totalResults 0; newest indexed 2026-12-11T18:59:57Z (.reports/2026-12-14/arxiv.xml, arxiv_entries.json)"
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214; https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214/commits/main; https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md; .../raw/main/LICENSE; .../raw/main/config.json; https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/main/README.md; https://api-docs.deepseek.com/news/news261214; https://huggingface.co/api/models/OpenMOSS-Team/ETA0-27B/commits/main"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-14.json"
+    },
+    {
+      "id": "ev-article",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/deepseek-v4-1-flash-1214-open-weights.md"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-12-14/tests.json"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "https://github.com/aidatatools/agentlab/pull/68"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261214-001",
+    "githubCommit": "441b2db",
+    "githubPullRequest": "https://github.com/aidatatools/agentlab/pull/68",
+    "deploymentUrl": null,
+    "publicationStatus": "in_review"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "23 candidates with original URLs and timestamps",
+      "Hugging Face commit history pinned the DeepSeek release inside the window (11:39:37Z) despite the repo being created on 12-12",
+      "Several widely reposted items (ETA0-27B, RobotDLSS, Clef 2, SPECTER3, sausage conjecture) were checked against primary dates and correctly marked out of window"
+    ],
+    "failures": [
+      "arXiv had no in-window submissions indexed yet (export API newest 2026-12-11T18:59:57Z), so the window's papers are not covered",
+      "No independent leaderboard score for DeepSeek-V4.1-Flash-1214 existed at write time; article relies on self-reported numbers with caveats",
+      "Lento 1.0 and the ByteDance video-robot paper had no primary source located"
+    ],
+    "lessonsLearned": [
+      "Use Hugging Face commit history rather than createdAt to date model releases (repos are often created privately days earlier)",
+      "Flag mixed evaluation conditions (offline subsets vs cited numbers) in benchmark tables"
+    ],
+    "nextActions": [
+      "chuangtc review of the article on DEV, then merge",
+      "Watch for Artificial Analysis or other independent scores for DeepSeek-V4.1-Flash-1214 and update the article if they diverge from self-reported numbers"
+    ]
+  }
+}

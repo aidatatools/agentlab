@@ -1,0 +1,623 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261214-deepseek-v41-flash-1214",
+  "candidates": [
+    {
+      "id": "c20261214-deepseek-v41-flash-1214",
+      "title": "DeepSeek-V4.1-Flash-1214: open-weights (MIT) agentic update with parallel tool calls; self-reported Terminal-Bench 4.1 61.1 (from 39.2), OSWorld V2.1 offline subset 83.3",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/commit/8108c1f477ea07125394e8be834696f6f9b13cfe",
+          "publishedAt": "2026-12-14T11:39:37Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+          "publishedAt": "2026-12-14T12:28:35Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://api-docs.deepseek.com/news/news261214",
+          "publishedAt": "2026-12-14T12:28:39Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "publishedAt": "2026-12-14T13:00:05Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/teortaxesTex/status/2132448080964571222",
+          "publishedAt": "2026-12-14T12:10:16Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Zaddyzaddy/status/2132477138783604955",
+          "publishedAt": "2026-12-14T14:05:44Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 85,
+        "interestingness": 93,
+        "technicalDepth": 82,
+        "reproducibility": 85,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 86.7. In window: HF commit 'Release DeepSeek-V4.1-Flash-1214' at 2026-12-14T11:39:37Z (repo created privately 12-12T15:40:56Z, files uploaded 12-14T06:05Z), official X post 12:28:39Z, API docs news page dated 2026/12/14, Unsloth GGUF 13:00:05Z. Verified on primary sources: HF API (private false, gated false, license mit), model card benchmark table and notes, LICENSE (MIT), config.json (40 layers, 384 routed experts, 6 active + 1 shared, 1,048,576 positions, FP8 with FP4 experts), base V4.1-Flash card (552B backbone parameters, 8B active in prefill / 16B in decode), official news page. Limits: all headline benchmarks self-reported; OSWorld starred scores use an 82-task offline subset while some comparators are cited from other reports; THU-ResearchMath is private; internal RSI and Ascend kernel benchmarks only shown as images; no independent leaderboard score yet; one third-party vendor benchmark (BugBunny VulnPR-100, 57/100). Model not run by AgentLab. Selected."
+    },
+    {
+      "id": "c20261214-openeta-eta0-27b",
+      "title": "OpenMOSS / Shanghai Innovation Institute ETA0-27B: Apache-2.0 embodied agent that drives robot arms by tool calls (LIBERO 89.75% self-reported, sim only)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/OpenMOSS-Team/ETA0-27B/commit/d0a12e055c8e58265d79c9c944f2cd995fdcb0b5",
+          "publishedAt": "2026-12-12T07:06:38Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Planning2026/status/2132145521129390391",
+          "publishedAt": "2026-12-13T16:08:00Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/GlobalFeedAI/status/2132184325596541087",
+          "publishedAt": "2026-12-13T18:42:11Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 75,
+        "technicalDepth": 66,
+        "reproducibility": 72,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.35. OUT OF WINDOW: BF16 weights and model card committed on HF 2026-12-12T07:06Z; in-window posts are coverage. Self-reported simulation results only. Below 80."
+    },
+    {
+      "id": "c20261214-claude-sausage-conjecture",
+      "title": "Sausage conjecture in dimensions five and higher, proof directed by a non-mathematician with Claude, Lean 4 verified statements",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.12173",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/MetricGeometry/status/2130596532088950845",
+          "publishedAt": "2026-12-09T09:32:52Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/info_company_hq/status/2132291662902677774",
+          "publishedAt": "2026-12-14T01:48:43Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 75,
+        "technicalDepth": 70,
+        "reproducibility": 60,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.35. OUT OF WINDOW: arXiv 2612.12173 listed 2026-12-09 (date only; tracker post 12-09T05:32Z). In-window posts are coverage. Written proof not independently reviewed. Below 80."
+    },
+    {
+      "id": "c20261214-ai2-robotdlss",
+      "title": "Ai2 RobotDLSS: sim-to-real rendering from reference images; policy trained only in simulation transfers to real pick-and-place",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/allen_ai/status/2131439888193011754",
+          "publishedAt": "2026-12-11T17:24:04Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/paperswithcodee/status/2132294826347426286",
+          "publishedAt": "2026-12-14T02:01:17Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 70,
+        "technicalDepth": 68,
+        "reproducibility": 75,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.25. OUT OF WINDOW: official Ai2 thread with weights, dataset and paper links at 2026-12-11T17:24Z; in-window posts are reposts. Below 80."
+    },
+    {
+      "id": "c20261214-ai2-specter3",
+      "title": "Ai2 SPECTER3: 32K-context embedding models for scientific papers and patents (Apache-2.0)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/paperswithcodee/status/2132415753676587023",
+          "publishedAt": "2026-12-14T10:01:48Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/chenYijl/status/2132365763801403752",
+          "publishedAt": "2026-12-14T06:43:10Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 60,
+        "reproducibility": 85,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.5. OUT OF WINDOW: posts state an Ai2 release on 2026-12-08. Below 80."
+    },
+    {
+      "id": "c20261214-fish-audio-realtime1-mini",
+      "title": "Fish Audio Realtime1-Mini: first open-weight real-time voice-agent series (35B MoE, about 3B active) plus a turn-detection model",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/StatsWire/status/2131306606361027069",
+          "publishedAt": "2026-12-11T08:34:27Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/dibdabco/status/2132466426053365900",
+          "publishedAt": "2026-12-14T13:23:09Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 65,
+        "technicalDepth": 60,
+        "reproducibility": 72,
+        "credibility": 62
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.25. OUT OF WINDOW for the weights: HF uploads reported 2026-12-11T08:34Z; in-window posts (12-14T13:23Z) relay the announcement. Primary HF card not retrieved. Below 80."
+    },
+    {
+      "id": "c20261214-cloudflare-clef-2",
+      "title": "Cloudflare Clef 2: Apache-2.0 open-weight decision model (probabilities instead of text) on Workers AI and Hugging Face",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/Cloudflare/clef-2",
+          "publishedAt": "2026-12-08T22:06:42Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ApollonVisual/status/2132186601992134891",
+          "publishedAt": "2026-12-13T18:51:14Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 60,
+        "technicalDepth": 55,
+        "reproducibility": 80,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.0. OUT OF WINDOW: HF repo created 2026-12-08, Cloudflare changelog dated 2026-12-11. Below 80."
+    },
+    {
+      "id": "c20261214-hf-traj-analyser",
+      "title": "Hugging Face traj-analyser Space: browse 137k coding-agent trajectories (13.4M model calls, 1.4T tokens) behind the Harness Leaderboard",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/yb2698/status/2132470697746391252",
+          "publishedAt": "2026-12-14T13:40:08Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 62,
+        "technicalDepth": 55,
+        "reproducibility": 80,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.0. In window: post 2026-12-14T13:40:08Z. Data/tool release, not a research result; Space not inspected in depth. Below 80."
+    },
+    {
+      "id": "c20261214-path-tsp-held-karp",
+      "title": "Claim: integrality gap of Held-Karp relaxation for Path TSP is exactly 3/2, key lemma proved with GPT-6.3 Astra, Lean 4 proof on GitHub",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NamelessAsh1/status/2132469562218357087",
+          "publishedAt": "2026-12-14T13:35:37Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 62,
+        "technicalDepth": 60,
+        "reproducibility": 55,
+        "credibility": 30
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.25. In window post 2026-12-14T13:35:37Z; individual claim, no independent review located. Below 80."
+    },
+    {
+      "id": "c20261214-bytedance-video-robot-scaling",
+      "title": "Paper with ByteDance Seed on scaling a video model inside a robot model",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HarryXu12/status/2132477579512955146",
+          "publishedAt": "2026-12-14T14:07:29Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 62,
+        "technicalDepth": 60,
+        "reproducibility": 40,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.0. In window post 2026-12-14T14:07:29Z; arXiv export index ends 2026-12-11T18:59Z, primary paper not verified. Below 80."
+    },
+    {
+      "id": "c20261214-aleph-alpha-bienenelfe-mini",
+      "title": "Aleph Alpha Bienenelfe-Mini: English-German MoE (11.9B total, 0.65B active) with training checkpoints",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/globalbench/status/2132420152989995063",
+          "publishedAt": "2026-12-14T10:19:17Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 55,
+        "technicalDepth": 55,
+        "reproducibility": 75,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.2. OUT OF WINDOW: post states release on 12 December. Below 80."
+    },
+    {
+      "id": "c20261214-striding-lento-1",
+      "title": "Striding AI open-sources embodied brain Lento 1.0 (reported Franka trials, 33/40 vs GPT-6 Astra 39/40)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GPDdev/status/2132446329703989698",
+          "publishedAt": "2026-12-14T12:03:18Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/NtokozoAI/status/2132415377514631336",
+          "publishedAt": "2026-12-14T10:00:19Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 60,
+        "technicalDepth": 58,
+        "reproducibility": 55,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.85. Seen in window via digests (2026-12-14T10:00Z and 12:03Z); release date and primary repository not verified. Below 80."
+    },
+    {
+      "id": "c20261214-deepseek-harness-030-rc2",
+      "title": "deepseek-ai/deepseek-harness dsh-v0.3.0-rc.2 pre-release (synchronized with the V4.1-Flash-1214 launch)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2",
+          "publishedAt": "2026-12-14T08:36:36Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "repository": {
+        "language": "TypeScript",
+        "stars": 294967,
+        "license": "MIT",
+        "commit": "5cbf6b8d61"
+      },
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 45,
+        "reproducibility": 80,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.75. In window pre-release. Tooling companion to the model update. Below 80."
+    },
+    {
+      "id": "c20261214-zeroth-robot-simulator",
+      "title": "Zeroth Robot Simulator: open-source in-browser MuJoCo playground for humanoid robots",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Lain_Ego0/status/2132464096490684475",
+          "publishedAt": "2026-12-14T13:13:54Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 60,
+        "technicalDepth": 40,
+        "reproducibility": 75,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.25. In window post 2026-12-14T13:13:54Z. Tooling demo. Below 80."
+    },
+    {
+      "id": "c20261214-rohrlich-lean",
+      "title": "Rohrlich's conjecture on Gamma values formalized in Lean 4 (0 sorries) using Gemini on OpenAI's CMTheory",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/one_line_proof/status/2132287828663177286",
+          "publishedAt": "2026-12-14T01:33:29Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 45,
+        "technicalDepth": 55,
+        "reproducibility": 60,
+        "credibility": 30
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.75. In window post 2026-12-14T01:33:29Z; individual formalization claim, not reviewed. Below 80."
+    },
+    {
+      "id": "c20261214-hearthpilot",
+      "title": "AmazingAmbudance/HearthPilot: Hearthstone ladder decision model trained by expert iteration on self-play",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/AmazingAmbudance/HearthPilot",
+          "publishedAt": "2026-12-14T05:23:50Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "repository": {
+        "language": "C#",
+        "stars": 58,
+        "license": "AGPL-3.0",
+        "commit": "0e769f34b0"
+      },
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 50,
+        "technicalDepth": 50,
+        "reproducibility": 70,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 46.0. In window: repo created 2026-12-14T05:23:50Z, AGPL-3.0. Hobby research project. Below 80."
+    },
+    {
+      "id": "c20261214-atel-agent-telemetry",
+      "title": "Atel: open-sourced telemetry component of an agent harness",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GrahamHelton3/status/2132469391929270291",
+          "publishedAt": "2026-12-14T13:34:57Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 50,
+        "technicalDepth": 40,
+        "reproducibility": 75,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 43.75. In window post 2026-12-14T13:34Z. Tooling. Below 80."
+    },
+    {
+      "id": "c20261214-lean-guard",
+      "title": "Lean Guard: Lean 4 proved policy checker for AI agent transactions on Solana",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/leandirectory/status/2132471599739896158",
+          "publishedAt": "2026-12-14T13:43:43Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 45,
+        "technicalDepth": 50,
+        "reproducibility": 55,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.5. In window post 2026-12-14T13:43Z. Niche tooling, not verified. Below 80."
+    },
+    {
+      "id": "c20261214-astra-17yr-conjecture-claim",
+      "title": "Claim on X that GPT-6.3 Astra proved a 17-year-old OEIS conjecture in 4 minutes",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Mr_Salio/status/2132486765063614778",
+          "publishedAt": "2026-12-14T14:43:59Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 60,
+        "technicalDepth": 30,
+        "reproducibility": 30,
+        "credibility": 15
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 39.0. In window post 2026-12-14T14:43:59Z; unreviewed individual claim. Below 80."
+    },
+    {
+      "id": "c20261214-openai-python-3-69-0",
+      "title": "openai-python v3.69.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+          "publishedAt": "2026-12-14T15:30:50Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 30,
+        "technicalDepth": 25,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 38.75. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261214-minimax-m4-highspeed",
+      "title": "MiniMax M4 Highspeed API (200+ TPS, same M4 model)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MiniMax_AI/status/2132492682094133596",
+          "publishedAt": "2026-12-14T15:07:29Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 55,
+        "technicalDepth": 20,
+        "reproducibility": 30,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 38.25. In window official post 2026-12-14T15:07Z. Faster serving tier, weights not public. Below 80."
+    },
+    {
+      "id": "c20261214-open-solved-jepa-claim",
+      "title": "PhD student claims a full solution to JEPA and promises open-source release (repo vanwayplus/open_solved_jepa)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/vanwayplus/open_solved_jepa",
+          "publishedAt": "2026-12-14T12:38:15Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/changchuan888/status/2132454877213446185",
+          "publishedAt": "2026-12-14T12:37:16Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 103,
+        "license": "MIT",
+        "commit": "06d9d051a2"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 70,
+        "technicalDepth": 20,
+        "reproducibility": 15,
+        "credibility": 20
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 37.75. In window: repo created 2026-12-14T12:38:15Z with no description; claim without paper, code or results at check time. Below 80."
+    },
+    {
+      "id": "c20261214-gemini-cli-nightly-20261214",
+      "title": "Gemini CLI v0.75.0 nightly 20261214",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
+          "publishedAt": "2026-12-14T01:16:10Z",
+          "retrievedAt": "2026-12-15T01:25:12+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 10,
+        "interestingness": 25,
+        "technicalDepth": 20,
+        "reproducibility": 70,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 32.75. In window nightly pre-release. Incremental. Below 80."
+    }
+  ]
+}
