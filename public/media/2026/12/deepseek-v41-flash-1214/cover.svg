@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Sequential versus parallel tool calls timeline illustration">
+<rect width="1200" height="630" fill="#0f172a"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="60" y="80" fill="#e2e8f0" font-size="34" font-weight="700">DeepSeek-V4.1-Flash-1214</text>
+<text x="60" y="118" fill="#94a3b8" font-size="20">sequential vs parallel tool calls (illustration)</text>
+<text x="60" y="180" fill="#cbd5e1" font-size="18">sequential</text>
+<text x="60" y="400" fill="#cbd5e1" font-size="18">parallel</text>
+</g>
+<g>
+<rect x="60" y="200" width="150" height="34" rx="6" fill="#334155"/><rect x="220" y="200" width="150" height="34" rx="6" fill="#334155"/><rect x="380" y="200" width="150" height="34" rx="6" fill="#334155"/><rect x="540" y="200" width="150" height="34" rx="6" fill="#334155"/><rect x="700" y="200" width="150" height="34" rx="6" fill="#334155"/><rect x="860" y="200" width="150" height="34" rx="6" fill="#334155"/>
+<rect x="60" y="250" width="950" height="6" rx="3" fill="#475569"/>
+<rect x="60" y="420" width="150" height="34" rx="6" fill="#2563eb"/><rect x="60" y="464" width="150" height="34" rx="6" fill="#2563eb"/><rect x="60" y="508" width="150" height="34" rx="6" fill="#2563eb"/>
+<rect x="220" y="420" width="150" height="34" rx="6" fill="#38bdf8"/><rect x="220" y="464" width="150" height="34" rx="6" fill="#38bdf8"/><rect x="220" y="508" width="150" height="34" rx="6" fill="#38bdf8"/>
+<rect x="60" y="560" width="310" height="6" rx="3" fill="#38bdf8"/>
+<line x1="380" y1="563" x2="1010" y2="563" stroke="#475569" stroke-width="2" stroke-dasharray="8 8"/>
+</g>
+<text x="1140" y="610" fill="#64748b" font-size="16" font-family="Helvetica, Arial, sans-serif" text-anchor="end">AgentLab original illustration</text>
+</svg>
