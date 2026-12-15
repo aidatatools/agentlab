@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="AgentLab original illustration: the Beal equation with a shared prime factor and independent verification checks">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1a33"/><stop offset="1" stop-color="#173a63"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g stroke="#2f5b94" stroke-width="1" opacity="0.5"><line x1="0" y1="105" x2="1200" y2="105"/><line x1="0" y1="210" x2="1200" y2="210"/><line x1="0" y1="315" x2="1200" y2="315"/><line x1="0" y1="420" x2="1200" y2="420"/><line x1="0" y1="525" x2="1200" y2="525"/></g>
+<text x="90" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="96" fill="#e8f0fa">A<tspan dy="-40" font-size="56">x</tspan><tspan dy="40"> + B</tspan><tspan dy="-40" font-size="56">y</tspan><tspan dy="40"> = C</tspan><tspan dy="-40" font-size="56">z</tspan></text>
+<text x="90" y="340" font-family="ui-sans-serif, system-ui, sans-serif" font-size="34" fill="#9fc3ea">x, y, z ≥ 3  ⇒  gcd(A, B, C) &gt; 1</text>
+<text x="90" y="400" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" fill="#7fa6cf">x = y = z = n  ⇒  Fermat's Last Theorem</text>
+<g transform="translate(860,170)">
+<circle cx="0" cy="0" r="34" fill="none" stroke="#5fd38a" stroke-width="6"/><path d="M-15 0 l10 12 l22 -24" fill="none" stroke="#5fd38a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110" cy="0" r="34" fill="none" stroke="#5fd38a" stroke-width="6"/><path d="M95 0 l10 12 l22 -24" fill="none" stroke="#5fd38a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="220" cy="0" r="34" fill="none" stroke="#5fd38a" stroke-width="6"/><path d="M205 0 l10 12 l22 -24" fill="none" stroke="#5fd38a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" fill="#bfe8cf">kernel · comparator · replay</text>
+<rect x="40" y="130" width="140" height="70" rx="10" fill="none" stroke="#e3b55c" stroke-width="4"/>
+<text x="110" y="173" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24" fill="#e3b55c">peer review?</text>
+</g>
+<text x="90" y="560" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" fill="#56718f">AgentLab original illustration · not an OpenAI image</text>
+</svg>
