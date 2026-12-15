@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261215-001",
+  "date": "2026-12-15",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and propose one outstanding AI/agent discovery for 2026-12-15 (Asia/Taipei; UTC window 2026-12-14T16:00:00Z to 2026-12-15T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (OpenAI Beal conjecture / FLT Lean proofs, independently checked)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-15-20261216T0124+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 26,
+    "selectedCandidateId": "c20261215-openai-math-beal-flt",
+    "selectionScore": 90.85,
+    "rankingArtifact": "data/candidates/2026-12-15.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261215-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261215-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261215-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261215-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261215-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261215-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "git checkout main, pull --ff-only (main at 8d2bcf9, PR #68 merged), create branch daily/2026-12-15; tree clean at start; GitHub App key file present; pipeline copied from .reports/2026-12-14 and window start/end re-checked after date replacement (chained sed had set start=end; fixed)",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-15T17:24:44Z",
+      "finishedAt": "2026-12-15T17:24:44Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-14T16:00:00Z to 2026-12-15T16:00:00Z: public X full-archive searches (lab and leader accounts, open weights, math/Lean, new papers, robotics and Chinese keywords, targeted follow-ups); GitHub repo search created in window (7 queries, mostly Skydive clones and spam), releases of 30 tracked repos (19 non-llama.cpp in window), commits in openai/math (2 in window: b114a055ef, d8a83e95f2) and anthropics/formal-math (0 in window); Hugging Face org listings (7 new repos in tracked orgs) and trending; arXiv export API totalResults 227 for the window (newest indexed submission 2026-12-14T18:59:51Z); Sutherland (MIT) verification pages for Beal, abc, Schanuel and Alpoge-Anonymous-Claude",
+      "tool": "gh + python urllib + X tools + curl",
+      "status": "success",
+      "startedAt": "2026-12-15T17:24:44Z",
+      "finishedAt": "2026-12-15T17:25:53Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-gh",
+        "ev-arxiv",
+        "ev-hf"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Verify top candidates on primary sources: openai/math commit b114a055ef and PR #9 (GitHub API), history.md December 14 entry, lean/docs/385.md, README; Sutherland Beal page and logs/timeline.txt, scan.txt; Sutherland abc and Schanuel pages; Sutherland Alpoge-Anonymous-Claude page; Meta research blog and facebookresearch repos; Hugging Face API and commits for Sandflow Dust; arXiv abs page 2612.20963v1; arXiv search for Beal manuscripts (none found)",
+      "tool": "http fetch + X tools + gh",
+      "status": "success",
+      "startedAt": "2026-12-15T17:25:53Z",
+      "finishedAt": "2026-12-15T17:28:53Z",
+      "evidenceIds": [
+        "ev-verify"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Write 26-candidate JSON; select OpenAI Beal / FLT update (weighted 90.85): in window and independently Lean-checked. Second in-window item >=80 (Alpoge-Anonymous-Claude 41/41 verified, 81.4) not written because the contract allows exactly one selected story; flagged for human decision",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-15T17:31:15Z",
+      "finishedAt": "2026-12-15T17:33:30Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Draft zh-TW article with status published, real publishedAt and verified sources; original SVG cover (AgentLab original illustration)",
+      "tool": "markdown + svg on minim4",
+      "status": "success",
+      "startedAt": "2026-12-15T17:28:53Z",
+      "finishedAt": "2026-12-15T17:33:30Z",
+      "evidenceIds": [
+        "ev-article"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Run validate_content, unittest, npm run check, npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-15T17:33:30Z",
+      "finishedAt": "2026-12-15T17:33:34Z",
+      "evidenceIds": [
+        "ev-tests"
+      ]
+    },
+    {
+      "id": "t7",
+      "action": "Commit as agentlab-aidatatools-bot[bot], push with short-lived installation token (in-memory URL), open PR with gh pr create and request chuangtc via the REST requested_reviewers endpoint",
+      "tool": "git + gh",
+      "status": "not_run",
+      "startedAt": null,
+      "finishedAt": null,
+      "evidenceIds": [
+        "ev-pr"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "python scripts/validate_content.py",
+      "status": "passed",
+      "artifact": ".reports/2026-12-15/validate.log"
+    },
+    {
+      "name": "python -m unittest discover -s tests -v",
+      "status": "passed",
+      "artifact": ".reports/2026-12-15/unittest.log"
+    },
+    {
+      "name": "npm run check",
+      "status": "passed",
+      "artifact": ".reports/2026-12-15/astro-check.log"
+    },
+    {
+      "name": "npm run build",
+      "status": "passed",
+      "artifact": ".reports/2026-12-15/astro-build.log"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "branch daily/2026-12-15 from origin/main 8d2bcf9"
+    },
+    {
+      "id": "ev-x",
+      "type": "api_response",
+      "ref": "Public X reads via Grok Bot X tools; key posts: OpenAI 2132557293476823050; AIatMeta 2132592826097807736; genmoai 2132540176895533116; Sandflow_ai 2132808165926285680; MehmetMars7 2132603344782868793; __alpoge__ 2132615618272886987; SPAC89 2132755508259905869; slash1sol 2132859434267226264; NFT_Chen 2132779592058655078; LukeStrgar 2132556939443749339"
+    },
+    {
+      "id": "ev-gh",
+      "type": "http_response",
+      "ref": "GitHub search/repositories created:2026-12-14T16:00:00Z..2026-12-15T16:00:00Z (7 queries), releases of 30 tracked repos, commits in openai/math and anthropics/formal-math (.reports/2026-12-15/gh_new_repos.json, gh_releases_window.txt, discover.out)"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "http_response",
+      "ref": "https://export.arxiv.org/api/query search_query=(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.CV OR cat:cs.MA OR cat:cs.RO OR cat:math.*) AND submittedDate:[202612141600 TO 202612151600] -> totalResults 227; newest indexed 2026-12-14T18:59:51Z (.reports/2026-12-15/arxiv.xml, arxiv_entries.json)"
+    },
+    {
+      "id": "ev-hf",
+      "type": "http_response",
+      "ref": "https://huggingface.co/api/models?author=<40 tracked orgs>&sort=createdAt and trending (.reports/2026-12-15/hf_orgs.txt)"
+    },
+    {
+      "id": "ev-verify",
+      "type": "http_response",
+      "ref": "https://api.github.com/repos/openai/math/commits/b114a055ef; https://api.github.com/repos/openai/math/pulls/9; https://raw.githubusercontent.com/openai/math/main/history.md; https://raw.githubusercontent.com/openai/math/main/lean/docs/385.md; https://math.mit.edu/~drew/beal/ (+ logs/timeline.txt, logs/scan.txt); https://math.mit.edu/~drew/abc/; https://math.mit.edu/~drew/schanuel/; https://math.mit.edu/~drew/alpoge-anon-claude/; https://research.meta.ai/blog/code-proof-for-everybody; https://huggingface.co/api/models/Sandflow/dust-research-v1-9b/commits/main (.reports/2026-12-15/verify.out)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-15.json"
+    },
+    {
+      "id": "ev-article",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/openai-math-beal-conjecture-flt-lean-verified.md"
+    },
+    {
+      "id": "ev-tests",
+      "type": "file",
+      "ref": ".reports/2026-12-15/tests.json"
+    },
+    {
+      "id": "ev-pr",
+      "type": "github",
+      "ref": "pending"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261215-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "in_review"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "26 candidates with original URLs and timestamps",
+      "openai/math commit history pinned the December 14 update inside the window (2026-12-15T07:37:17Z) and Sutherland's run timeline showed the independent check finished in window",
+      "Widely reposted items (Mini-Frontier-Lab, FreeHand, Fish Audio, Dust paper) were checked against primary dates and marked out of window where applicable"
+    ],
+    "failures": [
+      "Two in-window items scored >=80 but the contract allows one selected story; the Alpoge-Anonymous-Claude verification needs a human decision",
+      "Several arXiv and X research items were only triaged at title level",
+      "Genmo Mochi 2 blog and InternLM Sage-Decision-1.5 cards were not inspected in depth"
+    ],
+    "lessonsLearned": [
+      "After copying the pipeline, chained sed date replacements again collapsed the window start onto the end date; always grep S/E and the arXiv submittedDate range before running discovery",
+      "Sutherland pages carry 'last updated' UTC stamps and run timelines; use them to date verification events"
+    ],
+    "nextActions": [
+      "chuangtc review of the article on DEV, then merge",
+      "Decide whether to write a separate article on the Alpoge-Anonymous-Claude 41/41 verification",
+      "Consider updating the 12-13 article: the abc MinimalFourTermException challenge now passes (Sutherland, 2026-12-15 14:23 UTC)"
+    ]
+  }
+}

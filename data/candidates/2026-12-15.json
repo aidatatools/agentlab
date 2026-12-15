@@ -1,0 +1,731 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261215-openai-math-beal-flt",
+  "candidates": [
+    {
+      "id": "c20261215-openai-math-beal-flt",
+      "title": "OpenAI openai/math December 14 update: unnamed internal model claims Beal's conjecture (new proof of Fermat's Last Theorem) and the Erdos-Mollin-Walsh conjecture; Beal and FLT Lean proofs pass Andrew Sutherland's independent checks",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db",
+          "publishedAt": "2026-12-15T07:37:17Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/pull/9",
+          "publishedAt": "2026-12-15T07:46:09Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "publishedAt": "2026-12-15T07:37:17Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/beal/",
+          "publishedAt": "2026-12-15T15:21:00Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/abc/",
+          "publishedAt": "2026-12-15T14:23:00Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/SPAC89/status/2132755508259905869",
+          "publishedAt": "2026-12-15T08:31:52Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/slash1sol/status/2132859434267226264",
+          "publishedAt": "2026-12-15T15:24:50Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 96,
+        "interestingness": 97,
+        "technicalDepth": 85,
+        "reproducibility": 82,
+        "credibility": 85
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 90.85. In window: commit b114a055ef 'Add December 14 mathematics manuscripts and Lean formalizations' at 2026-12-15T07:37:17Z (300 files, +155,503 lines), PR #9 merged 07:46:09Z (merge d8a83e95f2). Verified on primary sources: history.md December 14 entry (family 385, four manuscripts: Beal, Erdos-Mollin-Walsh, simultaneous adelic comparison, absolute spectral height inequalities), lean/docs/385.md scope (Lean proves Beal in common-prime-divisor form and FLT via coprime reduction; Lean proof differs from the paper's; other three papers' main results not formalized), README (unnamed internal model, ~3h ChatGPT Pro compute per result, ~42% top-line results formalized, unformalized results may have issues). Independent check: Sutherland (MIT) page last updated 2026-12-15 15:21 UTC, all checks pass on commit d8a83e95f278 (925 modules, 176,218 lines; sandboxed build 0 errors; only the three standard axioms; leanchecker and lean4lean 925/925; lake comparator and standalone Comparator 'Your solution is okay!'; Beal challenge text matches google-deepmind/formal-conjectures; FLT is Mathlib's statement; proof relies on large kernel computations, 24 'decide +kernel'). Sutherland abc page also updated 2026-12-15 14:23 UTC: MinimalFourTermException now passes after OpenAI edited the challenge file (proofs unchanged) - relevant to the 12-13 article. Limits: manuscripts not peer reviewed; Sutherland checks only that Lean accepts proofs of OpenAI's challenge statements; Erdos-Mollin-Walsh and the other papers are not formalized; AgentLab did not run Lean. No arXiv submission found for these manuscripts. Selected."
+    },
+    {
+      "id": "c20261215-alpoge-claude-41-statements-verified",
+      "title": "Sutherland (MIT) finishes independent Lean checks of the Alpoge-Anonymous-Claude projects: all 41 published statements (abc, ERH, Vojta, Bombieri-Lang, Szpiro, Zilber-Pink, Skolem ...) pass",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+          "publishedAt": "2026-12-14T16:28:00Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/MehmetMars7/status/2132603344782868793",
+          "publishedAt": "2026-12-14T22:27:13Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/__alpoge__/status/2132615618272886987",
+          "publishedAt": "2026-12-14T23:16:00Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/jessexai_/status/2132754571697041910",
+          "publishedAt": "2026-12-15T08:28:09Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 88,
+        "interestingness": 88,
+        "technicalDepth": 65,
+        "reproducibility": 80,
+        "credibility": 80
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 81.4. In window: Sutherland page 'last updated 2026-12-14 16:28 UTC. All checks have finished'; 15 Lean projects received 12 December (100,327 modules, 14,577,554 lines), 41 of 41 statements published on 7 December pass every finished check (comparison with published statement, three standard axioms, kernel acceptance; some checkers hit their own limits without rejecting). Lean source tarballs posted by Sutherland. Limits: no human-readable manuscripts; identifiers were programmatically renamed (Alpoge post 2026-12-14T23:16Z; critics call the code obfuscated); statement fidelity not settled; statements were announced 12-07 (covered as out of window on 12-09). Scores >=80 and in window, but the daily contract allows exactly one selected story; not written today - flagged in the PR/report for a human decision on a separate article."
+    },
+    {
+      "id": "c20261215-meta-leanified-hoare-logic",
+      "title": "Meta 'Code Proof For Everybody': Leanified Hoare Logic in Lean plus open-source ProofCert verifier for C and a code-proof agent skill",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+          "publishedAt": "2026-12-14T00:00:00Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AIatMeta/status/2132592826097807736",
+          "publishedAt": "2026-12-14T21:45:26Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/facebookresearch/code-proof",
+          "publishedAt": "2026-12-09T15:05:31Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 166,
+        "license": "NOASSERTION",
+        "commit": "cfc4616452"
+      },
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 72,
+        "technicalDepth": 82,
+        "reproducibility": 85,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 76.35. In window: official X post 2026-12-14T21:45:26Z (blog dated December 14, 2026). Repos facebookresearch/leanified-hoare-logic, proofcert, code-proof created 2026-12-09 (made public with the announcement). Methods Cert, Flight, Breeze applied to CVE patches and internal Meta code. Strong tooling release but incremental relative to the field. Below 80."
+    },
+    {
+      "id": "c20261215-sandflow-dust",
+      "title": "Sandflow Dust: small open-weight models (2B/4B/9B) that write 3D assets as Sand3D code, with paper and 116K-program corpus",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+          "publishedAt": "2026-12-15T07:41:06Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Sandflow_ai/status/2132808165926285680",
+          "publishedAt": "2026-12-15T12:01:07Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ThiboNeveu/status/2132813383783141429",
+          "publishedAt": "2026-12-15T12:21:51Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.20963v1",
+          "publishedAt": "2026-12-13T00:00:00Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 75,
+        "technicalDepth": 78,
+        "reproducibility": 85,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.3. In window release: HF commit 2026-12-15T07:41:06Z on dust-research-v1-9b (repo created privately 12-04), official post 12:01:07Z. Weights CC BY-NC 4.0 (non-commercial). arXiv 2612.20963v1 dated 13 Dec (paper out of window). Self-reported benchmarks (3DCodeBench, CADBench, Sand3D-Bench). Below 80."
+    },
+    {
+      "id": "c20261215-mini-frontier-lab",
+      "title": "Meta FAIR Mini-Frontier-Lab: benchmark of 29 long-horizon LLM-training research tasks; best agent reaches the expert bar on 3.4% of tasks",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17333",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ContextWindow_/status/2132113098366427505",
+          "publishedAt": "2026-12-13T13:59:10Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 72,
+        "technicalDepth": 75,
+        "reproducibility": 70,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.0. OUT OF WINDOW: posts about the paper date to 2026-12-13T13:59Z; in-window posts are coverage. Below 80."
+    },
+    {
+      "id": "c20261215-openai-skydive",
+      "title": "OpenAI Skydive: real-time voice/text computer use in ChatGPT desktop (macOS, Pro) and Codex",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2132557293476823050",
+          "publishedAt": "2026-12-14T19:24:14Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAIDevs/status/2132559140262416852",
+          "publishedAt": "2026-12-14T19:31:34Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/sama/status/2132570430586376613",
+          "publishedAt": "2026-12-14T20:16:26Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 90,
+        "technicalDepth": 55,
+        "reproducibility": 30,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.0. In window official posts 2026-12-14T19:24Z. Proprietary product launch (macOS Pro users outside EEA/UK at launch); no paper or weights; dozens of open-source clones appeared within hours on GitHub. Below 80."
+    },
+    {
+      "id": "c20261215-microsoft-freehand",
+      "title": "Microsoft FreeHand: one-bash-tool agent harness reported to beat Codex, Claude Code and Gemini CLI harnesses on frontier models",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/microsoft/FreeHand",
+          "publishedAt": "2026-11-17T09:07:41Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/bhaskarmelkani/status/2132138475009007977",
+          "publishedAt": "2026-12-13T15:40:00Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 12195,
+        "license": "MIT",
+        "commit": "a5e3ebefb1"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 85,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.75. OUT OF WINDOW: open-sourced early December (posts on 12-13 say Dec 1 / Dec 10); arXiv 2612.02442. Below 80."
+    },
+    {
+      "id": "c20261215-genmo-mochi-2",
+      "title": "Genmo Mochi 2: 45B generalist world model for robot simulation and zero-shot control across 70+ embodiments",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/genmoai/status/2132540176895533116",
+          "publishedAt": "2026-12-14T18:16:13Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://genmo.ai/blog/mochi2",
+          "publishedAt": "2026-12-14T18:16:13Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 78,
+        "technicalDepth": 60,
+        "reproducibility": 30,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.9. In window official thread 2026-12-14T18:16Z. Self-reported (#1 on Genmo's own WorldJudge); weights not announced; blog not inspected in depth. Below 80."
+    },
+    {
+      "id": "c20261215-soft-robot-soccer-apg",
+      "title": "Soft quadruped with 1.5k actuators learns to dribble and score via analytic policy gradients in 48 s on one RTX 5090",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/LukeStrgar/status/2132556939443749339",
+          "publishedAt": "2026-12-14T19:22:50Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 65,
+        "reproducibility": 55,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.5. In window author post 2026-12-14T19:22:50Z. Simulation result; paper not read in depth. Below 80."
+    },
+    {
+      "id": "c20261215-msft-fools-gold",
+      "title": "Microsoft Research: Fool's Gold defense stays effective against Sparbliterate refusal-removal attack",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MSFTResearch/status/2132546482951618735",
+          "publishedAt": "2026-12-14T18:41:16Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 55,
+        "technicalDepth": 60,
+        "reproducibility": 50,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.25. In window official post 2026-12-14T18:41:16Z. Safety research; not read in depth. Below 80."
+    },
+    {
+      "id": "c20261215-nvidia-cuopt-skill",
+      "title": "NVIDIA cuOpt agent skill: coding agents produce reusable optimization algorithms (gap 86.2% -> 0.67% on one example)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NVIDIAAI/status/2132536467008504119",
+          "publishedAt": "2026-12-14T18:01:29Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 55,
+        "technicalDepth": 55,
+        "reproducibility": 75,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.0. In window official post 2026-12-14T18:01Z. Single vendor example. Below 80."
+    },
+    {
+      "id": "c20261215-internlm-sage-decision-15",
+      "title": "InternLM Sage-Decision-1.5 model family (0.8B to 27B, Apache-2.0) on Hugging Face",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/internlm/Sage-Decision-1.5-27B",
+          "publishedAt": "2026-12-15T08:53:15Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 50,
+        "technicalDepth": 50,
+        "reproducibility": 80,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.5. In window: HF createdAt 2026-12-15T08:53:15Z (commit history not separately checked); no announcement or card details reviewed. Below 80."
+    },
+    {
+      "id": "c20261215-gemini-agent",
+      "title": "Google Gemini app agent: one continuous thread for background errands; Gemini Live can take actions",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Google/status/2132523506436903388",
+          "publishedAt": "2026-12-14T17:09:58Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/demishassabis/status/2132537798754267231",
+          "publishedAt": "2026-12-14T18:06:46Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 75,
+        "technicalDepth": 35,
+        "reproducibility": 30,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.25. In window official posts 2026-12-14T17:09Z. Product rollout. Below 80."
+    },
+    {
+      "id": "c20261215-arxiv-native-robot-control",
+      "title": "arXiv 2612.22941: Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.22941v1",
+          "publishedAt": "2026-12-14T18:58:03Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 55,
+        "technicalDepth": 55,
+        "reproducibility": 40,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 50.75. In window submission (export API). Title-level triage only; not read in depth. Below 80."
+    },
+    {
+      "id": "c20261215-roll-jepa",
+      "title": "teee000/Roll-JEPA: 20M-parameter policy, 96.7% on 40 LIBERO tasks after 2 h on one RTX 5090 (repo claim)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/teee000/Roll-JEPA",
+          "publishedAt": "2026-12-15T02:20:28Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 85,
+        "license": null,
+        "commit": "a5cb4fabc3"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 60,
+        "technicalDepth": 45,
+        "reproducibility": 60,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.0. In window: repo created 2026-12-15T02:20:28Z; unverified README claim, rides on the JEPA hype. Below 80."
+    },
+    {
+      "id": "c20261215-freefall-skydive-clone",
+      "title": "walidboulanouar/freefall: open-source Skydive-style voice + screen agent for macOS (4.2k stars in a day)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-15T00:03:35Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 4286,
+        "license": "MIT",
+        "commit": "2f7aa07bdc"
+      },
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 70,
+        "technicalDepth": 40,
+        "reproducibility": 70,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.0. In window: repo created 2026-12-15T00:03:35Z, MIT. Popular clone, not research. Below 80."
+    },
+    {
+      "id": "c20261215-phail-benchmark",
+      "title": "Positronic PhAIL: benchmarking robot policies on real robots at scale with anchor models",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/positronic_ro/status/2132859007736099107",
+          "publishedAt": "2026-12-15T15:23:08Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 50,
+        "technicalDepth": 55,
+        "reproducibility": 50,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.5. In window post 2026-12-15T15:23:08Z. Paper not read in depth. Below 80."
+    },
+    {
+      "id": "c20261215-arxiv-zevo",
+      "title": "arXiv 2612.22933: From Zero to Evolved - autonomous model development for self-improvement with Zevo",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.22933v1",
+          "publishedAt": "2026-12-14T18:57:06Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 50,
+        "reproducibility": 40,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.25. In window submission. Title-level triage only. Below 80."
+    },
+    {
+      "id": "c20261215-openai-human-understanding",
+      "title": "OpenAI shares its thinking on limits that human understanding should place on AI capabilities",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2132612939320553826",
+          "publishedAt": "2026-12-14T23:05:21Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 60,
+        "technicalDepth": 40,
+        "reproducibility": 40,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.0. In window official post 2026-12-14T23:05:21Z. Policy/safety position, not a technical result. Below 80."
+    },
+    {
+      "id": "c20261215-unsloth-v0-1-935",
+      "title": "Unsloth v0.1.935-beta release (DeepSeek-V4.1-Flash-1214 support)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta",
+          "publishedAt": "2026-12-15T12:08:34Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 45,
+        "technicalDepth": 35,
+        "reproducibility": 85,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.0. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261215-arxiv-supersafe",
+      "title": "arXiv 2612.22962: SuperSafe - safe humanoid whole-body control via constrained RL",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.22962v1",
+          "publishedAt": "2026-12-14T18:59:51Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 45,
+        "technicalDepth": 55,
+        "reproducibility": 45,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 46.5. In window submission. Title-level triage only. Below 80."
+    },
+    {
+      "id": "c20261215-zju-jepa-claim",
+      "title": "Claim that a Zhejiang University PhD student 'completely solved JEPA' (advisor reportedly confirms via chat screenshot)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NFT_Chen/status/2132779592058655078",
+          "publishedAt": "2026-12-15T10:07:34Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/DumbEinstein/status/2132587050138259630",
+          "publishedAt": "2026-12-14T21:22:28Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 85,
+        "technicalDepth": 15,
+        "reproducibility": 10,
+        "credibility": 25
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 44.75. In window posts. No paper, code or benchmark; confirmation only via circulated chat screenshots. Unverified. Below 80."
+    },
+    {
+      "id": "c20261215-nvidia-qwen4-nvfp4",
+      "title": "nvidia/Qwen4-35B-NVFP4 quantized checkpoint",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4",
+          "publishedAt": "2026-12-14T20:00:33Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 40,
+        "technicalDepth": 35,
+        "reproducibility": 85,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 44.25. In window: HF createdAt 2026-12-14T20:00:33Z. Quantization of an existing model. Below 80."
+    },
+    {
+      "id": "c20261215-tencent-hy3d-36-flash",
+      "title": "Tencent Hy3D 3.6 flash: faster image-to-3D tier on Tencent Cloud",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/TencentHunyuan/status/2132780177939997001",
+          "publishedAt": "2026-12-15T10:09:54Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 50,
+        "technicalDepth": 35,
+        "reproducibility": 30,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.0. In window official post 2026-12-15T10:09:54Z. Hosted API tier. Below 80."
+    },
+    {
+      "id": "c20261215-langchain-1-7-0",
+      "title": "langchain 1.7.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
+          "publishedAt": "2026-12-15T00:01:25Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 35,
+        "technicalDepth": 30,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 41.0. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261215-claude-code-2-1-347",
+      "title": "Claude Code v2.1.347 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+          "publishedAt": "2026-12-14T19:55:28Z",
+          "retrievedAt": "2026-12-16T01:33:24+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 10,
+        "interestingness": 30,
+        "technicalDepth": 20,
+        "reproducibility": 75,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 34.75. In window release. Incremental. Below 80."
+    }
+  ]
+}
