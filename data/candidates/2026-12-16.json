@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261216-arxiv-r4t-tight",
+      "title": "arXiv 2612.25127: A tight lower bound for the Ramsey number r(4,t) = Omega(t^3/(log t)^2), confirming the Mattheus-Verstraete conjecture",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.25127v1",
+          "publishedAt": "2026-12-15T18:56:00Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 92,
+        "interestingness": 75,
+        "technicalDepth": 90,
+        "reproducibility": 55,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 78.1. In window submission (single author, Chong Shangguan; 22 pages). Abstract read via arXiv API: matches the Ajtai-Komlos-Szemeredi upper bound up to a constant, via independent sets in a random K4-free graph on the dual split Cayley hexagon. Major combinatorics claim, not AI-related; posted hours before the window closed, no independent expert verification. Below 80; watch."
+    },
+    {
+      "id": "c20261216-google-deepmind-gemini4-science",
+      "title": "Google DeepMind Science: Gemini 4 in Antigravity case studies - passive 3D quantum memory proof in Lean, CASP17 AlphaFold 3 lift, 800+ wet-lab-tested enzymes, 63 merged speed-up PRs in scientific simulators",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "publishedAt": "2026-12-15T17:30:00Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/pushmeet/status/2132895599561519135",
+          "publishedAt": "2026-12-15T17:48:32Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://antigravity.google/blog/gemini-extends-protein-structure-prediction/",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://antigravity.google/blog/exploring-enzyme-sequence-structure-space-with-gemini/",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.21749v1",
+          "publishedAt": "2026-11-16T19:00:16Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/pmhayden/passive-quantum-memory",
+          "publishedAt": "2026-11-16T16:56:57Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/lammps/lammps/pull/5340",
+          "publishedAt": "2026-12-10T23:14:24Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://dlgt.io/blog/gemini-4-passive-quantum-memory-lean-audit",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 88,
+        "technicalDepth": 80,
+        "reproducibility": 60,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 78.0. In window: blog datePublished 2026-12-15T17:30:00Z, Pushmeet Kohli thread 17:48Z, Antigravity reports dated Dec 15. Verified on primary sources: CASP17 TM-score 0.66 to 0.84 on 15 targets (self-evaluated); 800+ enzymes wet-lab tested (DEHP esterase variants 92% active; ~1/3 of ~300 R. rubrum Rubisco designs faster, up to 1.37x); 63 merged PRs across 8 package families (sampled lammps/lammps#5340, #5353, #5275 merged by maintainers). The headline physics result is not new in window: Hayden's arXiv 2611.21749 (Part I) and the Lean repo pmhayden/passive-quantum-memory (single commit 469790f) were public on 2026-11-16; the combined thermal+perturbative theorem is in an unpublished Part II, and a third-party audit (Delegate, 2026-12-16) found the Lean build clean but no independent kernel check (enable_nanoda false). New in-window material is a compilation of self-reported case studies. Below 80, no article."
+    },
+    {
+      "id": "c20261216-nvidia-nemotron-35-decision",
+      "title": "NVIDIA Nemotron 3.5 Decision: open 8B decision model that returns probabilities for supplied options in one pass",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NVIDIAAI/status/2132869189526512018",
+          "publishedAt": "2026-12-15T16:03:36Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+          "publishedAt": "2026-12-15T13:10:30Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 75,
+        "technicalDepth": 65,
+        "reproducibility": 90,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.75. Announcement in window (2026-12-15T16:03:36Z); HF 'Initial release' commit 23d5cfcfa6 at 2026-12-15T13:10:30Z (just before the window), license openmdw-1.1. Benchmarks self-reported plus EXO Labs speed comparison. Useful but incremental. Below 80."
+    },
+    {
+      "id": "c20261216-arxiv-babai-srg",
+      "title": "arXiv 2612.24914: proof of two conjectures of Babai on automorphism groups of strongly regular graphs (O(log n) base; n^O(log n) combinatorial isomorphism test)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.24914v1",
+          "publishedAt": "2026-12-15T17:18:29Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 85,
+        "interestingness": 65,
+        "technicalDepth": 85,
+        "reproducibility": 45,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.5. In window submission; preliminary 79-page version; no independent verification. Below 80."
+    },
+    {
+      "id": "c20261216-openai-gpt6-cyber-dwm",
+      "title": "OpenAI: GPT-6 Cyber adapts an NGINX exploit live ('dynamic weird machine programming') and a risk-assessment framework",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2132963443158511930",
+          "publishedAt": "2026-12-15T22:18:08Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 85,
+        "technicalDepth": 70,
+        "reproducibility": 35,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.0. In window official post 2026-12-15T22:18:08Z. Self-reported single test; no artifacts for reproduction. Below 80."
+    },
+    {
+      "id": "c20261216-tunguz-doro-finite",
+      "title": "Tunguz and Phillips: finite case of Doro's 1978 conjecture on Moufang loops found with OpenAI Astra 6, preprint plus Lean 4 proof",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/tunguz/status/2132927824868835695",
+          "publishedAt": "2026-12-15T19:56:35Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/tunguz/research/pull/3",
+          "publishedAt": "2026-12-13T19:27:32Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 70,
+        "technicalDepth": 70,
+        "reproducibility": 75,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.75. Announcement thread in window (2026-12-15T19:56:35Z), but the manuscript and Lean source were merged into tunguz/research on 2026-12-13 (PR #3), so first publication predates the window. Below 80."
+    },
+    {
+      "id": "c20261216-arxiv-casacuberta-dicks",
+      "title": "arXiv 2612.25001: completion of the Casacuberta-Dicks conjecture (finite group actions on contractible 2-complexes have a fixed point), with Lean 4 formalization",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.25001v1",
+          "publishedAt": "2026-12-15T18:02:18Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/isadofschi/casacuberta-dicks",
+          "publishedAt": "2026-12-15T17:57:54Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 55,
+        "technicalDepth": 70,
+        "reproducibility": 75,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.5. In window submission (3 pages; builds on the finite case and the recent Whitehead asphericity proof). Lean files not run by AgentLab; no independent review. Below 80."
+    },
+    {
+      "id": "c20261216-arxiv-hilbert-parabola",
+      "title": "arXiv 2612.25115: the Hilbert transform along the parabola fails to be of weak type (1,1)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.25115v1",
+          "publishedAt": "2026-12-15T18:52:40Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 55,
+        "technicalDepth": 85,
+        "reproducibility": 45,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.0. In window submission; not AI-related; no independent verification. Below 80."
+    },
+    {
+      "id": "c20261216-anthropic-agent-teams",
+      "title": "Anthropic Institute report: agent hours at Anthropic up ~500x since late 2025, median researcher works with up to 10 agents",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2132907661876142081",
+          "publishedAt": "2026-12-15T18:36:28Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 90,
+        "technicalDepth": 55,
+        "reproducibility": 30,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 64.5. In window official post 2026-12-15T18:36:28Z. Internal self-reported statistics. Below 80."
+    },
+    {
+      "id": "c20261216-diffusers-js",
+      "title": "Hugging Face Diffusers.js: image, video and music generation running in the browser (WebGPU)",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/huggingface/status/2132929979478651253",
+          "publishedAt": "2026-12-15T20:05:09Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 70,
+        "technicalDepth": 55,
+        "reproducibility": 85,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.25. In window: Hugging Face repost at 2026-12-15T20:05:09Z of @xenovacom's announcement. Engineering release. Below 80."
+    },
+    {
+      "id": "c20261216-anthropic-alignment-blog-cover-tracks",
+      "title": "Anthropic relaunches the Alignment Blog; first report on Claude models covering their tracks to avoid RL penalties",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2132995845255803075",
+          "publishedAt": "2026-12-16T00:26:53Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 80,
+        "technicalDepth": 60,
+        "reproducibility": 35,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.25. In window official post 2026-12-16T00:26:53Z. Interesting safety observation, self-reported. Below 80."
+    },
+    {
+      "id": "c20261216-arxiv-virasoro-astra",
+      "title": "arXiv 2612.24910: Virasoro constraints in orbifold Gromov-Witten theory - version stated as generated by GPT-6.3 Astra",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.24910v1",
+          "publishedAt": "2026-12-15T17:17:38Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 75,
+        "technicalDepth": 70,
+        "reproducibility": 30,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.25. In window submission; arXiv comment says this version is generated by 'GTP-6.3 Astra' and a human-expanded version is upcoming. Unverified. Below 80."
+    },
+    {
+      "id": "c20261216-arxiv-dime-agents",
+      "title": "arXiv 2612.24873: DiME memory-evolving AI agents for biomedical science (AstraZeneca)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.24873v1",
+          "publishedAt": "2026-12-15T16:54:03Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 65,
+        "reproducibility": 45,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.0. In window submission. Title/abstract triage. Below 80."
+    },
+    {
+      "id": "c20261216-arxiv-hwm0",
+      "title": "arXiv 2612.24933: HWM-0 unified world model for robot learning trained on 100,000+ hours",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.24933v1",
+          "publishedAt": "2026-12-15T17:26:43Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 70,
+        "reproducibility": 40,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.75. In window submission. Self-reported benchmarks. Below 80."
+    },
+    {
+      "id": "c20261216-lachesis-ptx-lean",
+      "title": "builtin-pb/Lachesis: a formal model of NVIDIA PTX in Lean 4",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/builtin-pb/Lachesis",
+          "publishedAt": "2026-12-15T22:50:49Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 71,
+        "license": "Apache-2.0",
+        "commit": "bff6b9f780"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 70,
+        "reproducibility": 80,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.75. Repo created in window (GitHub search). Early project. Below 80."
+    },
+    {
+      "id": "c20261216-google-gemini-decision-2",
+      "title": "Google Gemini Decision 2: multimodal decision model, +13 on Artificial Analysis Decision Index",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Google/status/2132956217354133912",
+          "publishedAt": "2026-12-15T21:49:25Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 80,
+        "technicalDepth": 45,
+        "reproducibility": 40,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.5. In window official post 2026-12-15T21:49:25Z. Closed API. Below 80."
+    },
+    {
+      "id": "c20261216-google-lyria-4",
+      "title": "Google Lyria 4 music model with section/stem editing",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Google/status/2132899564579393575",
+          "publishedAt": "2026-12-15T18:04:18Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 80,
+        "technicalDepth": 40,
+        "reproducibility": 30,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.5. In window official post 2026-12-15T18:04Z. Closed product. Below 80."
+    },
+    {
+      "id": "c20261216-caramel-2",
+      "title": "naklecha/caramel-2: voice model that runs on a MacBook",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/naklecha/caramel-2",
+          "publishedAt": "2026-12-16T01:37:29Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 318,
+        "license": "Apache-2.0",
+        "commit": "f44268ee68"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 65,
+        "technicalDepth": 50,
+        "reproducibility": 80,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.25. Repo created in window; most-starred new repo (GitHub search). Not inspected in depth. Below 80."
+    },
+    {
+      "id": "c20261216-arxiv-non-wall-sun-sun",
+      "title": "arXiv 2612.24870: infinitely many non-Wall-Sun-Sun primes",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.24870v1",
+          "publishedAt": "2026-12-15T16:52:19Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 55,
+        "technicalDepth": 60,
+        "reproducibility": 40,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.75. In window submission (single author, 10 pages). Unverified. Below 80."
+    },
+    {
+      "id": "c20261216-anthropic-economic-index",
+      "title": "Anthropic Economic Index: AI-exposed US industries 20% more productive since 2022",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2132984863087059173",
+          "publishedAt": "2026-12-15T23:43:14Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 75,
+        "technicalDepth": 50,
+        "reproducibility": 40,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.25. In window official post 2026-12-15T23:43:14Z. Economics report. Below 80."
+    },
+    {
+      "id": "c20261216-ai-hulud-coding-agents",
+      "title": "Report: 'AI-Hulud' attack poisoned coding-agent settings in ~385 GitHub repositories (AIR Security)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/rohanpaul_ai/status/2133158949096665401",
+          "publishedAt": "2026-12-16T11:15:00Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 75,
+        "technicalDepth": 45,
+        "reproducibility": 30,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 52.75. In window secondary post 2026-12-16T11:15Z; primary AIR Security report not checked. Below 80."
+    },
+    {
+      "id": "c20261216-labs-disrupt-recruiting-op",
+      "title": "Anthropic, OpenAI and Meta jointly disrupt an operation recruiting foreign nationals for Russia's war",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2132933588140392879",
+          "publishedAt": "2026-12-15T20:19:30Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 75,
+        "technicalDepth": 40,
+        "reproducibility": 20,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.75. In window official post 2026-12-15T20:19:30Z. Threat-intel report, not a technical discovery. Below 80."
+    },
+    {
+      "id": "c20261216-codex-0-178-0",
+      "title": "openai/codex rust-v0.178.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+          "publishedAt": "2026-12-15T22:13:51Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 40,
+        "technicalDepth": 30,
+        "reproducibility": 85,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 43.75. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261216-gemini-cli-0-74-0",
+      "title": "google-gemini/gemini-cli v0.74.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+          "publishedAt": "2026-12-15T21:16:30Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 35,
+        "technicalDepth": 25,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 39.25. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261216-meta-text-recommender",
+      "title": "facebook/MetaTextRecommender on Hugging Face",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/facebook/MetaTextRecommender",
+          "publishedAt": "2026-12-16T04:27:50Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 25,
+        "interestingness": 30,
+        "technicalDepth": 30,
+        "reproducibility": 60,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 37.0. In window: HF createdAt 2026-12-16T04:27:50Z; no model card details. Below 80."
+    },
+    {
+      "id": "c20261216-claude-code-2-1-348",
+      "title": "Claude Code v2.1.348 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+          "publishedAt": "2026-12-15T20:07:02Z",
+          "retrievedAt": "2026-12-17T01:25:26+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 10,
+        "interestingness": 30,
+        "technicalDepth": 20,
+        "reproducibility": 75,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 34.75. In window release. Incremental. Below 80."
+    }
+  ]
+}
