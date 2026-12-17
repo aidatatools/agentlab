@@ -1,0 +1,643 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261217-physical-intelligence-pi1",
+      "title": "Physical Intelligence pi1: action-native multimodal robot foundation model; physical task horizon just under 7 minutes vs 39 seconds for pi0.7",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.pi.website/blog/pi1",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/immad/status/2133267039137730688",
+          "publishedAt": "2026-12-16T18:24:30Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/physical_int/status/2133266529399746578",
+          "publishedAt": "2026-12-16T18:22:29Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 85,
+        "interestingness": 88,
+        "technicalDepth": 85,
+        "reproducibility": 40,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 79.0. In window: blog dated December 16, 2026 (date only); earliest X coverage found 2026-12-16T16:07:27Z and @physical_int replying to launch questions from 18:22Z. Verified on the blog: actions trained as a first-class modality with images, video and language; evaluation of 300+ procedurally generated instructions in unseen environments, 10,000+ episodes and 600 hours; 50% task-horizon fit (METR-style) gives just under 7 minutes for pi1 vs 39 s for pi0.7 and 8 s for pi0.5; paper PDF linked. All results are self-reported by Physical Intelligence on its own evaluation; no weights or code release found and no independent replication. Below 80 and not independently verified, so no article."
+    },
+    {
+      "id": "c20261217-mistral-nemochonk-open-weights",
+      "title": "Mistral NemoChonk Nano (95B total / ~7B active) and NemoChonk Flash (422B / 24B active) open-weight preview models released via magnet links",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2133584867233268201",
+          "publishedAt": "2026-12-17T15:27:27Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "publishedAt": "2026-12-16T13:29:19Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "publishedAt": "2026-12-16T13:27:53Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/testingcatalog/status/2133589591068123191",
+          "publishedAt": "2026-12-17T15:46:13Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 85,
+        "technicalDepth": 60,
+        "reproducibility": 85,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 77.4. In window: @MistralAI posted the NemoChonk Nano magnet link at 2026-12-17T15:27:27Z. HF repos were created 2026-12-16 ~13:28Z but the model card's only commit ('Squash history') is dated 2026-12-17T16:29:35Z, after the window; license 'other'. Model card benchmarks (Artificial Analysis Intelligence Index 35.7 for Nano at max effort) are vendor-reported. github.com/mistral/Mistral5-NemoChonk-Preview (created 2026-12-17T10:39Z, 7 stars) is not the official mistralai org and was not used. Important open-weight release but incremental and self-reported. Below 80."
+    },
+    {
+      "id": "c20261217-arxiv-molmoweb2",
+      "title": "arXiv 2612.27067: MolmoWeb2 - fully open visual web agents (2B-27B) trained with RL; 27B reaches 75.3% on Online-Mind2Web (Ai2/UW/CMU)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.27067v1",
+          "publishedAt": "2026-12-16T17:54:57Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/allen_ai/status/2133280632885420133",
+          "publishedAt": "2026-12-16T19:18:31Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 75,
+        "technicalDepth": 80,
+        "reproducibility": 90,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 75.75. In window submission. Abstract and HTML read: open weights, data and training details claimed; Ai2 reposts in window note a new 2B size runnable in ~8 GB. Some MolmoWeb2 checkpoints were on Hugging Face before the window (allenai/molmoweb2_2B), so the new item is mainly the technical report. Benchmarks are self-reported. Below 80."
+    },
+    {
+      "id": "c20261217-arxiv-flexible-atom",
+      "title": "arXiv 2612.27020: proof of Maddux's 1994 flexible atom conjecture (finite integral relation algebras with a flexible atom are finitely representable); initial proof found by ChatGPT 6.3 Astra, Lean 4 formalisation",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.27020v1",
+          "publishedAt": "2026-12-16T17:33:15Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 75,
+        "technicalDepth": 70,
+        "reproducibility": 80,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 74.75. In window submission (single author Paul Winkler, TU Dresden; 3 pages). Abstract states ChatGPT 6.3 Astra found an initial proof, revised by the author, adapting a GPT-6.2 Sol construction (arXiv 2611.38718); comment says a Lean 4 formalisation is included. AgentLab did not build the Lean files; no independent expert review yet. Below 80; watch."
+    },
+    {
+      "id": "c20261217-arxiv-reckless-self-improvement",
+      "title": "arXiv 2612.27214: Reckless Self-Improvement - evaluations of whether AIs in charge of AI development take reckless risks",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.27214v1",
+          "publishedAt": "2026-12-16T18:58:06Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 80,
+        "technicalDepth": 70,
+        "reproducibility": 65,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.75. In window submission (Mazeika et al.). Abstract triage only. Below 80."
+    },
+    {
+      "id": "c20261217-arxiv-erdos-matching",
+      "title": "arXiv 2612.27190: the rainbow Erdős matching conjecture (and the Erdős matching conjecture) for k+t sufficiently large",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.27190v1",
+          "publishedAt": "2026-12-16T18:52:00Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 60,
+        "technicalDepth": 85,
+        "reproducibility": 45,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.75. In window submission, single author; abstract read. Not AI-related; no independent verification. Below 80."
+    },
+    {
+      "id": "c20261217-google-gemini-titanium",
+      "title": "Google DeepMind Gemini Titanium: dedicated frontier cybersecurity model for approved partners (Fairwind Beacon tier)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2133231054593167371",
+          "publishedAt": "2026-12-16T16:01:31Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleAI/status/2133231268032651678",
+          "publishedAt": "2026-12-16T16:02:22Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 85,
+        "technicalDepth": 60,
+        "reproducibility": 25,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.5. In window: official posts 2026-12-16T16:01:31Z; blog dated Dec 16, 2026. Blog claims 5x more verified Chromium vulnerabilities than competing models in its class, 140 previously unknown vulnerabilities, better patches in 97%+ of cases - all self-reported; access restricted to vetted partners. Below 80."
+    },
+    {
+      "id": "c20261217-google-gemini-live-duplex-1",
+      "title": "Google Gemini Live Duplex 1 (full-duplex see/listen/talk model) and Gemini Live 1",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2133291643482599751",
+          "publishedAt": "2026-12-16T20:02:17Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 80,
+        "technicalDepth": 55,
+        "reproducibility": 60,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.5. In window: official post 2026-12-16T20:02:17Z; blog dated Dec 16, 2026; available in Google AI Studio / Gemini API. Product release, self-reported quality. Below 80."
+    },
+    {
+      "id": "c20261217-arxiv-weight-space-sampling",
+      "title": "arXiv 2612.27227: Sampling a language model by perturbing its weights",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.27227v1",
+          "publishedAt": "2026-12-16T18:59:34Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 65,
+        "reproducibility": 65,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.5. In window submission. Abstract triage. Below 80."
+    },
+    {
+      "id": "c20261217-meta-muse-video2-image2",
+      "title": "Meta Muse Video 2 and Muse Image 2 media generation models",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AIatMeta/status/2133323393197887676",
+          "publishedAt": "2026-12-16T22:08:26Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 80,
+        "technicalDepth": 45,
+        "reproducibility": 50,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.5. In window: official post 2026-12-16T22:08:26Z; blog dated December 16, 2026. Product release with creator showcases; no technical report checked. Below 80."
+    },
+    {
+      "id": "c20261217-jepa-can-fail-lean",
+      "title": "jsmy-CTH/why-jepa-can-fail: paper, Lean 4 proofs and numerical checks that JEPA/LeJEPA can fail at every global optimum",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/jsmy-CTH/why-jepa-can-fail",
+          "publishedAt": "2026-12-16T17:05:51Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 7,
+        "license": null,
+        "commit": "cb374ec23c"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 60,
+        "technicalDepth": 70,
+        "reproducibility": 80,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.5. Repo created in window (2026-12-16T17:05:51Z). Lean not built by AgentLab; no review. Below 80."
+    },
+    {
+      "id": "c20261217-arxiv-etherwm",
+      "title": "arXiv 2612.26939: EtherWM - adapting 33B MiniMax-H3 into a minute-long robot world model",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.26939v1",
+          "publishedAt": "2026-12-16T16:49:08Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 70,
+        "reproducibility": 45,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.5. In window submission. Abstract triage; self-reported. Below 80."
+    },
+    {
+      "id": "c20261217-frankl-tokushige-subspaces",
+      "title": "arXiv 2612.27169: proof of the Frankl-Tokushige product conjecture for r-cross-intersecting families of subspaces",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.27169v1",
+          "publishedAt": "2026-12-16T18:43:43Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 45,
+        "technicalDepth": 80,
+        "reproducibility": 45,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.5. In window submission; not AI-related; no independent verification. Below 80."
+    },
+    {
+      "id": "c20261217-allenai-samudrace2",
+      "title": "allenai/SamudrACE2-CM4 climate emulator checkpoint on Hugging Face",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
+          "publishedAt": "2026-12-16T19:37:04Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 60,
+        "reproducibility": 70,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.75. In window: HF createdAt 2026-12-16T19:37:04Z (tracked-org listing). Model card not reviewed in depth. Below 80."
+    },
+    {
+      "id": "c20261217-paperdraw",
+      "title": "xzx34/PaperDraw: agent-operated harness for drawing research-paper figures and tables",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/xzx34/PaperDraw",
+          "publishedAt": "2026-12-16T21:50:17Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 548,
+        "license": "Apache-2.0",
+        "commit": "5de7daa9ec"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 70,
+        "technicalDepth": 50,
+        "reproducibility": 80,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.0. Repo created in window (2026-12-16T21:50:17Z), 548 stars at discovery. Tooling, not a research result. Below 80."
+    },
+    {
+      "id": "c20261217-tencent-hy-image-35",
+      "title": "Tencent Hy Image 3.5: transparent-PNG generation, series generation and more precise editing",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/TencentHunyuan/status/2133395826034794800",
+          "publishedAt": "2026-12-17T02:56:16Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 70,
+        "technicalDepth": 40,
+        "reproducibility": 40,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.0. In window official post 2026-12-17T02:56:16Z; offered via Tencent Cloud API (no open weights found). Below 80."
+    },
+    {
+      "id": "c20261217-alibaba-sparkdiffusion",
+      "title": "AlibabaResearch/SparkDiffusion repository",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+          "publishedAt": "2026-12-17T04:48:23Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 69,
+        "license": "Apache-2.0",
+        "commit": "28bd482d0f"
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 50,
+        "technicalDepth": 50,
+        "reproducibility": 70,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 52.0. Repo created in window (2026-12-17T04:48:23Z); no description at discovery. Below 80."
+    },
+    {
+      "id": "c20261217-cohere-parse-5-1",
+      "title": "Cohere Parse 5.1 document parsing model (80 languages, ~4x throughput)",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/cohere/status/2133306489943281975",
+          "publishedAt": "2026-12-16T21:01:16Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://cohere.com/blog/parse-5-1",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 60,
+        "technicalDepth": 45,
+        "reproducibility": 50,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 51.5. In window official post 2026-12-16T21:01:16Z; blog dated Dec 16, 2026. Benchmarks self-reported. Below 80."
+    },
+    {
+      "id": "c20261217-arxiv-agensh-15",
+      "title": "arXiv 2612.26966: Agensh 1.5 multi-agent harness (number of agents as a test-time scaling dimension)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.26966v1",
+          "publishedAt": "2026-12-16T17:03:53Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 50,
+        "reproducibility": 45,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 50.5. In window submission. Abstract triage. Below 80."
+    },
+    {
+      "id": "c20261217-oda-3d-world-builder",
+      "title": "Oda: agent-native 3D world builder where humans and AI agents build and operate 3D worlds",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/JofcoTero/status/2133301985445314906",
+          "publishedAt": "2026-12-16T20:43:22Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 65,
+        "technicalDepth": 40,
+        "reproducibility": 40,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.25. In window launch post 2026-12-16T20:43:22Z. Product announcement only. Below 80."
+    },
+    {
+      "id": "c20261217-cohere-north-code",
+      "title": "Cohere North Code: sovereign enterprise AI coding platform",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/cohere/status/2133571424124338343",
+          "publishedAt": "2026-12-17T14:34:02Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 60,
+        "technicalDepth": 35,
+        "reproducibility": 45,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.25. In window official post 2026-12-17T14:34:02Z. Enterprise product. Below 80."
+    },
+    {
+      "id": "c20261217-deepseek-harness-rc4",
+      "title": "deepseek-ai/deepseek-harness dsh-v0.3.0-rc.4 prerelease",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
+          "publishedAt": "2026-12-17T11:51:53Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 20,
+        "interestingness": 45,
+        "technicalDepth": 30,
+        "reproducibility": 70,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 42.25. In window prerelease. Incremental. Below 80."
+    },
+    {
+      "id": "c20261217-adk-python-2-17-0",
+      "title": "google/adk-python v2.17.0 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+          "publishedAt": "2026-12-17T00:11:34Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 15,
+        "interestingness": 35,
+        "technicalDepth": 25,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 39.25. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261217-langgraph-1-3-4",
+      "title": "langchain-ai/langgraph 1.3.4 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
+          "publishedAt": "2026-12-16T17:53:02Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 10,
+        "interestingness": 30,
+        "technicalDepth": 20,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 35.5. In window release. Incremental. Below 80."
+    },
+    {
+      "id": "c20261217-claude-code-2-1-351",
+      "title": "Claude Code v2.1.351 release",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+          "publishedAt": "2026-12-16T23:15:14Z",
+          "retrievedAt": "2026-12-18T01:31:29+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 10,
+        "interestingness": 30,
+        "technicalDepth": 20,
+        "reproducibility": 75,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 34.75. In window release (v2.1.349-351 all in window). Incremental. Below 80."
+    }
+  ]
+}
