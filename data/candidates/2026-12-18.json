@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261218-anthropic-claude-conjectures",
+  "candidates": [
+    {
+      "id": "c20261218-anthropic-claude-conjectures",
+      "title": "Anthropic 發布 Claude Conjectures：多代理自主挖掘分子生物學公開資料、開放數百項候選發現目錄、bioRxiv 預印本、VIA-align 與 1 億美元實驗補助",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.anthropic.com/conjectures",
+          "publishedAt": "2026-12-17T17:21:04Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+          "publishedAt": "2026-12-17T17:21:04Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://conjectures.claude.com/",
+          "publishedAt": "2026-12-17T17:21:04Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "other",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1",
+          "publishedAt": "2026-12-17T17:21:04Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/via-align",
+          "publishedAt": "2026-12-17T17:21:04Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 86,
+        "interestingness": 95,
+        "technicalDepth": 82,
+        "reproducibility": 76,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 85.75. Verified in-window official release (2026-12-17T17:21:04Z, 26.1k likes): open catalog of several hundred curated molecular biology conjectures (conjectures.claude.com), bioRxiv preprint (10.64898/2026.12.17.774882v1) reporting preliminary wet-lab verification of 4 conjectures, Apache-2.0 open-source protein structure aligner VIA-align v0.3.1 (anthropics/via-align), public mgdb connector (>15B proteins), and up to $100M Exploration Grant Program. Framed honestly: conjectures are unconfirmed hypotheses and the 4 lab tests are preprint-only without external replication yet."
+    },
+    {
+      "id": "c20261218-mistral-5-nemochonk",
+      "title": "Mistral AI 與 NVIDIA Nemotron Coalition 正式發布 Mistral 5 Nano（95B/7B active）與 Flash（422B/24B active）「NemoChonks」開放權重預覽模型",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "publishedAt": "2026-12-17T18:26:27Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2133629913743663493",
+          "publishedAt": "2026-12-17T18:26:27Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/NVIDIAAI/status/2133635804648128539",
+          "publishedAt": "2026-12-17T18:49:51Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "publishedAt": "2026-12-17T16:29:35Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "publishedAt": "2026-12-17T16:29:35Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "other",
+          "url": "https://artificialanalysis.ai/models/mistral-5-0-flash",
+          "publishedAt": "2026-12-18T00:00:00Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 90,
+        "technicalDepth": 78,
+        "reproducibility": 88,
+        "credibility": 92
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 84.50. Official Mistral 5 announcement (2026-12-17T18:26:27Z, 16.6k likes) & NVIDIA Nemotron Coalition confirmation (18:49Z) landed in window with full HF model cards/weights, 1M multimodal context, vLLM support, and independent Artificial Analysis v5.1 verification (Flash 37, #3/15 open >150B; Nano 33, #1/2 open 40B-150B). Modified-MIT license verified directly (commercial license required for MaaS or >$1B annual revenue). Published as second qualifying >=80 article."
+    },
+    {
+      "id": "c20261218-google-embeddinggemma-biomed",
+      "title": "Google DeepMind 發布 EmbeddingGemma for Biomedicine：基於 Gemma 4 的輕量級開放多模態生醫嵌入模型",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "publishedAt": "2026-12-17T17:00:24Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+          "publishedAt": "2026-12-17T17:00:24Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/google/embeddinggemma-biomed",
+          "publishedAt": "2026-12-17T16:52:04Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 78,
+        "technicalDepth": 76,
+        "reproducibility": 83,
+        "credibility": 89
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 77.65. Verified official open-weight release uniting medical imaging, clinical text, and single-cell gene expression under Health AI Developer Foundations license. Solid domain tool, incremental over EmbeddingGemma 2; below 80."
+    },
+    {
+      "id": "c20261218-meta-muse-realtime-voice",
+      "title": "Meta 開放 Muse Realtime Voice API：結合即時語音模型與非同步代理推理後端的低成本語音對語音系統",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://research.meta.ai/blog/muse-realtime-voice",
+          "publishedAt": "2026-12-17T18:11:25Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AIatMeta/status/2133626130967965841",
+          "publishedAt": "2026-12-17T18:11:25Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 80,
+        "technicalDepth": 72,
+        "reproducibility": 64,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 75.20. Verified official Meta Model API release with asynchronous agent delegation. Closed API without open weights and vendor-reported EVA-Bench / tau-Voice 2.0 scores; below 80."
+    },
+    {
+      "id": "c20261218-artificial-analysis-v5-1",
+      "title": "Artificial Analysis 發布 Intelligence Index v5.1：新增 FrontierPhysics 並更新 AutomationBench-AA 與 GDP.pdf",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2133923479317524905",
+          "publishedAt": "2026-12-18T13:52:58Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 66,
+        "interestingness": 82,
+        "technicalDepth": 74,
+        "reproducibility": 70,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 74.60. Important independent benchmark suite update (~3-point average score drop, top three unchanged), incremental index iteration; below 80."
+    },
+    {
+      "id": "c20261218-arxiv-2612-29160-espa",
+      "title": "ESPA (arXiv:2612.29160)：在消費級裝置上以 token 分塊與分散式推論執行兆參數模型的個人助理架構",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29160",
+          "publishedAt": "2026-12-17T17:08:15Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/papers/2612.29160",
+          "publishedAt": "2026-12-17T17:08:15Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 82,
+        "technicalDepth": 74,
+        "reproducibility": 63,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 73.45. Top in-window HF Daily Paper (58 upvotes) on local trillion-parameter serving via token chunking, but preprint-only with no verified public code repository on the abstract page; below 80."
+    },
+    {
+      "id": "c20261218-arxiv-2612-29238-worldatlas",
+      "title": "WorldAtlas (arXiv:2612.29238)：面向世界智慧（World Intelligence）的統一大規模世界模型生成基準",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29238",
+          "publishedAt": "2026-12-17T17:43:42Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/OpenEnvision/WorldAtlas",
+          "publishedAt": "2026-12-17T17:43:42Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 76,
+        "technicalDepth": 74,
+        "reproducibility": 78,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.90. Well-received world-model benchmark preprint (56 HF upvotes) with companion GitHub repo, incremental benchmark contribution; below 80."
+    },
+    {
+      "id": "c20261218-arxiv-2612-29132-recurva",
+      "title": "Recurva (arXiv:2612.29132)：透過巢狀迴圈實現顯式遞迴自我改進（Explicit Recursive Self-Improvement）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29132",
+          "publishedAt": "2026-12-17T16:56:37Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 82,
+        "technicalDepth": 73,
+        "reproducibility": 59,
+        "credibility": 58
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.25. Intriguing RSI framing (44 HF upvotes), but preprint without public code or independent replication; below 80."
+    },
+    {
+      "id": "c20261218-arxiv-2612-29072-peargo",
+      "title": "PEAR-Go (arXiv:2612.29072)：改善通用推理機器人使用代理（RUA）強化學習效率",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29072",
+          "publishedAt": "2026-12-17T16:26:37Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/czg1225/PEAR-Go",
+          "publishedAt": "2026-12-17T16:26:37Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 73,
+        "technicalDepth": 74,
+        "reproducibility": 75,
+        "credibility": 63
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.60. Robotics RL preprint addressing binary reward sparsity (39 HF upvotes) with GitHub repo; unreviewed preprint below 80."
+    },
+    {
+      "id": "c20261218-arxiv-2612-29408-autocvbench",
+      "title": "AutoCV-Bench (arXiv:2612.29408)：評估前沿模型自主建構可部署電腦視覺系統的能力",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29408",
+          "publishedAt": "2026-12-17T18:54:49Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 75,
+        "technicalDepth": 73,
+        "reproducibility": 68,
+        "credibility": 69
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.85. Autonomous CV engineering benchmark preprint (36 HF upvotes); below 80."
+    },
+    {
+      "id": "c20261218-jepa-lean4-failure",
+      "title": "Why JEPA and LeJEPA Can Fail at Every Global Optimum（jsmy-CTH/why-jepa-can-fail）：宣稱以 Lean 4 證明 JEPA/LeJEPA 在全域最佳點崩潰",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/superalesha/status/2133947211163865538",
+          "publishedAt": "2026-12-18T15:27:16Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/jsmy-CTH/why-jepa-can-fail",
+          "publishedAt": "2026-12-18T15:27:16Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 82,
+        "technicalDepth": 72,
+        "reproducibility": 68,
+        "credibility": 33
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.60. Bold theoretical claim with Lean 4 repo, but zero independent verification or Lean kernel replay by external reviewers yet; below 80."
+    },
+    {
+      "id": "c20261218-arxiv-2612-29037-directact",
+      "title": "DirectAct (arXiv:2612.29037)：無需迭代去噪即可直接預測動作區塊的確定性 VLA/WAM 動作專家",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29037",
+          "publishedAt": "2026-12-17T16:11:43Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/iPPLab/DirectAct",
+          "publishedAt": "2026-12-17T16:11:43Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 69,
+        "interestingness": 68,
+        "technicalDepth": 73,
+        "reproducibility": 74,
+        "credibility": 64
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.80. Robotics action-chunking preprint with companion code; incremental speedup over flow-matching action experts, below 80."
+    },
+    {
+      "id": "c20261218-nvidia-bionemo-agent",
+      "title": "NVIDIA 發表 BioNeMo Agent for Life Sciences 示範直播",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NVIDIAAI/status/2133608152809513215",
+          "publishedAt": "2026-12-17T16:59:58Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 64,
+        "interestingness": 72,
+        "technicalDepth": 64,
+        "reproducibility": 62,
+        "credibility": 96
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.90. Official NVIDIA demo broadcast without accompanying open benchmark or peer-reviewed paper in window; below 80."
+    },
+    {
+      "id": "c20261218-github-ftooling-fcode",
+      "title": "ftooling/fcode：原生 Rust 編碼代理框架（CLI、Ratatui TUI、Tauri v2、MCP/ACP 與 /swarm）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ftooling/fcode",
+          "publishedAt": "2026-12-17T20:32:54Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 75,
+        "technicalDepth": 68,
+        "reproducibility": 80,
+        "credibility": 56
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.95. Notable new Rust coding-agent harness (176 stars, AGPL-3.0) created in window, early-stage tooling; below 80."
+    },
+    {
+      "id": "c20261218-openai-public-benefit-report",
+      "title": "OpenAI 發布首份年度 Public Benefit Impact Report",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2133672576673026071",
+          "publishedAt": "2026-12-17T21:15:58Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 78,
+        "technicalDepth": 60,
+        "reproducibility": 70,
+        "credibility": 95
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.50. Official corporate governance and impact report (4.1k likes), not a technical AI/agent breakthrough; below 80."
+    },
+    {
+      "id": "c20261218-arxiv-2612-29130-stereograft",
+      "title": "StereoGraft (arXiv:2612.29130)：免訓練的文字轉立體影片生成（Stereo Branching）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29130",
+          "publishedAt": "2026-12-17T16:53:57Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 68,
+        "technicalDepth": 68,
+        "reproducibility": 62,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 65.90. Training-free stereo video generation preprint (15 HF upvotes); incremental video technique below 80."
+    },
+    {
+      "id": "c20261218-arxiv-2612-29360-icl-pruning",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning (arXiv:2612.29360)",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29360",
+          "publishedAt": "2026-12-17T18:41:32Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 64,
+        "interestingness": 65,
+        "technicalDepth": 70,
+        "reproducibility": 63,
+        "credibility": 63
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 65.25. Depth pruning recovery preprint (9 HF upvotes); incremental compression study below 80."
+    },
+    {
+      "id": "c20261218-x-emollick-ai-idea-clustering",
+      "title": "Wharton 實驗室研究（@emollick 分享）：不同模型家族的創意生成群聚效應與跨家族互補",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/emollick/status/2133641926641668201",
+          "publishedAt": "2026-12-17T19:14:11Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 74,
+        "technicalDepth": 62,
+        "reproducibility": 60,
+        "credibility": 61
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.40. Interesting empirical observation shared on X (729 likes), not a frontier technical breakthrough; below 80."
+    },
+    {
+      "id": "c20261218-github-gamedev-craft",
+      "title": "ndragun92/gamedev-craft：面向 AI 編碼代理的實務遊戲開發技能與指引庫",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ndragun92/gamedev-craft",
+          "publishedAt": "2026-12-17T20:44:35Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 76,
+        "credibility": 54
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.80. Curated agent skill guidelines for game development (145 stars); practical collection rather than breakthrough."
+    },
+    {
+      "id": "c20261218-github-rustify",
+      "title": "erkamyaman/rustify：使用自帶 AI 模型在 Mac 上將函式、CLI 或 HTTP 伺服器移植至 Rust 並自動驗證",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/erkamyaman/rustify",
+          "publishedAt": "2026-12-17T19:13:27Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 56,
+        "interestingness": 68,
+        "technicalDepth": 62,
+        "reproducibility": 74,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.30. New Rust porting CLI workflow (103 stars); early-stage developer utility below 80."
+    },
+    {
+      "id": "c20261218-github-nb3-pixel-scene-craft",
+      "title": "cayden970207/nb3-pixel-scene-craft：將 3D 正交灰盒或 2D 版面轉換為像素美術場景的代理工作流",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
+          "publishedAt": "2026-12-17T16:57:50Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 54,
+        "interestingness": 67,
+        "technicalDepth": 56,
+        "reproducibility": 68,
+        "credibility": 52
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.55. Niche creative workflow repo (146 stars); below 80."
+    },
+    {
+      "id": "c20261218-x-gemini-4-helium-rollout",
+      "title": "Gemini 4 Helium 傳聞於 Gemini 應用開始灰度推送（@testingcatalog 社群目擊）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/testingcatalog/status/2133948301519315264",
+          "publishedAt": "2026-12-18T15:31:36Z",
+          "retrievedAt": "2026-12-19T01:35:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 85,
+        "technicalDepth": 35,
+        "reproducibility": 40,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.75. Community rollout sighting (1,130 likes) without official Google announcement, technical card, or benchmarks inside window; below 80."
+    }
+  ]
+}

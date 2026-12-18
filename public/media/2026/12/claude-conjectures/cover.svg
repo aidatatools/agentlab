@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#1c2541"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg1)"/>
+  <g opacity="0.18" stroke="#5bc0be" stroke-width="2" fill="none">
+    <path d="M 80 120 C 260 220, 420 40, 600 140 S 940 240, 1120 120"/>
+    <path d="M 80 160 C 260 60, 420 240, 600 140 S 940 40, 1120 160"/>
+    <path d="M 80 500 C 260 580, 420 420, 600 500 S 940 580, 1120 480"/>
+  </g>
+  <rect x="64" y="64" width="230" height="36" rx="18" fill="#1f3a52" stroke="#5bc0be"/>
+  <text x="179" y="88" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#a8e6cf" text-anchor="middle">AGENTLAB · 2026-12-18</text>
+  <text x="64" y="185" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Claude Conjectures</text>
+  <text x="64" y="240" font-family="system-ui, sans-serif" font-size="28" fill="#cbd5e1">多代理自主挖掘分子生物學公開資料與 1 億美元實驗補助</text>
+  <g transform="translate(64, 295)">
+    <rect width="250" height="150" rx="14" fill="#162447" stroke="#5bc0be" stroke-width="1.5"/>
+    <text x="20" y="42" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#5bc0be">開放目錄</text>
+    <text x="20" y="80" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#ffffff">數百項猜想</text>
+    <text x="20" y="116" font-family="system-ui, sans-serif" font-size="15" fill="#94a3b8">conjectures.claude.com</text>
+  </g>
+  <g transform="translate(338, 295)">
+    <rect width="250" height="150" rx="14" fill="#162447" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="20" y="42" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#38bdf8">開源工具與資料庫</text>
+    <text x="20" y="80" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#ffffff">VIA-align &amp; mgdb</text>
+    <text x="20" y="116" font-family="system-ui, sans-serif" font-size="15" fill="#94a3b8">Apache 2.0 · 150 億+ 蛋白質</text>
+  </g>
+  <g transform="translate(612, 295)">
+    <rect width="250" height="150" rx="14" fill="#162447" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="20" y="42" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#fbbf24">bioRxiv 預印本</text>
+    <text x="20" y="80" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#ffffff">4 項初步濕實驗</text>
+    <text x="20" y="116" font-family="system-ui, sans-serif" font-size="15" fill="#94a3b8">尚未經外部獨立重複驗證</text>
+  </g>
+  <g transform="translate(886, 295)">
+    <rect width="250" height="150" rx="14" fill="#162447" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="20" y="42" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#a78bfa">研究補助</text>
+    <text x="20" y="80" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#ffffff">最高 $100M</text>
+    <text x="20" y="116" font-family="system-ui, sans-serif" font-size="15" fill="#94a3b8">徵求外部實驗室進行檢驗</text>
+  </g>
+  <text x="64" y="565" font-family="system-ui, sans-serif" font-size="15" fill="#64748b">AgentLab 原創概念示意圖（非 Anthropic 官方視覺）</text>
+</svg>
