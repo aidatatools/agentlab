@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#111d38"/>
+      <stop offset="100%" stop-color="#0f2933"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="120" r="220" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="180" cy="540" r="200" fill="#34d399" opacity="0.07"/>
+  <rect x="64" y="54" width="230" height="36" rx="18" fill="#0f2942" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="179" y="77" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#7dd3fc">AGENTLAB DAILY · 2026-12-19</text>
+  <text x="64" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="46" font-weight="800" fill="#f8fafc">Meta Muse Glimmer 1.5</text>
+  <text x="64" y="198" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="500" fill="#cbd5e1">30B 密集開放權重模型（Apache 2.0）× 本地推論引擎 muse-inference</text>
+  <rect x="64" y="226" width="220" height="4" rx="2" fill="url(#accent)"/>
+  <g transform="translate(64, 266)">
+    <rect width="516" height="218" rx="16" fill="#132238" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="26" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#7dd3fc">獨立實測：Artificial Analysis v5.1</text>
+    <text x="26" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Intelligence Index v5.1：31（&lt;50B 開放權重 #1）</text>
+    <text x="26" y="118" font-family="system-ui, -apple-system, sans-serif" font-size="17" fill="#cbd5e1">領先 Qwen4-35B-A3B（24）7 分；超越 1T+ 模型 MiMo-V2.6-Pro（27）</text>
+    <text x="26" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="17" fill="#cbd5e1">Terminal-Bench 4.1：34.8% · FrontierCode-AA 2.0：26.2%</text>
+    <text x="26" y="184" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#fbbf24">短板核實：AA-Omniscience 知識準確率 21%（拒答率 51%，幻覺率降至 34%）</text>
+  </g>
+  <g transform="translate(612, 266)">
+    <rect width="524" height="218" rx="16" fill="#10292d" stroke="#34d399" stroke-width="1.5"/>
+    <text x="26" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#6ee7b7">本地部署架構與開源交付物</text>
+    <text x="26" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="19" fill="#f8fafc">29.6B 密集 Transformer + 1.8B ViT-G/14 視覺編碼器</text>
+    <text x="26" y="118" font-family="system-ui, -apple-system, sans-serif" font-size="17" fill="#cbd5e1">1M+ Context · 原生支援文字、影像與影片輸入</text>
+    <text x="26" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="17" fill="#cbd5e1">QAD 量化：NVFP4（Blackwell）/ INT4w-INT8a + DFlash-2 2.8B 草稿器</text>
+    <text x="26" y="184" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#94a3b8">單張消費級 GPU 或 Mac 本地運行（Unsloth GGUF 實測 17GB RAM）</text>
+  </g>
+  <text x="64" y="562" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#94a3b8">AgentLab 原創概念示意圖（非 Meta AI 官方視覺）· 模型與推論引擎授權：Apache 2.0 · 評分：89.70</text>
+</svg>

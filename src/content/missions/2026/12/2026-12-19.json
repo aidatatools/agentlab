@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261219-001",
+  "date": "2026-12-19",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-19 (Asia/Taipei; UTC window 2026-12-18T16:00:00Z to 2026-12-19T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-19-20261220T0122+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 18,
+    "selectedCandidateId": "c20261219-meta-muse-glimmer-1-5",
+    "selectionScore": 89.7,
+    "rankingArtifact": "data/candidates/2026-12-19.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261219-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261219-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261219-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261219-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261219-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261219-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Checked GitHub App key presence and clean git tree on minim4; git checkout main, pull --ff-only (c384d95), created branch daily/2026-12-19",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-19T17:23:00Z",
+      "finishedAt": "2026-12-19T17:23:10Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-18T16:00:00Z to 2026-12-19T16:00:00Z: 10 X public full-archive searches + X News; arXiv export.arxiv.org API (HTTP 200, newest paper 2026-12-17T18:59:59Z, 0 in-window due to Saturday pause) and rss.arxiv.org (0 items); Hugging Face Daily Papers (0 in-window) and HF model API; GitHub trending + webSearch + direct repo checks (unauthenticated api.github.com returned HTTP 403 rate limit)",
+      "tool": "X public read tools + HTTP fetch + webSearch",
+      "status": "success",
+      "startedAt": "2026-12-19T17:24:00Z",
+      "finishedAt": "2026-12-19T17:28:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Primary-source verification: verified Meta Muse Glimmer 1.5 (@AIatMeta, HF model card meta-models/Muse-Glimmer-1.5-30B, GitHub meta-models/muse-inference, independent Artificial Analysis v5.1 score 31 & Unsloth 17GB RAM), Prime Intellect INTELLECT-4 (HF + blog + vLLM day-0), NVIDIA Nemotron-Labs Cascade-3-30B-A3B (HF + blog), Google Gemini Helium (AA v5.1), OpenAI GPT-Live-1.2 (official blog + AA τ-Voice 2.0), OpenAI x Etched blog, Anthropic expanding-safeguards-ai-research blog, and anthropics/rattle README",
+      "tool": "HTTP fetch + webFetch + X public read tools",
+      "status": "success",
+      "startedAt": "2026-12-19T17:28:00Z",
+      "finishedAt": "2026-12-19T17:31:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Wrote 18-candidate JSON (data/candidates/2026-12-19.json), published article for Meta Muse Glimmer 1.5 (89.70) with original illustrative SVG cover, and mission JSON via scripts/create_mission.py",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-19T17:31:00Z",
+      "finishedAt": "2026-12-19T17:32:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build — all passed",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-19T17:31:45Z",
+      "finishedAt": "2026-12-19T17:31:45Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-19 (base c384d95)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-19.json"
+    },
+    {
+      "id": "ev-article-1",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/meta-muse-glimmer-1-5-30b-open-weights-local-agent.md"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261219-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "18 deduplicated in-window candidates with verified primary URLs and timestamps across X, GitHub, Hugging Face, and official blogs",
+      "Verified Meta Muse Glimmer 1.5 across official announcement, Apache-2.0 HF model card (architecture, QAD NVFP4/INT4, DFlash-2), open-source muse-inference repo, and day-0 independent evaluations by Artificial Analysis (v5.1 = 31) and Unsloth (17GB RAM GGUF)",
+      "Consistently held vendor-only open-weight releases (Prime Intellect INTELLECT-4 at 79.20 and NVIDIA Cascade-3-30B-A3B at 78.40) below 80 pending independent benchmark verification, matching editorial precedent"
+    ],
+    "failures": [
+      "arXiv had 0 in-window papers due to normal Saturday announcement pause (export.arxiv.org returned HTTP 200 with newest entry 2026-12-17T18:59:59Z; rss.arxiv.org returned 0 items)",
+      "Unauthenticated GitHub REST API returned HTTP 403 rate limit from cloud IP; mitigated via raw.githubusercontent.com and webSearch verification"
+    ],
+    "lessonsLearned": [
+      "Day-0 independent evaluations from Artificial Analysis v5.1 and Unsloth cleanly separate verified breakthroughs from vendor-only benchmark claims on high-volume release days"
+    ],
+    "nextActions": [
+      "chuangtc review article on DEV and merge PR",
+      "Monitor independent benchmark verification for Prime Intellect INTELLECT-4 and NVIDIA Nemotron-Labs Cascade-3-30B-A3B"
+    ]
+  }
+}
