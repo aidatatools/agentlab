@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261219-meta-muse-glimmer-1-5",
+  "candidates": [
+    {
+      "id": "c20261219-meta-muse-glimmer-1-5",
+      "title": "Meta AI 發布 Muse Glimmer 1.5（30B 密集模型、Apache 2.0）與開源本地推論引擎 muse-inference：Artificial Analysis v5.1 達 31 分，創 50B 以下開放權重模型新高",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AIatMeta/status/2134035004175028414",
+          "publishedAt": "2026-12-18T21:16:08Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "publishedAt": "2026-12-18T21:16:08Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/meta-models/muse-inference",
+          "publishedAt": "2026-12-18T21:16:08Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "publishedAt": "2026-12-18T21:16:08Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2134039172801605859",
+          "publishedAt": "2026-12-18T21:32:41Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/UnslothAI/status/2134060308536914140",
+          "publishedAt": "2026-12-18T22:56:41Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 86,
+        "interestingness": 94,
+        "technicalDepth": 88,
+        "reproducibility": 92,
+        "credibility": 90
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 89.70. Verified in-window Apache-2.0 open-weights release (2026-12-18T21:16:08Z, 14,075 likes): ~29.6B dense multimodal model (text+image+video, 1M+ context) with QAD NVFP4/INT4 quantization, DFlash-2 (~2.8B) speculative decoding drafter, and open-source local inference engine muse-inference (PyTorch/ExecuTorch/Helion). Independently verified on day 0 by Artificial Analysis Intelligence Index v5.1 (score 31, #1 open-weights under 50B, ahead of 1T+ MiMo-V2.6-Pro 27 and Mistral Large 4 24; Terminal-Bench 4.1 34.8%, FrontierCode-AA 2.0 26.2%, AA-Briefcase 1545 Elo) and Unsloth (17GB RAM local GGUF). Honest limitation verified: AA-Omniscience accuracy is 21% (51% abstention, reducing hallucination rate from 84% to 34%)."
+    },
+    {
+      "id": "c20261219-prime-intellect-4",
+      "title": "Prime Intellect 發布 INTELLECT-4（284B/13B active、MIT 授權）：原生訓練的遞迴語言模型（RLM）與完整開源 RL 堆疊並獲 vLLM 當日支援",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/PrimeIntellect/status/2134141352564969675",
+          "publishedAt": "2026-12-19T04:18:43Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+          "publishedAt": "2026-12-19T03:58:43Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://www.primeintellect.ai/blog/intellect-4",
+          "publishedAt": "2026-12-19T04:18:43Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2134151216582304212",
+          "publishedAt": "2026-12-19T04:57:55Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 80,
+        "technicalDepth": 82,
+        "reproducibility": 84,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 79.20. Strong MIT-licensed open-weights release (284B total / 13B active MoE, 1M context, built on DeepSeek-V4-Flash-Base with prime-rl, verifiers, Prime Agent, PDF tech report, and day-0 vLLM support). Benchmarks are currently vendor-reported only without independent third-party leaderboard evaluation yet; placed on watch list below 80."
+    },
+    {
+      "id": "c20261219-nvidia-nemotron-cascade-3",
+      "title": "NVIDIA 釋出 Nemotron-Labs Cascade-3-30B-A3B（30B MoE / 3B active、OpenMDW-1.1）：以近百萬代理編碼環境訓練的開放權重模型",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "publishedAt": "2026-12-19T00:12:06Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+          "publishedAt": "2026-12-19T00:12:06Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/NeoAIForecast/status/2134096962559566333",
+          "publishedAt": "2026-12-19T01:22:20Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 78,
+        "technicalDepth": 82,
+        "reproducibility": 82,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 78.40. Open-weight 30B MoE (3B active) post-trained from NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16 with Cascade RL and MOPD across nearly 1M SWE/terminal/frontend/cybersecurity/3D environments under OpenMDW-1.1. Only vendor benchmarks available at press time; awaiting independent third-party evaluation."
+    },
+    {
+      "id": "c20261219-google-gemini-helium",
+      "title": "Google 推出 Gemini Helium：高吞吐代理與平行子代理專用模型，Artificial Analysis 實測追平 Claude Opus 5.5 且單任務成本約為三分之一",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleAI/status/2133964671229026316",
+          "publishedAt": "2026-12-18T16:36:39Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2133972228161327373",
+          "publishedAt": "2026-12-18T17:06:41Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 86,
+        "technicalDepth": 68,
+        "reproducibility": 55,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 76.15. Verified in-window Google release independently benchmarked by Artificial Analysis (matches Claude Opus 5.5 on Intelligence Index at ~1/3 cost per task, 4,136 likes). Below 80 due to closed API weights and limited architectural/reproducibility disclosure."
+    },
+    {
+      "id": "c20261219-openai-gpt-live-1-2",
+      "title": "OpenAI 發布 GPT-Live-1.2：API 原生支援全雙工即時視訊與語音輸入輸出，Artificial Analysis τ-Voice 2.0 達 89.1% 奪冠",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAIDevs/status/2133961310098583746",
+          "publishedAt": "2026-12-18T16:23:18Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "publishedAt": "2026-12-18T16:23:18Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2134039066496975193",
+          "publishedAt": "2026-12-18T21:32:16Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 88,
+        "technicalDepth": 68,
+        "reproducibility": 55,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 75.85. Verified in-window OpenAI release (9,138 likes) adding full-duplex live video input to GPT-Live API, ChatGPT, and Codex voice, independently ranked #1 on τ-Voice 2.0 (89.1%) by Artificial Analysis. Closed weights and limited architecture disclosure cap reproducibility and depth."
+    },
+    {
+      "id": "c20261219-openai-etched-mla-kernel",
+      "title": "OpenAI 與 Etched 合作展示：AI 模型於 28 小時內為未知客製晶片從零撰寫並最佳化 Kimi-K3 Gated MLA 核心至理論上限 97%",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2134053666172940345",
+          "publishedAt": "2026-12-18T22:30:17Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://openai.com/index/faster-inference-with-etched/",
+          "publishedAt": "2026-12-18T22:30:17Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 82,
+        "interestingness": 88,
+        "technicalDepth": 74,
+        "reproducibility": 45,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 75.35. High-interest joint hardware-software result (5,510 likes) showing OpenAI models generating a numerically accurate Kimi-K3 Gated MLA kernel reaching 97% of estimated roofline in 28h on Etched custom silicon outside training data. Vendor-reported blog only with no public kernel code or independent hardware audit."
+    },
+    {
+      "id": "c20261219-anthropic-safeguards-ai-research",
+      "title": "Anthropic 擴大 AI 研究防護措施：自下一代 Opus 起封鎖所有規模 LLM 預訓練研究並調降公開模型 AI 研發增速",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publishedAt": "2026-12-18T18:00:00Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/scaling01/status/2134111573098549309",
+          "publishedAt": "2026-12-19T02:20:23Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 92,
+        "technicalDepth": 68,
+        "reproducibility": 40,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.00. Major governance/safety policy shift authored by Anthropic co-founder Sam McCandlish: blocking LLM pretraining research (data, tokenizers, architectures, optimizers, scaling) starting with the next Opus model and modifying public model training since Claude Fable 5.2. High industry impact, but policy announcement rather than a reproducible technical artifact."
+    },
+    {
+      "id": "c20261219-nvidia-inferact-gb200-h200-logits",
+      "title": "NVIDIA 與 Inferact 實測 552B DeepSeek-V4.1-Flash 跨 GB200 與 H200 推論：全部 480 組完整詞表 logits 張量逐位元一致",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2134187873650065601",
+          "publishedAt": "2026-12-19T07:23:35Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 70,
+        "technicalDepth": 82,
+        "reproducibility": 68,
+        "credibility": 71
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.80. Notable systems engineering result on deterministic cross-architecture inference (GB200 vs H200) for a 552B model via vLLM/Inferact, demonstrating bit-identical full-vocabulary logits across 480 tensors."
+    },
+    {
+      "id": "c20261219-epoch-ai-distillation-131-models",
+      "title": "Epoch AI 比較 131 個 AI 模型寫作風格統計特徵，探討模型蒸餾指控之實證佐證",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/EpochAIResearch/status/2133993589546140079",
+          "publishedAt": "2026-12-18T18:31:34Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 76,
+        "technicalDepth": 74,
+        "reproducibility": 65,
+        "credibility": 71
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.65. Empirical stylometric analysis of 131 AI models by Epoch AI examining statistical output similarities relevant to model distillation allegations."
+    },
+    {
+      "id": "c20261219-openai-codex-human-oversight",
+      "title": "OpenAI 分享 AI 輔助研究之人類理解與監督早期發現：檢視研究員追蹤 Codex 決策的挑戰",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2134016302587035725",
+          "publishedAt": "2026-12-18T20:01:49Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 78,
+        "technicalDepth": 72,
+        "reproducibility": 58,
+        "credibility": 75
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.50. Official OpenAI research note (2,628 likes) sharing early findings on preserving human oversight and comprehension in Codex-assisted frontier AI research."
+    },
+    {
+      "id": "c20261219-anthropic-rattle-lang",
+      "title": "Anthropic 開源 Rattle：類 Rust 依賴型別系統程式語言，主打 AI 生成程式碼的正確性驗證與極速增量編譯",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/anthropics/rattle",
+          "publishedAt": "2026-12-18T16:15:42Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Compilethings/status/2133959398615560669",
+          "publishedAt": "2026-12-18T16:15:42Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 78,
+        "technicalDepth": 70,
+        "reproducibility": 60,
+        "credibility": 57
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 69.80. Verified public repo anthropics/rattle describing a Rust-like dependently-typed language with a self-hosted verified O3 backend aiming for 10x faster debug builds than Rust and <100ms incremental builds; early release lacking independent compiler benchmark verification."
+    },
+    {
+      "id": "c20261219-vllm-mistral-5-nemochonk-support",
+      "title": "vLLM 主分支正式支援 Mistral 5 Nano 與 Flash（NemoChonks）推論",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2134080264263602257",
+          "publishedAt": "2026-12-19T00:15:58Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 70,
+        "technicalDepth": 70,
+        "reproducibility": 80,
+        "credibility": 79
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 69.40. Production serving ecosystem milestone adding vLLM main support for Mistral 5 Nano (95B/7B) and Flash (422B/24B) pretrained with NVIDIA Nemotron Coalition."
+    },
+    {
+      "id": "c20261219-openai-skydive-windows",
+      "title": "OpenAI 宣布 Skydive（電腦操作代理）正式支援 Windows 平台",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAIDevs/status/2134039628982423836",
+          "publishedAt": "2026-12-18T21:34:30Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 64,
+        "interestingness": 84,
+        "technicalDepth": 60,
+        "reproducibility": 55,
+        "credibility": 78
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 68.25. High-engagement product announcement (14,040 likes) expanding OpenAI's Skydive computer-use capability to Windows."
+    },
+    {
+      "id": "c20261219-epoch-ai-benchmark-reviews",
+      "title": "Epoch AI 推出 Benchmark Reviews 計畫並引入 Generality Labs 進行獨立基準稽核",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/EpochAIResearch/status/2134018896420376668",
+          "publishedAt": "2026-12-18T20:12:07Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 68,
+        "technicalDepth": 68,
+        "reproducibility": 67,
+        "credibility": 76
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 66.85. Governance and evaluation-rigor initiative by Epoch AI establishing independent third-party audits of AI benchmarks."
+    },
+    {
+      "id": "c20261219-prime-intellect-nemotron-chip-design",
+      "title": "Prime Intellect 針對半導體實體晶片設計流程微調 NVIDIA Nemotron 3.5 Super VL",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/PrimeIntellect/status/2134074997283168409",
+          "publishedAt": "2026-12-18T23:55:03Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 68,
+        "technicalDepth": 68,
+        "reproducibility": 52,
+        "credibility": 67
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 65.50. Domain-specialized post-training of Nemotron 3.5 Super VL for electronic design automation (EDA) with a semiconductor customer; limited public benchmarks/weights."
+    },
+    {
+      "id": "c20261219-github-ptywright",
+      "title": "ptywright：給 AI 代理使用的終端機版 Chrome DevTools，可可靠觀測與操作 CLI/TUI 應用",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/atpaawej/ptywright",
+          "publishedAt": "2026-12-19T04:16:12Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/atpaawej/status/2134140717341815255",
+          "publishedAt": "2026-12-19T04:16:12Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 66,
+        "technicalDepth": 64,
+        "reproducibility": 69,
+        "credibility": 51
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 62.15. Practical open-source developer tool enabling AI coding agents to inspect and drive terminal/TUI applications reliably."
+    },
+    {
+      "id": "c20261219-github-memoket-kite",
+      "title": "memoket-kite：為編碼代理設計的權限分級記憶層，避免代理無限制存取私人資料",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/memoket/memoket-kite",
+          "publishedAt": "2026-12-18T19:26:34Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/KharbAnvay/status/2134007431793692887",
+          "publishedAt": "2026-12-18T19:26:34Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 56,
+        "interestingness": 64,
+        "technicalDepth": 62,
+        "reproducibility": 67,
+        "credibility": 48
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 60.05. Early open-source project addressing scoped memory permissions and privacy boundaries for coding agents."
+    },
+    {
+      "id": "c20261219-github-llm-inference-engineering",
+      "title": "llm-inference-engineering：社群整理之 LLM 推論工程學習手冊（非原創研究）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/RitOnchain/llm-inference-engineering",
+          "publishedAt": "2026-12-18T18:02:11Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/RitOnchain/status/2133986196812673194",
+          "publishedAt": "2026-12-18T18:02:11Z",
+          "retrievedAt": "2026-12-20T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 68,
+        "technicalDepth": 58,
+        "reproducibility": 60,
+        "credibility": 34
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.50. Rejected: viral curated study playbook (313 likes) rather than a novel research breakthrough or original systems implementation."
+    }
+  ]
+}
