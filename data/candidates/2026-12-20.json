@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-20",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261220-openai-bsd-family-386",
+  "candidates": [
+    {
+      "id": "c20261220-openai-bsd-family-386",
+      "title": "OpenAI 釋出 Birch 與 Swinnerton-Dyer 弱猜想（BSD 秩猜想）等四篇數學論文與 23,600 份 Lean 4 形式化證明（Family 386）：MIT 數學家 Andrew Sutherland 獨立完成 48/48 項核心驗證",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/pull/10",
+          "publishedAt": "2026-12-20T01:19:36Z",
+          "retrievedAt": "2026-12-21T01:27:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/sama/status/2134459705598894566",
+          "publishedAt": "2026-12-20T01:23:44Z",
+          "retrievedAt": "2026-12-21T01:26:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/gdb/status/2134463393884967064",
+          "publishedAt": "2026-12-20T01:38:24Z",
+          "retrievedAt": "2026-12-21T01:26:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+          "publishedAt": "2026-12-20T01:19:36Z",
+          "retrievedAt": "2026-12-21T01:26:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/openai-bsd/",
+          "publishedAt": "2026-12-20T13:19:00Z",
+          "retrievedAt": "2026-12-21T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 98,
+        "interestingness": 97,
+        "technicalDepth": 96,
+        "reproducibility": 95,
+        "credibility": 90
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 96.10. Verified in-window release: OpenAI merged PR #10 (commit 25d68c071b4859f800ddbe07a3d51f37830104d2) into openai/math at 2026-12-20T01:19:36Z (+3,761,776 lines across 23,659 files, including 23,600 Lean 4 files and 4 manuscripts totaling ~2,569 pages covering weak BSD over Q, finiteness of Tate-Shafarevich groups, elliptic curve RH, and Tate conjecture for divisors / function-field BSD). Independently verified within hours on isolated machines by MIT mathematician Andrew Sutherland (https://math.mit.edu/~drew/openai-bsd/, verdicts 04:00-06:30 UTC, page updated 13:19 UTC): 19,775 Lean modules (2,266,284 code lines) compiled under Lean v4.34.1 / Mathlib v4.34.1, passing 48/48 checks across 6 challenges (BSD, ShaFiniteness, ShaAV, FunctionFieldBSD, TateDivisorsSurface, plus extracted EllipticRH) using comparator, con-leche, con-ron, Lean paranoid, and nanoda with only standard axioms (propext, Classical.choice, Quot.sound). Honest caveats preserved: leading-coefficient strong BSD over Q and higher symmetric powers are not formalized, and human number-theorist peer review of the Mathlib statement definitions and LaTeX manuscripts is still pending."
+    },
+    {
+      "id": "c20261220-nvidia-noca-x-promo",
+      "title": "NVIDIA AI 於 X 推廣 NVIDIA-Labs Open Computer Agent (NOCA) 五項模型外安全控制框架（原始釋出為 12/16–12/18，不在本窗口內）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NVIDIAAI/status/2134419454968971293",
+          "publishedAt": "2026-12-19T22:43:48Z",
+          "retrievedAt": "2026-12-21T01:26:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope",
+          "publishedAt": "2026-12-18T00:00:00Z",
+          "retrievedAt": "2026-12-21T01:27:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "publishedAt": "2026-12-16T19:56:04Z",
+          "retrievedAt": "2026-12-21T01:27:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 78,
+        "technicalDepth": 76,
+        "reproducibility": 80,
+        "credibility": 86
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 76.90, rejected as out-of-window primary release. While @NVIDIAAI posted on X at 2026-12-19T22:43:48Z (6,039 likes), primary-source verification confirmed NVIDIA/NOCA v0.0.1 was released 2026-12-16T19:56:04Z and the NVIDIA Research blog post was dated Dec 18, 2026."
+    },
+    {
+      "id": "c20261220-pretrain-index",
+      "title": "Sudhendra/pretrain-index：Markdown 優先的前沿模型預訓練知識庫與輕量圖譜（354 份規格、24 個前沿實驗室算力群與 MCP 介面）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Sudhendra/pretrain-index",
+          "publishedAt": "2026-12-19T21:14:14Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 64,
+        "interestingness": 78,
+        "technicalDepth": 72,
+        "reproducibility": 82,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.80. Fast-growing GitHub repository (400 stars within 24h) curating 354 pre-training specs, 1,450 graph edges, and 24 frontier lab fleets with REST/Scalar API and MCP support. Useful open reference dataset, but curated knowledge base rather than a new research or engineering breakthrough."
+    },
+    {
+      "id": "c20261220-box-adb",
+      "title": "bizbox-asia/box-adb：以 Rust 重寫的 ADB 工具與 30 個行動裝置 AI 代理 MCP 工具，主打結構化 UI 樹與熱連線加速",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/bizbox-asia/box-adb",
+          "publishedAt": "2026-12-20T03:15:28Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 66,
+        "interestingness": 76,
+        "technicalDepth": 75,
+        "reproducibility": 78,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.30. Rust rewrite of ADB exposing warm sessions, structured UI trees, UTF-8 input, and 30 MCP tools for mobile GUI agents (74 stars). Claimed 483x speedup is self-reported and lacks independent benchmark verification."
+    },
+    {
+      "id": "c20261220-blackadder-vulkan",
+      "title": "darkfibr/blackadder：針對 AMD RDNA2 / Mesa RADV 打造的 C++17 + Vulkan 1.2 裸機 LLM 推論引擎（單張 16GB RX 6800 XT 執行 Muse-Glimmer-1.5-30B）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/darkfibr/blackadder",
+          "publishedAt": "2026-12-20T01:25:51Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 74,
+        "technicalDepth": 78,
+        "reproducibility": 72,
+        "credibility": 66
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.90. Bare-metal C++17 + Vulkan 1.2 inference engine targeting AMD RDNA2/Mesa RADV with zero CUDA/Python, reporting 441 tok/s prefill and 61.5 tok/s speculative decode on 4-bit Muse-Glimmer-1.5-30B on RX 6800 XT (23 stars). Impressive systems engineering, but early single-author fork without independent reproduction."
+    },
+    {
+      "id": "c20261220-pyroclast-hip",
+      "title": "AlienTekOrigin/Pyroclast：從零以 Rust/HIP 編寫的 NemoChonk Nano 95B 推論引擎（支援 RX 7900 XTX 頁鎖定專家卸載）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/AlienTekOrigin/Pyroclast",
+          "publishedAt": "2026-12-20T01:11:35Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 66,
+        "interestingness": 72,
+        "technicalDepth": 77,
+        "reproducibility": 70,
+        "credibility": 65
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.20. Custom Rust/HIP MoE offloading engine enabling 53GB Mistral NemoChonk Nano 95B on a single RX 7900 XTX via page-locked experts and CPU/GPU split (10 stars). Technically interesting niche engine, unverified externally."
+    },
+    {
+      "id": "c20261220-rasbt-muse-glimmer-arch",
+      "title": "Sebastian Raschka 發表 Meta Muse Glimmer 1.5 架構對比圖解（分析與 Glimmer 1.0 及 Qwen4 之差異）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/rasbt/status/2134631401547002050",
+          "publishedAt": "2026-12-20T12:46:00Z",
+          "retrievedAt": "2026-12-21T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 74,
+        "technicalDepth": 74,
+        "reproducibility": 70,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 68.90. Credible technical explainer by Sebastian Raschka (576 likes) highlighting that Muse Glimmer 1.5 retains the 1.0 architecture while scaling context and training; secondary analysis of a release already covered in 2026-12-19."
+    },
+    {
+      "id": "c20261220-irodori-tts-server",
+      "title": "w-okada/irodori-tts-server：免 Python / PyTorch 的純 C++ Irodori-TTS v5-Small 桌面與 OpenAI 相容推論伺服器",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/w-okada/irodori-tts-server",
+          "publishedAt": "2026-12-19T19:39:42Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 68,
+        "technicalDepth": 72,
+        "reproducibility": 78,
+        "credibility": 76
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 68.70. Standalone C++ inference server and desktop app for Japanese Irodori-TTS v5-Small with REST/WebSocket/OpenAI-compatible APIs by a known open-source voice developer (w-okada). Practical local TTS engineering, below breakthrough threshold."
+    },
+    {
+      "id": "c20261220-printer-trading-agents",
+      "title": "Naton1/printer：長駐型自主 LLM 交易代理自託管執行環境（支援 Alpaca 與 Kalshi 風控工具）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Naton1/printer",
+          "publishedAt": "2026-12-19T18:49:12Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 72,
+        "technicalDepth": 66,
+        "reproducibility": 74,
+        "credibility": 66
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 66.30. Self-hosted runtime for long-lived autonomous LLM trading agents with memory, wake scheduling, and risk-checked order tools (47 stars). Interesting application framework, no benchmarked research contribution."
+    },
+    {
+      "id": "c20261220-whales2human",
+      "title": "DenisSergeevitch/whales2human：開放式抹香鯨通訊 AI 代理協作研究儲存庫",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/DenisSergeevitch/whales2human",
+          "publishedAt": "2026-12-20T11:37:39Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 75,
+        "technicalDepth": 62,
+        "reproducibility": 68,
+        "credibility": 60
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 65.95. Open collaborative AI research workflow inviting coding agents to test predictions on sperm whale communication datasets (43 stars). Creative citizen-science agent setup, early stage without peer-reviewed findings."
+    },
+    {
+      "id": "c20261220-beanmic-macos",
+      "title": "forrestchang/beanmic：將 Anker soundcore Work（飛書 AI 錄音豆）轉為 macOS 即時 48 kHz 外接麥克風",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/forrestchang/beanmic",
+          "publishedAt": "2026-12-20T07:20:48Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 52,
+        "interestingness": 68,
+        "technicalDepth": 66,
+        "reproducibility": 74,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 63.70. Neat hardware reverse-engineering utility turning an AI voice recorder into a 48 kHz macOS mic (53 stars), outside core AI research breakthrough scope."
+    },
+    {
+      "id": "c20261220-openai-skydive-windows",
+      "title": "Sam Altman 宣布 OpenAI Skydive 登陸 Windows 並於假期期間開放部分 Plus 用戶存取",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/sama/status/2134404866571399541",
+          "publishedAt": "2026-12-19T21:45:50Z",
+          "retrievedAt": "2026-12-21T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 76,
+        "technicalDepth": 55,
+        "reproducibility": 50,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 63.30. Product availability update (6,352 likes) expanding Skydive to Windows and Plus users over the holidays; no accompanying technical paper, benchmarks, or open-source release."
+    },
+    {
+      "id": "c20261220-claude-code-73-agents",
+      "title": "outsidejaguarhope/Claude-Code-73-agents：73 個分工角色之 Claude Code 代理設定集合",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/outsidejaguarhope/Claude-Code-73-agents",
+          "publishedAt": "2026-12-19T18:44:19Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 48,
+        "interestingness": 66,
+        "technicalDepth": 54,
+        "reproducibility": 76,
+        "credibility": 62
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 59.30. Community prompt/agent role collection (72 stars) without novel architecture or empirical evaluation."
+    },
+    {
+      "id": "c20261220-truthbenchmark",
+      "title": "yunjingyu/TruthBenchmark：針對 OpenAI 相容端點設計的 200 題 LLM 準確率、Token 消耗與延遲比較工具",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/yunjingyu/TruthBenchmark",
+          "publishedAt": "2026-12-20T02:14:05Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 48,
+        "interestingness": 60,
+        "technicalDepth": 58,
+        "reproducibility": 74,
+        "credibility": 62
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 58.30. Lightweight 200-question OpenAI-compatible evaluation harness (19 stars); small scale, not a major benchmark release."
+    },
+    {
+      "id": "c20261220-vreauestimare-mcp",
+      "title": "vreauestimare/vreauestimare-mcp：羅馬尼亞企業查詢開源 MCP 伺服器",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/vreauestimare/vreauestimare-mcp",
+          "publishedAt": "2026-12-19T18:06:15Z",
+          "retrievedAt": "2026-12-21T01:25:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 58,
+        "technicalDepth": 60,
+        "reproducibility": 76,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 58.20. Domain-specific regional business directory MCP server (72 stars); narrow utility, below threshold."
+    },
+    {
+      "id": "c20261220-ecdlpio-agent-pool",
+      "title": "@ecdlpio：以多 AI 代理透過 REST API 沙盒協作探索橢圓曲線離散對數問題（ECDLP）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/dens_club/status/2134614014722511223",
+          "publishedAt": "2026-12-20T11:36:54Z",
+          "retrievedAt": "2026-12-21T01:26:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/DEXKING001/status/2134554447606878491",
+          "publishedAt": "2026-12-20T07:40:13Z",
+          "retrievedAt": "2026-12-21T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 52,
+        "interestingness": 64,
+        "technicalDepth": 58,
+        "reproducibility": 55,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.45, rejected. Crypto-adjacent promotional X posts describing an agent solver queue for ECDLP without verified primary research results, code audit, or mathematical breakthrough."
+    }
+  ]
+}

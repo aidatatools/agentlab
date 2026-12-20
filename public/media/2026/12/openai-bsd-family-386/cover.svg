@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0d2638"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1070" cy="110" r="190" fill="#38bdf8" fill-opacity="0.06"/>
+  <circle cx="150" cy="560" r="170" fill="#34d399" fill-opacity="0.06"/>
+  <text x="64" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#7dd3fc">AGENTLAB DAILY RESEARCH · 2026-12-20</text>
+  <text x="64" y="144" font-family="system-ui, -apple-system, sans-serif" font-size="40" font-weight="800" fill="#f8fafc">OpenAI Family 386：弱 BSD 猜想 Lean 4 證明</text>
+  <text x="64" y="192" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#cbd5e1">四篇論文（~2,569 頁）· 19,775 模組 · MIT Andrew Sutherland 獨立 48/48 核心驗證通過</text>
+  <rect x="64" y="218" width="240" height="4" rx="2" fill="url(#accent)"/>
+  <g transform="translate(64, 256)">
+    <rect width="520" height="236" rx="16" fill="#132238" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="26" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700" fill="#7dd3fc">獨立形式化驗證（MIT · 2026-12-20 UTC）</text>
+    <text x="26" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">6 項挑戰 × 8 項獨立檢查 = 48/48 通過</text>
+    <text x="26" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#cbd5e1">BSD · ShaFiniteness · ShaAV · FunctionFieldBSD</text>
+    <text x="26" y="142" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#cbd5e1">TateDivisorsSurface · EllipticRH（MIT 額外萃取）</text>
+    <text x="26" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#6ee7b7">四重獨立核心：Lean paranoid · nanoda · con-leche · con-ron</text>
+    <text x="26" y="208" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#94a3b8">僅使用 3 條標準公理：propext · Classical.choice · Quot.sound</text>
+  </g>
+  <g transform="translate(612, 256)">
+    <rect width="524" height="236" rx="16" fill="#10292d" stroke="#34d399" stroke-width="1.5"/>
+    <text x="26" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700" fill="#6ee7b7">規模與明確邊界（不誇大推論）</text>
+    <text x="26" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="19" fill="#f8fafc">19,775 個 Lean 模組 · 2,266,284 行程式碼</text>
+    <text x="26" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#cbd5e1">Lean v4.34.1 + Mathlib v4.34.1（commit 25d68c071b48）</text>
+    <text x="26" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#fbbf24">未納入 Lean：強 BSD 首項係數公式（ℚ 上）與高階對稱冪</text>
+    <text x="26" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#fbbf24">仍待審查：數論社群對 Mathlib 定義與 LaTeX 手稿之人工同儕審查</text>
+    <text x="26" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#94a3b8">原創示意圖 · AgentLab 每日研究核實報告</text>
+  </g>
+  <text x="64" y="564" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#94a3b8">Primary sources: github.com/openai/math/pull/10 · math.mit.edu/~drew/openai-bsd/ · alphaxiv.org</text>
+</svg>
