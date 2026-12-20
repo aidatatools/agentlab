@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261220-001",
+  "date": "2026-12-20",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-20 (Asia/Taipei; UTC window 2026-12-19T16:00:00Z to 2026-12-20T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-20-20261221T0123+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 16,
+    "selectedCandidateId": "c20261220-openai-bsd-family-386",
+    "selectionScore": 96.1,
+    "rankingArtifact": "data/candidates/2026-12-20.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261220-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261220-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261220-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261220-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261220-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261220-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Checked GitHub App key presence and clean git tree on minim4; git checkout main, pull --ff-only (7741f8c), created branch daily/2026-12-20",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-20T17:24:00Z",
+      "finishedAt": "2026-12-20T17:24:15Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-19T16:00:00Z to 2026-12-20T16:00:00Z: 11 X public full-archive searches; GitHub Search REST API (HTTP 200 for created in-window repos; subsequent unauthenticated /repos/ calls hit HTTP 403 rate limit and were verified via webFetch & raw.githubusercontent.com); arXiv export.arxiv.org API (HTTP 200, newest paper 2026-12-17T18:59:59Z, 0 in-window due to Sunday pause) and rss.arxiv.org (0 items); Hugging Face trending models API (0 new frontier releases in-window)",
+      "tool": "X public read tools + HTTP fetch + webSearch",
+      "status": "success",
+      "startedAt": "2026-12-20T17:25:00Z",
+      "finishedAt": "2026-12-20T17:28:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Primary-source verification: verified OpenAI openai/math PR #10 (commit 25d68c071b4859f800ddbe07a3d51f37830104d2, 23,600 Lean files, 4 manuscripts), alphaXiv BSD abstract, @sama/@gdb posts, and independent MIT verification by Andrew Sutherland (math.mit.edu/~drew/openai-bsd/: 19,775 modules, 2,266,284 code lines, 48/48 checks exit 0 across 6 challenges and 4 independent kernels with standard axioms only). Verified NVIDIA/NOCA v0.0.1 (2026-12-16) and research blog (2026-12-18) were out-of-window; verified top GitHub READMEs (pretrain-index, box-adb, blackadder, Pyroclast, printer, whales2human, irodori-tts-server)",
+      "tool": "HTTP fetch + webFetch + X public read tools",
+      "status": "success",
+      "startedAt": "2026-12-20T17:27:00Z",
+      "finishedAt": "2026-12-20T17:30:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Wrote 16-candidate JSON (data/candidates/2026-12-20.json), published article for OpenAI Family 386 weak BSD Lean 4 proof (96.10) with original illustrative SVG cover, and mission JSON via scripts/create_mission.py",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-20T17:30:00Z",
+      "finishedAt": "2026-12-20T17:31:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build — all passed",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-20T17:31:00Z",
+      "finishedAt": "2026-12-20T17:32:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-20 (base 7741f8c)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-20.json"
+    },
+    {
+      "id": "ev-article-1",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/openai-bsd-rank-conjecture-lean4-family-386.md"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261220-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "16 deduplicated candidates across X, GitHub, and official/academic primary sources with verified URLs and timestamps",
+      "Verified OpenAI Family 386 weak BSD Lean 4 proof directly against openai/math PR #10 and Andrew Sutherland's MIT independent verification page (48/48 checks across 6 challenges and 4 kernels, standard axioms only)",
+      "Caught and rejected out-of-window NVIDIA/NOCA X promotion (v0.0.1 released Dec 16, research blog Dec 18) via primary-source timestamp check"
+    ],
+    "failures": [
+      "arXiv had 0 in-window papers due to normal Sunday announcement pause (export.arxiv.org returned HTTP 200 with newest entry 2026-12-17T18:59:59Z; rss.arxiv.org returned 0 items)",
+      "Secondary unauthenticated api.github.com/repos/* requests hit HTTP 403 rate limit from cloud IP; mitigated via webFetch on GitHub PR pages and raw.githubusercontent.com"
+    ],
+    "lessonsLearned": [
+      "Checking independent academic verification pages (e.g., Andrew Sutherland's MIT Lean export checks) within the same day cleanly distinguishes machine-checked formal proofs from unverified preprint claims"
+    ],
+    "nextActions": [
+      "chuangtc review article on DEV and merge PR",
+      "Monitor number-theory community review of Mathlib L-series definitions and human peer review of OpenAI Family 386 manuscripts"
+    ]
+  }
+}
