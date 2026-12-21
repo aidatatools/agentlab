@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261221-001",
+  "date": "2026-12-21",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-21 (Asia/Taipei; UTC window 2026-12-20T16:00:00Z to 2026-12-21T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-21-20261222T0117+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 20,
+    "selectedCandidateId": "c20261221-openai-voyager-gpt-ada-jillclimb",
+    "selectionScore": 87.25,
+    "rankingArtifact": "data/candidates/2026-12-21.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261221-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261221-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261221-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261221-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261221-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261221-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Checked GitHub App key presence and clean git tree on minim4; git checkout main, pull --ff-only (3c471f7), created branch daily/2026-12-21",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-21T17:18:00Z",
+      "finishedAt": "2026-12-21T17:18:20Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-20T16:00:00Z to 2026-12-21T16:00:00Z: 10 X public full-archive searches & X news search; GitHub Search REST API (HTTP 200; filtered out automated Agent-Skills/Abitmodels star-farm spam rings); arXiv export.arxiv.org returned HTTP 429 so used rss.arxiv.org (123 cs.AI+cs.LG+cs.CL+cs.RO + 121 cs.CV = 244 Monday Dec 21 announced papers) plus abs-page checks; Hugging Face Daily Papers (2026-12-21) & trending models API",
+      "tool": "X public read tools + HTTP fetch + webSearch",
+      "status": "success",
+      "startedAt": "2026-12-21T17:19:00Z",
+      "finishedAt": "2026-12-21T17:23:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Primary-source verification: fetched openai.com/index/voyager/, verified openai/jillclimb README, Apache-2.0 LICENSE, and commits atom (0ebfe1c at 2026-12-21T13:14:57Z), @OpenAI/@sama/@gdb posts, and SemiAnalysis GDPx/AgentX claims; verified Google DeepMind gemini-4-accelerating-science blog HTML datePublished was 2026-12-15T17:30:00Z and pmhayden/passive-quantum-memory initial commit was 2026-11-16T11:25:07Z (rejected as out-of-window); verified Biological Computing Co. mischief 2 PR Newswire (Dec 21 09:00 ET) and top arXiv abs pages",
+      "tool": "HTTP fetch + webFetch + webSearch",
+      "status": "success",
+      "startedAt": "2026-12-21T17:21:00Z",
+      "finishedAt": "2026-12-21T17:25:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Wrote 20-candidate JSON (data/candidates/2026-12-21.json), published article for OpenAI Voyager & GPT-Ada + openai/jillclimb (87.25) with original illustrative SVG cover, and generated/updated mission JSON via scripts/create_mission.py",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-21T17:26:00Z",
+      "finishedAt": "2026-12-21T17:27:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build — all passed",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-21T17:27:00Z",
+      "finishedAt": "2026-12-21T17:28:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-21 (base 3c471f7)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-21.json"
+    },
+    {
+      "id": "ev-article-1",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/openai-voyager-gpt-ada-jillclimb.md"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261221-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "20 deduplicated candidates across X, GitHub, arXiv, and official primary sources with verified URLs and timestamps",
+      "Verified OpenAI Voyager & GPT-Ada announcement alongside Apache-2.0 open-source openai/jillclimb (commit 0ebfe1c) and SemiAnalysis GDPx/AgentX benchmarks while scoring reproducibility conservatively (66) due to invite-only model access",
+      "Caught and rejected out-of-window Google DeepMind Gemini 4 for Science X promotion (blog datePublished 2026-12-15, pmhayden/passive-quantum-memory initial commit 2026-11-16) and filtered GitHub star-farm spam rings"
+    ],
+    "failures": [
+      "export.arxiv.org API returned HTTP 429; mitigated via rss.arxiv.org (244 Monday Dec 21 announced papers) and direct arxiv.org/abs/* checks",
+      "Secondary unauthenticated api.github.com/repos/* requests hit HTTP 403 rate limit; mitigated via raw.githubusercontent.com and GitHub commits.atom feeds"
+    ],
+    "lessonsLearned": [
+      "Always verify HTML datePublished metadata on corporate blogs when a lab promotes a research showcase on X, as dateModified can match the promotion day while the original post is out of window"
+    ],
+    "nextActions": [
+      "chuangtc review article on DEV and merge PR",
+      "Monitor independent security/benchmark audits of openai/jillclimb and any public release of GPT-Ada kernel or RTL artifacts"
+    ]
+  }
+}

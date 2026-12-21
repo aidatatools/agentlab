@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-21",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261221-openai-voyager-gpt-ada-jillclimb",
+  "candidates": [
+    {
+      "id": "c20261221-openai-voyager-gpt-ada-jillclimb",
+      "title": "OpenAI 推出 Voyager 前沿研究合作計畫與首款模型 GPT-Ada，並開源由 70 個代理 2 天打造的純安全 Rust JS/Wasm 引擎 openai/jillclimb",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://openai.com/index/voyager/",
+          "publishedAt": "2026-12-21T14:08:00Z",
+          "retrievedAt": "2026-12-22T01:21:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2135014448427565210",
+          "publishedAt": "2026-12-21T14:08:05Z",
+          "retrievedAt": "2026-12-22T01:19:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/jillclimb",
+          "publishedAt": "2026-12-21T13:14:57Z",
+          "retrievedAt": "2026-12-22T01:23:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/sama/status/2135018874408239401",
+          "publishedAt": "2026-12-21T14:25:41Z",
+          "retrievedAt": "2026-12-22T01:20:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/gdb/status/2135039666764259504",
+          "publishedAt": "2026-12-21T15:48:18Z",
+          "retrievedAt": "2026-12-22T01:20:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 90,
+        "interestingness": 95,
+        "technicalDepth": 88,
+        "reproducibility": 66,
+        "credibility": 90
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 87.25. Verified in-window release (2026-12-21T14:08:05Z, 31.9k likes on @OpenAI). OpenAI launched Voyager (invite-only frontier partner program) and GPT-Ada with concrete engineering benchmarks: 64-bit RV64GC out-of-order RISC-V CPU RTL passing Spike simulation at 90% success rate and 5.0x reference throughput (vs 2.1x GPT-6.3 Astra); SemiAnalysis GDPx chip design score 37.1 (>2x Claude Fable 5.2 at 15.6); SemiAnalysis-validated AgentX 1.0 GPU kernel optimization on Kimi K3.1-Pro (NVIDIA GB300 NVL72 & AMD MI355X) cutting $100M hardware bill to as low as $28M; and open-sourced Apache-2.0 openai/jillclimb (commit 0ebfe1c at 2026-12-21T13:14:57Z), an experimental #![forbid(unsafe_code)] #![no_std] safe-Rust JS+Wasm runtime built in 2 days by ~70 GPT-Ada agents (~3,000 agent-hours) passing 98%+ of 99,162 tests. Reproducibility scored conservatively (66) because GPT-Ada weights and general API remain invite-only."
+    },
+    {
+      "id": "c20261221-gdm-gemini4-science-antigravity",
+      "title": "Google DeepMind 彙整 Gemini 4 於 Antigravity 加速科學研究案例（含 Patrick Hayden 3D 被動量子記憶體 Lean 4 證明、9/10 開源模擬器加速與 800+ 酵素設計）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "publishedAt": "2026-12-15T17:30:00Z",
+          "retrievedAt": "2026-12-22T01:22:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/pmhayden/passive-quantum-memory",
+          "publishedAt": "2026-11-16T11:25:07Z",
+          "retrievedAt": "2026-12-22T01:23:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2135015329130844295",
+          "publishedAt": "2026-12-21T14:11:35Z",
+          "retrievedAt": "2026-12-22T01:19:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 88,
+        "interestingness": 86,
+        "technicalDepth": 88,
+        "reproducibility": 82,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "OUT OF WINDOW (weighted 86.80, rejected for eligibility). Although @GoogleDeepMind promoted the thread at 2026-12-21T14:11:35Z and updated blog metadata at 2026-12-21T13:21:34Z, primary-source HTML metadata confirms datePublished is 2026-12-15T17:30:00+00:00 and pmhayden/passive-quantum-memory initial commit was 2026-11-16T11:25:07Z."
+    },
+    {
+      "id": "c20261221-github-nemosand-engram-grafting",
+      "title": "RNA4219/NemoSand：零拷貝跨分詞器、跨架構條件記憶體（Engram）嫁接至凍結 LLM（DeepSeek-V4.1 → NemoChonk-Nano-95B）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/RNA4219/NemoSand",
+          "publishedAt": "2026-12-20T22:17:08Z",
+          "retrievedAt": "2026-12-22T01:21:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 72,
+        "technicalDepth": 80,
+        "reproducibility": 78,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 75.30 (<80). Interesting open-source architecture experiment (86 stars within hours of creation at 2026-12-20T22:17:08Z) demonstrating zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs, but lacks independent benchmark verification."
+    },
+    {
+      "id": "c20261221-arxiv-2612-29520-posttraining-world-models",
+      "title": "Post-training World Models for Control（arXiv:2612.29520，Oxford/FLAIR）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29520",
+          "publishedAt": "2026-12-21T05:00:00Z",
+          "retrievedAt": "2026-12-22T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 73,
+        "technicalDepth": 80,
+        "reproducibility": 70,
+        "credibility": 80
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 75.25 (<80). Announced in arXiv Mon Dec 21 mailing (submitted 17 Dec 2026) by Capuano, Posner, Henriques, Foerster et al. Investigates post-training JEPA world models for control. Preprint without independent replication yet."
+    },
+    {
+      "id": "c20261221-arxiv-2612-29491-web2longtraj",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training（arXiv:2612.29491）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29491",
+          "publishedAt": "2026-12-21T05:00:00Z",
+          "retrievedAt": "2026-12-22T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 73,
+        "interestingness": 75,
+        "technicalDepth": 77,
+        "reproducibility": 68,
+        "credibility": 76
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.85 (<80). Announced in arXiv Mon Dec 21 mailing and gained 32 upvotes on Hugging Face Daily Papers (2026-12-21). Synthesizes long-horizon agent trajectories from natural web corpora for mid-training; preprint without independent replication."
+    },
+    {
+      "id": "c20261221-mistral-voxtral-mini-tts-3-1",
+      "title": "Mistral voxtral-mini-tts-3-1 於 Artificial Analysis Provider Voice Arena 躍升第 3 名",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2135012464362402054",
+          "publishedAt": "2026-12-21T14:00:12Z",
+          "retrievedAt": "2026-12-22T01:20:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 74,
+        "technicalDepth": 72,
+        "reproducibility": 74,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.60 (<80). Independent Artificial Analysis benchmark result showing Mistral's voxtral-mini-tts-3-1 jumping from #23 (Voxtral 3 TTS) to #3 Provider Voice (#2 US English, #3 UK English). Strong incremental TTS jump but not a paradigm breakthrough."
+    },
+    {
+      "id": "c20261221-arxiv-2612-29497-targeted-rl-programmatic",
+      "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration（arXiv:2612.29497）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29497",
+          "publishedAt": "2026-12-21T05:00:00Z",
+          "retrievedAt": "2026-12-22T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 70,
+        "technicalDepth": 78,
+        "reproducibility": 68,
+        "credibility": 78
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.70 (<80). Announced in arXiv Mon Dec 21 mailing (Bowen Li, Sebastian Scherer, Jonathan Francis, Tom Silver et al.). Combines agentic programmatic exploration with targeted RL; preprint."
+    },
+    {
+      "id": "c20261221-arxiv-2612-29567-triad-ar-diffusion",
+      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model（arXiv:2612.29567）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29567",
+          "publishedAt": "2026-12-21T05:00:00Z",
+          "retrievedAt": "2026-12-22T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 72,
+        "technicalDepth": 76,
+        "reproducibility": 66,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.70 (<80). Announced in arXiv Mon Dec 21 mailing. Proposes a tri-mode autoregressive-diffusion hybrid language model; preprint."
+    },
+    {
+      "id": "c20261221-arxiv-2612-29536-hyper-dynamic-manipulation",
+      "title": "Hyper-Dynamic Robot Manipulation（arXiv:2612.29536）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29536",
+          "publishedAt": "2026-12-21T05:00:00Z",
+          "retrievedAt": "2026-12-22T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 72,
+        "technicalDepth": 76,
+        "reproducibility": 68,
+        "credibility": 76
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.60 (<80). Announced in arXiv Mon Dec 21 mailing (Zhenyang Feng, Jimin Heo, Erik Sudderth, Unnat Jain). Advances high-speed dynamic robotic manipulation; preprint."
+    },
+    {
+      "id": "c20261221-arxiv-2612-29462-ttt-stored-targets",
+      "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training（arXiv:2612.29462）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29462",
+          "publishedAt": "2026-12-21T05:00:00Z",
+          "retrievedAt": "2026-12-22T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 71,
+        "interestingness": 69,
+        "technicalDepth": 77,
+        "reproducibility": 70,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.85 (<80). Announced in arXiv Mon Dec 21 mailing (Haoran Xu). Analyzes interference among stored targets during test-time training; preprint."
+    },
+    {
+      "id": "c20261221-arxiv-2612-29452-glassbox-small-llms",
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning（arXiv:2612.29452）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29452",
+          "publishedAt": "2026-12-21T05:00:00Z",
+          "retrievedAt": "2026-12-22T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 70,
+        "technicalDepth": 75,
+        "reproducibility": 70,
+        "credibility": 77
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.70 (<80). Announced in arXiv Mon Dec 21 mailing (Mingyu Jin, Jesse Thomason, Julian McAuley et al.). Uses internal probes on small LLMs to improve verification and reasoning; preprint."
+    },
+    {
+      "id": "c20261221-tbc-mischief-2-video",
+      "title": "The Biological Computing Co. 發表 mischief 2：基於 MiniMax H3 與活體神經元啟發振盪適配器，宣稱影片生成加速 14 倍、每秒 0.02 美元",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.prnewswire.com/news-releases/the-biological-computing-co-launches-mischief-2-delivering-14x-faster-ai-video-generation-through-discoveries-from-living-neurons-302972502.html",
+          "publishedAt": "2026-12-21T14:00:00Z",
+          "retrievedAt": "2026-12-22T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 80,
+        "technicalDepth": 68,
+        "reproducibility": 50,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.70 (<80). In-window press release (Dec 21, 2026 09:00 ET = 14:00Z). Claims 14x speedup / 93% less GPU time over MiniMax H3 reference on 8xH100 (5s 768p+audio in 4s, $0.02/s), but closed weights, vendor self-reported benchmarks only, and no peer-reviewed paper or independent eval."
+    },
+    {
+      "id": "c20261221-arxiv-2612-29539-stage-wam",
+      "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models（arXiv:2612.29539）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.29539",
+          "publishedAt": "2026-12-21T05:00:00Z",
+          "retrievedAt": "2026-12-22T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 68,
+        "technicalDepth": 74,
+        "reproducibility": 66,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.10 (<80). Announced in arXiv Mon Dec 21 mailing. Continual robot learning with hierarchical generative replay for world action models; preprint."
+    },
+    {
+      "id": "c20261221-github-deegolol-echo",
+      "title": "deegolol/echo：Windows 語音桌面代理與本地視覺模型 Echo Vision 1",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/deegolol/echo",
+          "publishedAt": "2026-12-20T21:36:17Z",
+          "retrievedAt": "2026-12-22T01:21:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 66,
+        "interestingness": 76,
+        "technicalDepth": 68,
+        "reproducibility": 74,
+        "credibility": 66
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.10 (<80). Open-source Windows voice + local vision desktop agent (111 stars created 2026-12-20T21:36:17Z). Practical developer tool, not a frontier research breakthrough."
+    },
+    {
+      "id": "c20261221-bytedance-seed-tts-3",
+      "title": "ByteDance Seed TTS 3.0 於 Artificial Analysis Controlled Voice Arena 英文第 3、四種語言第 1",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2134831656473407538",
+          "publishedAt": "2026-12-21T02:01:44Z",
+          "retrievedAt": "2026-12-22T01:20:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 69,
+        "interestingness": 70,
+        "technicalDepth": 70,
+        "reproducibility": 62,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 69.90 (<80). Independent Artificial Analysis benchmark ranking (#3 English, #1 in 4 of 9 non-English languages), API currently region-restricted."
+    },
+    {
+      "id": "c20261221-github-claude-routing-watch",
+      "title": "Francesco149/claude-routing-watch：偵測伺服器端隱性路由切換與 TTFT 斷崖的實證鑑識工具",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Francesco149/claude-routing-watch",
+          "publishedAt": "2026-12-21T01:04:22Z",
+          "retrievedAt": "2026-12-22T01:21:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 64,
+        "interestingness": 72,
+        "technicalDepth": 70,
+        "reproducibility": 76,
+        "credibility": 66
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 69.20 (<80). Open-source forensics & Claude Code hooks for detecting silent server-side routing flips and >500k warm-TTFT cliffs."
+    },
+    {
+      "id": "c20261221-github-comfyui-krea2-efficient-edit",
+      "title": "BenDLH/comfyui-krea2-efficient-edit：加速 1.6–3.5 倍的 ComfyUI Krea 2 局部編輯節點",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/BenDLH/comfyui-krea2-efficient-edit",
+          "publishedAt": "2026-12-20T20:33:44Z",
+          "retrievedAt": "2026-12-22T01:21:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 70,
+        "technicalDepth": 69,
+        "reproducibility": 76,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 69.00 (<80). Practical ComfyUI optimization node restricting late denoising steps to edited regions for 1.6–3.5x speedup."
+    },
+    {
+      "id": "c20261221-github-kyrone",
+      "title": "kyronelabs/kyrone：驗證 AI API 後端實際模型真偽的開源工具",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/kyronelabs/kyrone",
+          "publishedAt": "2026-12-21T10:57:11Z",
+          "retrievedAt": "2026-12-22T01:21:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 67,
+        "interestingness": 72,
+        "technicalDepth": 68,
+        "reproducibility": 72,
+        "credibility": 64
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 68.90 (<80). Early-stage model verification tool (52 stars) checking whether an AI API serves the claimed model."
+    },
+    {
+      "id": "c20261221-x-cuda-30fps-screen-agent",
+      "title": "kailunchen5 發表純 C++/CUDA 30 FPS 本地螢幕代理（p50 延遲 1,745ms → 18.4ms）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/kailunchen5/status/2134934535095595362",
+          "publishedAt": "2026-12-21T08:50:32Z",
+          "retrievedAt": "2026-12-22T01:19:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 70,
+        "technicalDepth": 72,
+        "reproducibility": 64,
+        "credibility": 65
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 68.40 (<80). Engineering demo of zero-Python C++/CUDA local screen agent using single-pass fusion and 3-GPU interleaving; self-reported."
+    },
+    {
+      "id": "c20261221-x-hidden-state-shared-memory",
+      "title": "JcReeno77 發表多代理隱藏狀態共享記憶體開源實驗模型",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/JcReeno77/status/2134966655352475960",
+          "publishedAt": "2026-12-21T10:58:11Z",
+          "retrievedAt": "2026-12-22T01:19:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 69,
+        "interestingness": 68,
+        "technicalDepth": 68,
+        "reproducibility": 64,
+        "credibility": 62
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 67.10 (<80). Early open-source experiment replacing shared markdown notes with hidden-state memory for multi-agent coordination."
+    }
+  ]
+}
