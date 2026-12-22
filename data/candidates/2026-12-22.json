@@ -1,0 +1,565 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261222-anthropic-claude-opus-sonnet-56",
+  "candidates": [
+    {
+      "id": "c20261222-anthropic-claude-opus-sonnet-56",
+      "title": "Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6：Artificial Analysis 獨立實測 Opus 5.6 (max) 以 65 分登頂 Intelligence Index v5.1 且任務成本不到 Fable 5.2 一半",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.anthropic.com/news/claude-opus-5-6",
+          "publishedAt": "2026-12-21T19:37:00Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2135097431272693850",
+          "publishedAt": "2026-12-21T19:37:50Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/claudeai/status/2135097185549070631",
+          "publishedAt": "2026-12-21T19:36:51Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2135099265554997386",
+          "publishedAt": "2026-12-21T19:45:07Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 92,
+        "interestingness": 94,
+        "technicalDepth": 88,
+        "reproducibility": 82,
+        "credibility": 95
+      },
+      "eligibility": "eligible",
+      "reason": "SELECTED (weighted 90.50). Strictly in window (2026-12-21T19:36Z–19:45Z). Independently verified across all 5 effort levels by Artificial Analysis: Opus 5.6 (max) reaches #1 (65) on Intelligence Index v5.1 (+3 over Fable 5.2, +10 over Opus 5.5), sets highs on Terminal-Bench 4.1 (73%), FrontierCode-AA 2.0 (51%), and AutomationBench-AA (92%), and matches Fable 5.2 (max) at ~10% Cost per Task ($3.35 vs $32.63) at xhigh effort. Honest caveats documented: AA-Briefcase regression on both models, closed weights, and conservative request-redirecting safeguards in bio/cyber/LLM-pretraining/cryptography."
+    },
+    {
+      "id": "c20261222-openai-gpt-62-cyber-daybreak",
+      "title": "OpenAI 發表資安特化模型 GPT-6.2 Cyber 並擴大 Daybreak 防禦者存取（ExploitBench Plus 82.7% ACE、支援二進位與韌體直接修補）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "publishedAt": "2026-12-21T20:46:00Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2135114759423078503",
+          "publishedAt": "2026-12-21T20:46:41Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/sama/status/2135179055028662577",
+          "publishedAt": "2026-12-22T01:02:11Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 85,
+        "interestingness": 86,
+        "technicalDepth": 78,
+        "reproducibility": 55,
+        "credibility": 78
+      },
+      "eligibility": "eligible",
+      "reason": "Runner-up (weighted 78.65). Strong offensive/defensive binary & firmware exploitation/patching benchmark (82.7% ACE on ExploitBench Plus vs 63.5% Gemini Titanium with >5x fewer output tokens), but restricted to select Daybreak Red customers with no public weights/API and self-reported benchmarks only."
+    },
+    {
+      "id": "c20261222-moonshot-kimi-k32-flash",
+      "title": "Moonshot AI 發布 Kimi K3.2 Flash（1M 上下文、原生影圖輸入、$0.30/$1.20），Artificial Analysis 獨立實測 43 分追平 K3.1 Pro 但平均輸出 277K tokens",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://kimi.ai/blog/kimi-k3-2-flash",
+          "publishedAt": "2026-12-22T02:09:00Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+          "publishedAt": "2026-12-22T02:09:18Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2135204301094150176",
+          "publishedAt": "2026-12-22T02:42:30Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 84,
+        "technicalDepth": 78,
+        "reproducibility": 68,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Runner-up (weighted 78.40). Independently evaluated by Artificial Analysis (43 on Intelligence Index v5.1, 1,747 Elo on AA-Briefcase, +5 ahead of DeepSeek V4.1 Flash 1214), but API and open weights are not yet released ('in the coming weeks') and output verbosity is 277K tokens/task (3.4x K3.1 Pro)."
+    },
+    {
+      "id": "c20261222-gdm-security-oversight-agent",
+      "title": "Google DeepMind 發布自主代理即時安全監督架構（Security Oversight Agent）早期評估與技術白皮書，結合規則引擎與選擇性 AI 推理防禦提示詞注入",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://goo.gle/3XUtmGP",
+          "publishedAt": "2026-12-21T20:00:00Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2135379373309960493",
+          "publishedAt": "2026-12-22T14:18:10Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 79,
+        "technicalDepth": 78,
+        "reproducibility": 65,
+        "credibility": 85
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 76.40. Practical hybrid defense architecture for autonomous AI agents against prompt injection; early assessment without public open-source reference implementation."
+    },
+    {
+      "id": "c20261222-mistral-voxtral-31",
+      "title": "Mistral AI 發布 Voxtral 3.1 多語語音轉錄與 TTS 模型（Small Transcribe 3.1 錯誤率較 ElevenLabs Scribe v3 低 37%、Realtime 200ms 延遲）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2135110060615356871",
+          "publishedAt": "2026-12-21T20:28:01Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2135110063702319468",
+          "publishedAt": "2026-12-21T20:28:02Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2135110067527565807",
+          "publishedAt": "2026-12-21T20:28:03Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 78,
+        "technicalDepth": 74,
+        "reproducibility": 72,
+        "credibility": 80
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 75.90. Strong multilingual ASR/TTS release (Mini TTS 3.1 #3 on AA Provider Voice Arena at ~1/6 Eleven v4 price); API/enterprise release without open weights announced in thread."
+    },
+    {
+      "id": "c20261222-arxiv-2612-35488-llm-agents-eda",
+      "title": "arXiv:2612.35488 — LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "http://arxiv.org/abs/2612.35488v1",
+          "publishedAt": "2026-12-21T18:53:11Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 79,
+        "technicalDepth": 76,
+        "reproducibility": 66,
+        "credibility": 70
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 75.25. Notable arXiv preprint (cs.LG/cs.AI/cs.CE) showing LLM agents outperforming commercial EDA tools from scratch; preprint not yet peer-reviewed or independently replicated."
+    },
+    {
+      "id": "c20261222-anthropic-rsi-speed-limit-pilot",
+      "title": "Anthropic 公布首次 14 天 AI 自我改進（RSI）速限試行報告：前沿內部模型僅用於安全研究、暫停用於能力研發",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "publishedAt": "2026-12-21T23:55:00Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+          "publishedAt": "2026-12-22T00:01:40Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 82,
+        "technicalDepth": 74,
+        "reproducibility": 60,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 74.70. First operational governance report on an internal 14-day RSI waiting period; policy/process milestone rather than a reproducible technical artifact."
+    },
+    {
+      "id": "c20261222-anthropic-aligning-claude-overviews",
+      "title": "Anthropic 發布兩份對齊訓練與評估技術報告（涵蓋預訓練過濾、SFT、RL 介入及縮減 inoculation prompting 實證調整）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.anthropic.com/research/aligning-claude",
+          "publishedAt": "2026-12-21T17:45:00Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2135070130212159638",
+          "publishedAt": "2026-12-21T17:49:21Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 71,
+        "interestingness": 76,
+        "technicalDepth": 80,
+        "reproducibility": 62,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 74.40. High-credibility technical overview of Anthropic's Dec 2026 alignment training and evaluation pipeline; descriptive report without public training data or code."
+    },
+    {
+      "id": "c20261222-arxiv-2612-35476-weight-space-alignment",
+      "title": "arXiv:2612.35476 — When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "http://arxiv.org/abs/2612.35476v1",
+          "publishedAt": "2026-12-21T18:49:51Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 76,
+        "technicalDepth": 78,
+        "reproducibility": 68,
+        "credibility": 70
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 74.00. Weight-space alignment attack and locking study (cs.LG); arXiv preprint without independent replication yet."
+    },
+    {
+      "id": "c20261222-nvidia-dynamo-sidecar",
+      "title": "NVIDIA 推出 Dynamo Sidecar，支援將 vLLM / SGLang / TensorRT-LLM 推理容器與 Dynamo 解耦獨立升級",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NVIDIAAI/status/2135076458129436690",
+          "publishedAt": "2026-12-21T18:14:30Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 74,
+        "technicalDepth": 74,
+        "reproducibility": 76,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.50. Useful production inference infrastructure decoupling for vLLM, SGLang, and TensorRT-LLM; incremental DevOps improvement."
+    },
+    {
+      "id": "c20261222-arxiv-2612-35479-r3-rsi-freedom",
+      "title": "arXiv:2612.35479 — R³ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "http://arxiv.org/abs/2612.35479v1",
+          "publishedAt": "2026-12-21T18:50:39Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 77,
+        "technicalDepth": 75,
+        "reproducibility": 65,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.30. Single-model three-role recursive self-improvement paper (cs.AI); unverified preprint."
+    },
+    {
+      "id": "c20261222-arxiv-2612-35454-martel-3d-world",
+      "title": "arXiv:2612.35454 — Martel: A Persistent 3D World Generator",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "http://arxiv.org/abs/2612.35454v1",
+          "publishedAt": "2026-12-21T18:45:22Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 78,
+        "technicalDepth": 75,
+        "reproducibility": 65,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.25. Persistent 3D world generation preprint (cs.CV/cs.AI); needs independent code/benchmark verification."
+    },
+    {
+      "id": "c20261222-arxiv-2612-35337-verification-loops-agents",
+      "title": "arXiv:2612.35337 — Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "http://arxiv.org/abs/2612.35337v1",
+          "publishedAt": "2026-12-21T17:50:24Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 71,
+        "interestingness": 77,
+        "technicalDepth": 76,
+        "reproducibility": 70,
+        "credibility": 70
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.25. Practical empirical study on verification loop placement in agentic workflows (cs.AI/cs.SE)."
+    },
+    {
+      "id": "c20261222-arxiv-2612-35406-thinking-pattern-distill",
+      "title": "arXiv:2612.35406 — Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "http://arxiv.org/abs/2612.35406v1",
+          "publishedAt": "2026-12-21T18:22:07Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 73,
+        "interestingness": 74,
+        "technicalDepth": 77,
+        "reproducibility": 68,
+        "credibility": 70
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.00. Self-distillation via thinking-pattern judging for hard reasoning tasks (cs.LG/cs.AI/cs.CL)."
+    },
+    {
+      "id": "c20261222-github-aktor-weight-xray",
+      "title": "aktor-lab/weight-xray（MIT）：無須下載完整模型分片即可偵測並安全移除開源 LLM 死神經元",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/aktor-lab/weight-xray",
+          "publishedAt": "2026-12-22T01:18:16Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 75,
+        "technicalDepth": 73,
+        "reproducibility": 80,
+        "credibility": 66
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.95. MIT-licensed open-source shard-free dead-neuron pruning utility (39 stars on day 1); early-stage repo."
+    },
+    {
+      "id": "c20261222-github-predictive-representations-jepa-lean4",
+      "title": "jsmy-CTH/predictive-representations：JEPA 預測表徵目標理論與 Lean 4 形式化證明",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/jsmy-CTH/predictive-representations",
+          "publishedAt": "2026-12-22T03:11:46Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 71,
+        "interestingness": 70,
+        "technicalDepth": 78,
+        "reproducibility": 76,
+        "credibility": 64
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.20. Formalized Lean 4 proofs and open questions on JEPA predictive representation objectives (37 stars)."
+    },
+    {
+      "id": "c20261222-github-phyharness",
+      "title": "Fierceman26/PhyHarness（MIT）：面向無線通訊與多物理場硬體工程的求解器無關確定性多代理框架",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Fierceman26/PhyHarness",
+          "publishedAt": "2026-12-22T07:15:09Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 72,
+        "technicalDepth": 74,
+        "reproducibility": 78,
+        "credibility": 64
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.90. MIT-licensed deterministic multi-agent harness for wireless & multi-physics hardware engineering (45 stars)."
+    },
+    {
+      "id": "c20261222-arxiv-2612-35350-project-momainf",
+      "title": "arXiv:2612.35350 — Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "http://arxiv.org/abs/2612.35350v1",
+          "publishedAt": "2026-12-21T17:56:03Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 73,
+        "technicalDepth": 74,
+        "reproducibility": 72,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.65. Sandbox infrastructure standardization preprint for embodied agents (cs.RO)."
+    },
+    {
+      "id": "c20261222-mistral-discovery-team",
+      "title": "Mistral AI 成立開放科學研究團隊 Mistral Discovery，攜手 CNRS、INRIA 與 CERN 推動物理模擬與開源前沿推理",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "publishedAt": "2026-12-22T09:00:00Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 76,
+        "technicalDepth": 66,
+        "reproducibility": 62,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.30. Organizational launch of Mistral Discovery (~12 scientists partnering with CNRS/INRIA/CERN); no new benchmarked model or code artifact released today."
+    },
+    {
+      "id": "c20261222-github-character-rig-craft",
+      "title": "YILING0013/character-rig-craft（MIT）：面向 AI 程式設計助手的 3D 角色綁定與動畫技能庫（728 條經驗與 Blender 檢查腳本）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/YILING0013/character-rig-craft",
+          "publishedAt": "2026-12-22T02:53:11Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 64,
+        "interestingness": 74,
+        "technicalDepth": 70,
+        "reproducibility": 80,
+        "credibility": 64
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.10. MIT-licensed domain skill pack for AI coding assistants doing 3D character rigging in Blender (110 stars)."
+    },
+    {
+      "id": "c20261222-github-genesys-brain-core",
+      "title": "GenesysBrainLLD/brain_core：支援跨代理知識共享與細粒度存取控制的私有代理記憶體基礎設施",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/GenesysBrainLLD/brain_core",
+          "publishedAt": "2026-12-21T16:34:15Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 66,
+        "interestingness": 72,
+        "technicalDepth": 70,
+        "reproducibility": 74,
+        "credibility": 62
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 69.10. Early-stage private agent memory sharing infrastructure repo (51 stars)."
+    },
+    {
+      "id": "c20261222-openai-gpt63-astra-fast-mode-speed",
+      "title": "OpenAI 公布 GPT-6.3 Astra Fast mode 於 Vercel AI Gateway 實測中位數輸出速度提升 48%（124 → 183 tokens/s）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAIDevs/status/2135080508904329337",
+          "publishedAt": "2026-12-21T18:30:35Z",
+          "retrievedAt": "2026-12-23T01:22:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 72,
+        "technicalDepth": 64,
+        "reproducibility": 72,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 68.60. Operational inference speed update measured on Vercel AI Gateway live traffic (Dec 16 to Dec 18); minor update."
+    }
+  ]
+}
