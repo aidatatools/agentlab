@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261222-001",
+  "date": "2026-12-22",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-22 (Asia/Taipei; UTC window 2026-12-21T16:00:00Z to 2026-12-22T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-22-20261223T0120+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 22,
+    "selectedCandidateId": "c20261222-anthropic-claude-opus-sonnet-56",
+    "selectionScore": 90.5,
+    "rankingArtifact": "data/candidates/2026-12-22.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261222-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261222-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261222-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261222-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261222-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261222-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Checked clean git tree and GitHub App private key on minim4; synced main (18bd9a1) via pull --ff-only and created branch daily/2026-12-22",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-22T17:22:00Z",
+      "finishedAt": "2026-12-22T17:22:20Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-21T16:00:00Z to 2026-12-22T16:00:00Z: 7 X public full-archive searches + getPostsByIds for full note_tweet text (109 unique posts); arXiv export.arxiv.org API (HTTP 200, 50 papers in cs.AI/cs.LG/cs.CL/cs.RO) + RSS backup; GitHub Search REST API (HTTP 200); Hugging Face Daily Papers & models API",
+      "tool": "X public read tools + HTTP fetch",
+      "status": "success",
+      "startedAt": "2026-12-22T17:20:30Z",
+      "finishedAt": "2026-12-22T17:24:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Primary-source verification: fetched anthropic.com/news/claude-opus-5-6 (42.7KB) and cross-checked against @ArtificialAnlys independent 5-effort-level evaluation (2135099265554997386); verified openai.com/index/introducing-gpt-6-2-cyber/, kimi.ai/blog/kimi-k3-2-flash + @ArtificialAnlys Kimi K3.2 Flash eval (2135204301094150176), anthropic.com/news/piloting-a-speed-limit, anthropic.com/research/aligning-claude, Google DeepMind Security Oversight Agent (goo.gle/3XUtmGP), Mistral Voxtral 3.1 thread, and mistral.ai/news/mistral-discovery/",
+      "tool": "webFetch + X getPostsByIds",
+      "status": "success",
+      "startedAt": "2026-12-22T17:23:00Z",
+      "finishedAt": "2026-12-22T17:26:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Wrote 22-candidate JSON (data/candidates/2026-12-22.json), published article for Anthropic Claude Opus 5.6 & Sonnet 5.6 (90.50) with original illustrative SVG cover, and scaffolded/populated mission JSON via scripts/create_mission.py",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-22T17:27:00Z",
+      "finishedAt": "2026-12-22T17:28:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-22T17:28:00Z",
+      "finishedAt": "2026-12-22T17:29:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-22 (base 18bd9a1)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-22.json"
+    },
+    {
+      "id": "ev-article-1",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/anthropic-claude-opus-sonnet-5-6.md"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261222-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "All primary discovery sources (X, arXiv export.arxiv.org API, GitHub Search API, official lab blogs) returned HTTP 200 and yielded 22 deduplicated in-window candidates",
+      "Independently verified Anthropic Claude Opus 5.6 & Sonnet 5.6 via both official blog and Artificial Analysis 5-effort-level benchmark report, documenting both the 65-point #1 Intelligence Index / ~10% Cost-per-Task leap and the AA-Briefcase regression & conservative safeguard redirects",
+      "Disciplined runner-up scoring kept gated/self-reported OpenAI GPT-6.2 Cyber (78.65) and unreleased-weights Kimi K3.2 Flash (78.40) below the 80 publication threshold"
+    ],
+    "failures": [
+      "Hugging Face daily_papers JSON response for 2026-12-22 exceeded the 256KB HTTP fetch cap and was truncated; arXiv export.arxiv.org API (HTTP 200) covered the full window directly",
+      "Mistral Voxtral 3.1 link in X thread redirected to console.mistral.ai (HTTP 401/403), so Voxtral 3.1 verification relied on Mistral's official 5-post X thread"
+    ],
+    "lessonsLearned": [
+      "Always inspect full note_tweet.text via getPostsByIds for Artificial Analysis benchmark threads, as critical caveats (such as AA-Briefcase regressions and token-usage multipliers) appear past the 280-character preview"
+    ],
+    "nextActions": [
+      "chuangtc review article on DEV and merge PR",
+      "Watch for Kimi K3.2 Flash open-weight/API release and any independent third-party evaluation of OpenAI GPT-6.2 Cyber"
+    ]
+  }
+}

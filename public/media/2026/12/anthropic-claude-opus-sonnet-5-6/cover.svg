@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#94a3b8" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126"/>
+    <line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="378" x2="1200" y2="378"/>
+    <line x1="0" y1="504" x2="1200" y2="504"/>
+    <line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="960" y1="0" x2="960" y2="630"/>
+  </g>
+  <rect x="64" y="48" width="310" height="32" rx="16" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="219" y="69" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" fill="#fbbf24">AGENTLAB DAILY RESEARCH · 2026-12-22</text>
+  <text x="64" y="138" font-family="ui-sans-serif, system-ui, sans-serif" font-size="44" font-weight="800" fill="#f8fafc">Claude Opus 5.6 &amp; Sonnet 5.6</text>
+  <text x="64" y="180" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" fill="#cbd5e1">Artificial Analysis Intelligence Index v5.1 #1 (65) · ~10% Cost per Task vs Fable 5.2</text>
+  <rect x="64" y="198" width="180" height="4" rx="2" fill="url(#accent)"/>
+  <rect x="64" y="232" width="520" height="300" rx="16" fill="#0b1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="92" y="268" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">AA Intelligence Index v5.1 (Independent)</text>
+  <text x="92" y="310" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#fbbf24" font-weight="700">Opus 5.6 (max)</text>
+  <rect x="235" y="294" width="290" height="22" rx="6" fill="url(#bar1)"/>
+  <text x="536" y="311" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="#fbbf24">65</text>
+  <text x="92" y="356" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#e2e8f0">Fable 5.2 (max)</text>
+  <rect x="235" y="340" width="276" height="22" rx="6" fill="#475569"/>
+  <text x="522" y="357" font-family="ui-monospace, monospace" font-size="16" fill="#cbd5e1">62</text>
+  <text x="92" y="402" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#e2e8f0">GPT-6.3 Astra</text>
+  <rect x="235" y="386" width="272" height="22" rx="6" fill="#475569"/>
+  <text x="518" y="403" font-family="ui-monospace, monospace" font-size="16" fill="#cbd5e1">61</text>
+  <text x="92" y="448" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#38bdf8" font-weight="700">Opus 5.6 (low) / Sonnet 5.6</text>
+  <rect x="235" y="432" width="263" height="22" rx="6" fill="url(#bar2)"/>
+  <text x="509" y="449" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="#38bdf8">59</text>
+  <text x="92" y="494" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#94a3b8">Opus 5.5 (max)</text>
+  <rect x="235" y="478" width="245" height="22" rx="6" fill="#334155"/>
+  <text x="491" y="495" font-family="ui-monospace, monospace" font-size="16" fill="#94a3b8">55</text>
+  <rect x="616" y="232" width="520" height="300" rx="16" fill="#0b1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="644" y="268" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Verified Efficiency &amp; Boundaries</text>
+  <rect x="644" y="290" width="222" height="92" rx="12" fill="#172033" stroke="#f59e0b" stroke-width="1"/>
+  <text x="660" y="318" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#94a3b8">Opus 5.6 (xhigh) vs Fable 5.2</text>
+  <text x="660" y="352" font-family="ui-monospace, monospace" font-size="24" font-weight="800" fill="#fbbf24">$3.35 vs $32.63</text>
+  <text x="660" y="372" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#cbd5e1">~10% Cost per Task (same score)</text>
+  <rect x="886" y="290" width="222" height="92" rx="12" fill="#172033" stroke="#38bdf8" stroke-width="1"/>
+  <text x="902" y="318" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#94a3b8">Coding New Highs (AA)</text>
+  <text x="902" y="352" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#38bdf8">73% / 51% / 92%</text>
+  <text x="902" y="372" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#cbd5e1">TB 4.1 · FrontierCode · AutoBench</text>
+  <rect x="644" y="400" width="464" height="108" rx="12" fill="#1c1917" stroke="#fb7185" stroke-width="1"/>
+  <text x="662" y="428" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" fill="#fda4af">Independent Caveats</text>
+  <text x="662" y="454" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#e2e8f0">• AA-Briefcase regression: Opus 5.6 (1758 vs 1789), Sonnet 5.6 (1732 vs 1804)</text>
+  <text x="662" y="476" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#e2e8f0">• Closed weights; strict bio / cyber / LLM-pretraining / crypto safeguards</text>
+  <text x="662" y="498" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#e2e8f0">• List prices unchanged ($4/$20 &amp; $2/$10 per 1M tokens); 1M context</text>
+  <text x="64" y="592" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#64748b">Illustrative original diagram by AgentLab (not official Anthropic media). Data: Anthropic &amp; Artificial Analysis (2026-12-21 UTC).</text>
+</svg>
