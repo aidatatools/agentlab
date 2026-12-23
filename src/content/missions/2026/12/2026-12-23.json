@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261223-001",
+  "date": "2026-12-23",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-23 (Asia/Taipei; UTC window 2026-12-22T16:00:00Z to 2026-12-23T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-23-20261224T0124+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 18,
+    "selectedCandidateId": "c20261223-zai-glm-54-open-weights",
+    "selectionScore": 86.9,
+    "rankingArtifact": "data/candidates/2026-12-23.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261223-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261223-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261223-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261223-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261223-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261223-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Checked clean git tree and GitHub App private key on minim4; synced main (5821957) via pull --ff-only and created branch daily/2026-12-23",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-23T17:25:00Z",
+      "finishedAt": "2026-12-23T17:25:20Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-22T16:00:00Z to 2026-12-23T16:00:00Z: X public full-archive searches across labs, researchers, and topic keywords (HTTP 200); GitHub Search REST API for repos created in window (HTTP 200); arXiv export.arxiv.org API returned HTTP 429 so fell back to rss.arxiv.org (cs.AI, cs.LG) + arxiv.org/abs v1 UTC submission verification; Hugging Face models & daily_papers API",
+      "tool": "X public read tools + HTTP fetch",
+      "status": "success",
+      "startedAt": "2026-12-23T17:25:30Z",
+      "finishedAt": "2026-12-23T17:29:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Primary-source verification: fetched zai-org/GLM-5.4 HF metadata, config.json, README.md, and full LICENSE, cross-checked against vLLM official recipe (recipes.vllm.ai/zai-org/GLM-5.4), z.ai/blog/glm-5.4, and independent Artificial Analysis evaluation (artificialanalysis.ai/models/glm-5-4); verified Zyphra ZONOS3-Small blog, HF model card, and config.json; verified OpenAI safety cases update, vLLM Ergo activation sparsity blog, Anthropic dark matter guest post, GitHub READMEs (Harmonic-Reasoning, UMI-GT), and arXiv abs v1 timestamps",
+      "tool": "httpFetch + webFetch + X searchPostsAll",
+      "status": "success",
+      "startedAt": "2026-12-23T17:29:00Z",
+      "finishedAt": "2026-12-23T17:31:30Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Wrote 18-candidate JSON (data/candidates/2026-12-23.json), published article for Z.ai GLM-5.4 open-weight release (86.90) with original illustrative SVG cover, and scaffolded/populated mission JSON via scripts/create_mission.py",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-23T17:32:00Z",
+      "finishedAt": "2026-12-23T17:33:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-23T17:33:00Z",
+      "finishedAt": "2026-12-23T17:34:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-23 (base 5821957)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-23.json"
+    },
+    {
+      "id": "ev-article-1",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/zai-glm-5-4-open-weights-loop-transformer.md"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261223-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "Discovered and deduplicated 18 strictly in-window candidates across X, GitHub, arXiv (RSS + abs v1 timestamp verification after export API 429), Hugging Face, and official blogs",
+      "Independently verified Z.ai GLM-5.4 open-weight release across Hugging Face config.json/LICENSE, vLLM 0.37.0+ GB300 recipe, and Artificial Analysis independent benchmark (37 Intelligence Index, #3/18 >150B open models), documenting both architectural significance and hardware/license/cost caveats",
+      "Applied disciplined threshold scoring to keep Zyphra ZONOS3-Small (79.60, base checkpoint with vendor-only evals) as top runner-up rather than over-publishing"
+    ],
+    "failures": [
+      "arXiv export.arxiv.org API returned HTTP 429 rate-limit; recovered completely via rss.arxiv.org (cs.AI, cs.LG) plus arxiv.org/abs v1 UTC timestamp checks",
+      "Unauthenticated GitHub single-repo lookup for Zyphra/ZONOS3-Small hit HTTP 403 rate limit after two search queries; verified ZONOS3-Small directly via Hugging Face repo metadata, config.json, README, and zyphra.com official blog"
+    ],
+    "lessonsLearned": [
+      "Checking arXiv abs page submission-history v1 timestamps cleanly separates Wed Dec 23 mailing papers submitted inside [2026-12-22T16:00Z, 2026-12-23T16:00Z) (IDs >= 2612.37350) from earlier Dec 21-22 submissions"
+    ],
+    "nextActions": [
+      "chuangtc review article on DEV and merge PR",
+      "Watch for Zyphra ZONOS3-Small post-trained checkpoint and independent third-party audio evaluations"
+    ]
+  }
+}
