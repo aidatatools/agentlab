@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261223-zai-glm-54-open-weights",
+  "candidates": [
+    {
+      "id": "c20261223-zai-glm-54-open-weights",
+      "title": "Z.ai 正式開源首款旗艦 Loop Transformer 模型 GLM-5.4 權重（754B / 32B 啟用、1M 上下文），vLLM/SGLang 當日支援且 Artificial Analysis 獨立實測 37 分",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "publishedAt": "2026-12-23T15:32:13Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Zai_org/status/2135764857261838341",
+          "publishedAt": "2026-12-23T15:49:57Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2135740619331125483",
+          "publishedAt": "2026-12-23T14:13:38Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://recipes.vllm.ai/zai-org/GLM-5.4",
+          "publishedAt": "2026-12-23T14:13:38Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://artificialanalysis.ai/models/glm-5-4",
+          "publishedAt": "2026-12-23T15:32:13Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 86,
+        "interestingness": 88,
+        "technicalDepth": 90,
+        "reproducibility": 82,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 86.90. First open-weight flagship Loop Transformer (754B/32B active MoE, 26+28x2+24 layers = 106 effective depth, 1M context, DSA sparse attention, MXFP8/BF16 weights on HF) with Day-0 vLLM/SGLang/TokenSpeed/Transformers support and independent Artificial Analysis evaluation (37 Intelligence Index, #3/18 >150B open-weight models). Caveats: closed API launched Nov 23, ~780GB MXFP8 datacenter footprint, custom GLM-5.4 License with $1B MaaS security review clause."
+    },
+    {
+      "id": "c20261223-zyphra-zonos3-small",
+      "title": "Zyphra 以 Apache 2.0 開源 61B/3.9B 啟用全能音訊語言模型 ZONOS3-Small：單一模型整合 TTS、ASR 與音訊理解並獲 vLLM-Omni/SGLang 當日支援",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.zyphra.com/our-work/zonos3-small",
+          "publishedAt": "2026-12-22T21:09:00Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+          "publishedAt": "2026-12-23T01:30:01Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ZyphraAI/status/2135482871704134108",
+          "publishedAt": "2026-12-22T21:09:26Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2135508048609521787",
+          "publishedAt": "2026-12-22T22:49:29Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 80,
+        "technicalDepth": 84,
+        "reproducibility": 84,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 79.60. Strong Apache-2.0 61B/3.9B active MoE audio-language omni model (3:1 GDN+attention hybrid, ZAC 1 codec, 58GB 8-bit on single 80GB H100, Day-0 SGLang & vLLM-Omni). Held just below 80 because it is explicitly a base checkpoint awaiting post-training and benchmarks are primarily vendor-reported without independent third-party evaluation yet."
+    },
+    {
+      "id": "c20261223-openai-safety-cases-update",
+      "title": "OpenAI 宣布所有研究推論任務全面導入 Control Room 安全論證閘門，並公開最新前沿 RL 訓練的刪節版安全論證（Safety Case）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://openai.com/index/openai-safety-cases-update/",
+          "publishedAt": "2026-12-22T19:22:00Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2135455971493441626",
+          "publishedAt": "2026-12-22T19:22:33Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 78,
+        "technicalDepth": 76,
+        "reproducibility": 70,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 76.20. Important governance and internal safety-engineering milestone gating all research inference jobs with approved safety cases, plus a redacted frontier RL safety case; process/governance update rather than reproducible technical artifact."
+    },
+    {
+      "id": "c20261223-vllm-ergo-activation-sparsity",
+      "title": "vLLM 團隊利用 Amazon Ergo 的 ReLU² 啟用稀疏性（84–97% 零值）於 Hopper/Blackwell 實作無需微調的實驗性核心，解碼提速 7–16%",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+          "publishedAt": "2026-12-23T00:36:00Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2135535037777088755",
+          "publishedAt": "2026-12-23T00:36:43Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 74,
+        "technicalDepth": 84,
+        "reproducibility": 78,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 77.60. Solid systems engineering: exploits 84-97% ReLU² zero activations in routed experts on B200/Hopper for 7-10% speedup on AgentX (up to 16% on random prompts) without pruning or fine-tuning; experimental kernels specific to ReLU² MoE."
+    },
+    {
+      "id": "c20261223-mistral-discovery-team",
+      "title": "Mistral AI 宣布成立開放式科學 AI 研究團隊 Mistral Discovery，主張以開放權重加速全球科學研究",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2135411818650534072",
+          "publishedAt": "2026-12-22T16:27:06Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 88,
+        "technicalDepth": 66,
+        "reproducibility": 68,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 74.40. High community resonance (18.2k likes, 2.7k reposts), but primarily an organizational and recruiting announcement built on existing Mistral 5 Flash/Nano models rather than a new model or benchmark release."
+    },
+    {
+      "id": "c20261223-github-harmonic-reasoning",
+      "title": "houlong-xiong/Harmonic-Reasoning 開源反應式 VLA 策略實作：基於 openpi 的非同步連續時間滾動去噪框架",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
+          "publishedAt": "2026-12-23T07:30:53Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 78,
+        "technicalDepth": 78,
+        "reproducibility": 76,
+        "credibility": 70
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 75.70. Strong early traction (428 stars in <9h) for an open-source PyTorch implementation of GEN-0-inspired asynchronous think-and-act VLA policies on top of Physical Intelligence's openpi; independent hardware reproduction pending."
+    },
+    {
+      "id": "c20261223-arxiv-2612-37744-nested-moe",
+      "title": "arXiv:2612.37744 Nested-MoE：從單一預訓練 MoE 學習跨記憶體預算的嵌套模型家族",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.37744",
+          "publishedAt": "2026-12-22T18:59:11Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/papers/2612.37744",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 74,
+        "technicalDepth": 80,
+        "reproducibility": 70,
+        "credibility": 76
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 74.80. Practical MoE deployment research addressing full-expert memory overhead across heterogeneous VRAM budgets (34 HF upvotes); preprint not yet peer-reviewed."
+    },
+    {
+      "id": "c20261223-anthropic-claude-dark-matter",
+      "title": "Anthropic 發表 UC Berkeley 物理教授 Ben Safdi 客座研究筆記：探討以 Claude 協助軸子暗物質理論推導與實驗設計",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+          "publishedAt": "2026-12-22T17:54:00Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+          "publishedAt": "2026-12-22T17:54:27Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 82,
+        "technicalDepth": 74,
+        "reproducibility": 64,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.90. Credible firsthand scientist case study (5.3k likes) on AI-assisted theoretical physics workflow; narrative essay rather than a new discovery or benchmarked system."
+    },
+    {
+      "id": "c20261223-openai-chatgpt-financial-gpt63-astra",
+      "title": "OpenAI 升級 ChatGPT for Financial Services：整合 GPT-6.3 Astra 財務推理、公司篩選器與內建金融資料庫",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2135466129850249397",
+          "publishedAt": "2026-12-22T20:02:55Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 82,
+        "technicalDepth": 68,
+        "reproducibility": 64,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.70. High-visibility enterprise product upgrade (9.9k likes) pairing existing GPT-6.3 Astra with financial research tools; closed SaaS workflow update without independent benchmarks."
+    },
+    {
+      "id": "c20261223-arxiv-2612-37602-alienlab",
+      "title": "arXiv:2612.37602 AlienLab：透過視覺接地實驗發現反事實科學定律",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.37602",
+          "publishedAt": "2026-12-22T17:58:49Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/papers/2612.37602",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 73,
+        "interestingness": 74,
+        "technicalDepth": 76,
+        "reproducibility": 68,
+        "credibility": 75
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.30. Interesting benchmark/framework for AI scientific discovery under counterfactual visual physics (27 HF upvotes); preprint."
+    },
+    {
+      "id": "c20261223-github-umi-gt",
+      "title": "Xin200203/UMI-GT 開源慣性接地視覺幾何套件：從手持示範影片重建機器人末端執行器真實尺度軌跡",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Xin200203/UMI-GT",
+          "publishedAt": "2026-12-23T07:46:42Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 74,
+        "technicalDepth": 78,
+        "reproducibility": 76,
+        "credibility": 70
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 74.10. Practical robot-learning data pipeline combining wrist video + IMU gyroscope/scale solver (261 stars); solid embodied AI utility."
+    },
+    {
+      "id": "c20261223-arxiv-2612-37709-fusespec",
+      "title": "arXiv:2612.37709 FuseSpec：以單一統一模型並行草擬與驗證的自推測解碼框架",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.37709",
+          "publishedAt": "2026-12-22T18:51:19Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 70,
+        "technicalDepth": 78,
+        "reproducibility": 68,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.30. Clean inference-acceleration preprint eliminating auxiliary drafter bottlenecks in speculative decoding."
+    },
+    {
+      "id": "c20261223-openai-gpt-ada-game-dev",
+      "title": "OpenAI 展示以 Voyager 計畫首款模型 GPT-Ada 兩週內開發兩款遊戲原型",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://openai.com/index/next-generation-game-development/",
+          "publishedAt": "2026-12-22T22:01:00Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2135495906405532006",
+          "publishedAt": "2026-12-22T22:01:14Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 66,
+        "interestingness": 80,
+        "technicalDepth": 68,
+        "reproducibility": 60,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.80. Follow-up showcase (8.4k likes) for GPT-Ada (already covered in 2026-12-21 article); invite-only model with vendor demo."
+    },
+    {
+      "id": "c20261223-aa-vials-v2-life-sciences",
+      "title": "Artificial Analysis 與 Handshake AI 推出 VIALS-AA v2 生命科學評測基準（擴增 50 題私有題目至 211 題）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2135507990325174478",
+          "publishedAt": "2026-12-22T22:49:15Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 70,
+        "technicalDepth": 74,
+        "reproducibility": 68,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.50. Incremental benchmark expansion for scientific artifact interpretation in life sciences by a credible independent evaluator."
+    },
+    {
+      "id": "c20261223-arxiv-2612-37726-holm-iclr",
+      "title": "arXiv:2612.37726 追蹤 LLM 對 ICLR 投稿研究設計之影響（Is Holm Correction the New 'Delve'?）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.37726",
+          "publishedAt": "2026-12-22T18:55:53Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 76,
+        "technicalDepth": 72,
+        "reproducibility": 70,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.70. Timely meta-science preprint examining LLM fingerprints in statistical and experimental design across ICLR submissions."
+    },
+    {
+      "id": "c20261223-cohere-aleph-alpha-merger",
+      "title": "Cohere 宣布與德國 Aleph Alpha 業務合併通過監管審查並正式完成",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/cohere/status/2135691890712297700",
+          "publishedAt": "2026-12-23T11:00:00Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 74,
+        "technicalDepth": 58,
+        "reproducibility": 60,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 66.30. Notable transatlantic enterprise AI consolidation milestone, but corporate M&A rather than technical breakthrough."
+    },
+    {
+      "id": "c20261223-perplexity-computer-gpus",
+      "title": "Perplexity Computer 新增隨選 GPU 支援：可於對話串內訓練客製化模型與 3D 算繪",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/perplexity_ai/status/2135463296618938651",
+          "publishedAt": "2026-12-22T19:51:39Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 64,
+        "interestingness": 74,
+        "technicalDepth": 66,
+        "reproducibility": 62,
+        "credibility": 80
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 68.20. Useful cloud compute integration inside Perplexity Computer workspace; product feature update."
+    },
+    {
+      "id": "c20261223-github-slopsans",
+      "title": "context-dot-dev/slopsans 開源 OpenType 字型：輸入時於本機即時為常見 AI 陳腔濫調加上底線",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/context-dot-dev/slopsans",
+          "publishedAt": "2026-12-22T22:20:32Z",
+          "retrievedAt": "2026-12-24T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 78,
+        "technicalDepth": 64,
+        "reproducibility": 84,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.30. Creative OpenType ligature hack (302 stars) highlighting AI writing clichés locally; fun developer utility rather than AI breakthrough."
+    }
+  ]
+}

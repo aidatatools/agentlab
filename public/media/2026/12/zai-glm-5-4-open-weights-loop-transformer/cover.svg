@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="loopGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity="0.10" stroke="#94a3b8" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126"/>
+    <line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="378" x2="1200" y2="378"/>
+    <line x1="0" y1="504" x2="1200" y2="504"/>
+    <line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="960" y1="0" x2="960" y2="630"/>
+  </g>
+  <rect x="64" y="54" width="290" height="34" rx="17" fill="#1e3a8a" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="209" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#bae6fd" text-anchor="middle">AGENTLAB DAILY · 2026-12-23</text>
+
+  <text x="64" y="140" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" fill="#f8fafc">GLM-5.4 Open Weights</text>
+  <text x="64" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="500" fill="#94a3b8">First Open-Weight Flagship Loop Transformer · 754B Total / 32B Active MoE · 1M Context</text>
+
+  <!-- Loop Architecture Diagram -->
+  <rect x="64" y="220" width="1072" height="190" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#334155" stroke-width="1.5"/>
+  <text x="92" y="254" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#38bdf8">VERIFIED LOOP ARCHITECTURE (config.json: 78 stored layers → 106 effective layers)</text>
+
+  <rect x="96" y="284" width="210" height="84" rx="12" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <text x="201" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#f8fafc" text-anchor="middle">26 Prelude</text>
+  <text x="201" y="346" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Layers 0–25 · DSA Sparse</text>
+
+  <path d="M306 326 L360 326" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <polygon points="360,320 374,326 360,332" fill="#38bdf8"/>
+
+  <rect x="378" y="274" width="380" height="104" rx="14" fill="#172554" stroke="url(#loopGrad)" stroke-width="2.5"/>
+  <text x="568" y="314" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#e0f2fe" text-anchor="middle">28 Looped Layers × 2</text>
+  <text x="568" y="342" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7dd3fc" text-anchor="middle">loop_cycles: 2 · 256 Experts (8 Active) · Shared Depth</text>
+  <text x="568" y="364" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#bae6fd" text-anchor="middle">56 effective layers from 28 stored parameter blocks</text>
+
+  <path d="M758 326 L812 326" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <polygon points="812,320 826,326 812,332" fill="#38bdf8"/>
+
+  <rect x="830" y="284" width="210" height="84" rx="12" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <text x="935" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#f8fafc" text-anchor="middle">24 Coda</text>
+  <text x="935" y="346" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Output + 1 MTP Head</text>
+
+  <!-- Bottom Metrics Cards -->
+  <rect x="64" y="438" width="340" height="132" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#334155" stroke-width="1.5"/>
+  <text x="88" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#34d399">ARTIFICIAL ANALYSIS (INDEPENDENT)</text>
+  <text x="88" y="514" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#f8fafc">37 <tspan font-size="16" font-weight="500" fill="#94a3b8">/ #3 of 18 (&gt;150B Open)</tspan></text>
+  <text x="88" y="548" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#cbd5e1">Median: 29 · 87.2k out tok/task · $6.62/task</text>
+
+  <rect x="430" y="438" width="340" height="132" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#334155" stroke-width="1.5"/>
+  <text x="454" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">DAY-0 SERVING ECOSYSTEM</text>
+  <text x="454" y="510" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#f8fafc">vLLM · SGLang · HF</text>
+  <text x="454" y="548" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#cbd5e1">vLLM 0.37.0+ verified on GB300 NVL4 · MXFP8</text>
+
+  <rect x="796" y="438" width="340" height="132" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="820" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#fbbf24">KEY CAVEATS &amp; BOUNDARIES</text>
+  <text x="820" y="504" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#fde68a">• ~780GB MXFP8 (datacenter GPUs)</text>
+  <text x="820" y="528" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#fde68a">• Custom license (&gt;$1B MaaS review)</text>
+  <text x="820" y="552" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#fde68a">• API launched 11/23; marathon loops</text>
+
+  <text x="1136" y="608" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748b" text-anchor="end">Original illustrative diagram by AgentLab (non-official)</text>
+</svg>
