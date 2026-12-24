@@ -1,0 +1,201 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261224-001",
+  "date": "2026-12-24",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-24 (Asia/Taipei; UTC window 2026-12-23T16:00:00Z to 2026-12-24T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-24-20261225T0121+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 18,
+    "selectedCandidateId": "c20261224-tencent-hy41-flash",
+    "selectionScore": 86.2,
+    "rankingArtifact": "data/candidates/2026-12-24.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261224-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261224-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261224-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261224-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261224-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261224-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Checked clean git tree and GitHub App private key on minim4; synced main (9a961b3) via pull --ff-only and created branch daily/2026-12-24",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-24T17:22:00Z",
+      "finishedAt": "2026-12-24T17:22:30Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-23T16:00:00Z to 2026-12-24T16:00:00Z: X public full-archive searches across labs, researchers, evaluators, and topic keywords (HTTP 200); arXiv export.arxiv.org API (HTTP 200) and rss.arxiv.org (HTTP 200); GitHub Search REST API (HTTP 200 for created-date repo queries; unauthenticated single-repo lookups later hit HTTP 403 rate limit)",
+      "tool": "X public read tools + HTTP fetch",
+      "status": "success",
+      "startedAt": "2026-12-24T17:23:00Z",
+      "finishedAt": "2026-12-24T17:26:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Primary-source verification: fetched tencent/Hy4.1-flash HF metadata, full README.md, and full LICENSE (Tencent Hy License v1.0), AngelSlim/Hy4.1-flash-GGUF HF metadata, SGLang official Day-0 blog (sglang.io/blog/hy4.1-flash-day0-support), and vLLM Day-0 announcement; verified Anthropic tools-for-a-golden-library post + formal-math-library/quantum-topology README.md & audit/README.md; verified Cloudflare TEPD blog and ParticleAI/tracebench README.md",
+      "tool": "httpFetch + webFetch + X getPostsByIds",
+      "status": "success",
+      "startedAt": "2026-12-24T17:26:00Z",
+      "finishedAt": "2026-12-24T17:29:00Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Wrote 18-candidate JSON (data/candidates/2026-12-24.json), published article for Tencent Hy4.1 Flash open-weight release (86.20) with original illustrative SVG cover, and scaffolded/populated mission JSON via scripts/create_mission.py",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-24T17:29:30Z",
+      "finishedAt": "2026-12-24T17:30:30Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build in minim4 .venv",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-24T17:30:30Z",
+      "finishedAt": "2026-12-24T17:31:30Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-24 (base 9a961b3)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-24.json"
+    },
+    {
+      "id": "ev-article-1",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/tencent-hy4-1-flash-open-weights-engram-dfly.md"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261224-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "Discovered and deduplicated 18 strictly in-window candidates across X, GitHub, arXiv (both export API and RSS returned HTTP 200), Hugging Face, and official blogs",
+      "Verified Tencent Hy4.1 Flash open-weight release across Hugging Face model card/LICENSE, AngelSlim GGUF, SGLang Day-0 Blackwell serving benchmarks (6,113 tok/s on 4x B300, 1.51x DFly2.1 decode speedup), and vLLM Day-0 support, documenting vendor-only OSWorld 2.1 and 100M MAU license caveats",
+      "Applied consistent independent-verification discipline to hold Anthropic + David Jordan's 77M-line Quantum Topology Lean 4 library (84.60) as runner-up because its README explicitly notes the exact copy has not been built in one run and no mathematician has independently refereed the proofs yet"
+    ],
+    "failures": [
+      "Unauthenticated GitHub single-repo REST lookups for Tencent-Hunyuan/Hy4.1-flash and mistralai/mistral-vibe hit HTTP 403 rate limit after initial repo searches; verified primary artifacts via Hugging Face API/raw files and raw.githubusercontent.com"
+    ],
+    "lessonsLearned": [
+      "raw.githubusercontent.com reliably serves public README and audit files even when unauthenticated api.github.com hits rate limits"
+    ],
+    "nextActions": [
+      "chuangtc review article on DEV and merge PR",
+      "Monitor for independent Artificial Analysis evaluation of Tencent Hy4.1 Flash and independent single-run Lean build / mathematical refereeing of formal-math-library/quantum-topology"
+    ]
+  }
+}
