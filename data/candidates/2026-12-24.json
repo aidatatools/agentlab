@@ -1,0 +1,465 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261224-tencent-hy41-flash",
+  "candidates": [
+    {
+      "id": "c20261224-tencent-hy41-flash",
+      "title": "騰訊混元開源 220B/12B 啟用多模態 MoE 模型 Hy4.1 Flash：結合 63.5B Engram、1M 上下文與內建 DFly2.1 推測解碼器，獲 vLLM 與 SGLang 當日支援",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash",
+          "publishedAt": "2026-12-24T04:30:00Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF",
+          "publishedAt": "2026-12-24T06:17:01Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://www.sglang.io/blog/hy4.1-flash-day0-support",
+          "publishedAt": "2026-12-24T05:00:02Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/TencentHunyuan/status/2135963306020180200",
+          "publishedAt": "2026-12-24T04:58:31Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2135966844867768485",
+          "publishedAt": "2026-12-24T05:12:34Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 84,
+        "interestingness": 86,
+        "technicalDepth": 89,
+        "reproducibility": 88,
+        "credibility": 85
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 86.2. Open-weight 220B/12B-active multimodal MoE (155.5B LatentMoE backbone + 63.5B Engram N-gram hash tables + 0.43B SigLIP2 ViT + 0.85B DFly2.1 7-token speculative drafter, 1M context) with BF16/INT4/GGUF/NVFP4 weights live on Hugging Face and independent Day-0 SGLang & vLLM support (SGLang verified 6,113 tok/s on 4x B300, 6,038 tok/s on 4x GB300, 1.51x decode speedup with DFly2.1, no GSM8K/vision drop). Caveats: OSWorld 2.1 74.9% and WorkIndex are vendor-reported; Tencent Hy License v1.0 adds 100M MAU commercial restriction."
+    },
+    {
+      "id": "c20261224-anthropic-quantum-topology-lean",
+      "title": "Anthropic 攜手數學家 David Jordan 公開 7,700 萬行量子拓撲 Lean 4 形式化函式庫（涵蓋配邊假說與幾何朗蘭茲）及 AI 稽核工具組",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+          "publishedAt": "2026-12-23T21:17:06Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/formal-math-library/quantum-topology",
+          "publishedAt": "2026-12-23T21:17:06Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AnthropicAI/status/2135847190467641383",
+          "publishedAt": "2026-12-23T21:17:06Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 90,
+        "interestingness": 88,
+        "technicalDepth": 88,
+        "reproducibility": 68,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 84.6. Extraordinary scale (356,343 Lean files, 77M lines, 1,819 results across 421 pinnacles, standard Lean axioms only), but repository README explicitly discloses that this exact copy has not been built in one unified run and no mathematician has independently refereed the proofs (most audits done by AI; 94 minor faults and 4 major source differences listed). Rejected for headline publication pending independent full build / mathematical refereeing per editorial policy."
+    },
+    {
+      "id": "c20261224-cloudflare-tepd-disaggregation",
+      "title": "Cloudflare Workers AI 發表基於 vLLM 的 TEPD 分離式推論架構：將 Tokenize、Encode、Prefill、Decode 獨立擴縮，p95 TTFT 降低 51.9%",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "publishedAt": "2026-12-23T21:00:02Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2135842894741451023",
+          "publishedAt": "2026-12-23T21:00:02Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 81,
+        "technicalDepth": 85,
+        "reproducibility": 70,
+        "credibility": 82
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 79.35. Production multi-stage serving architecture on vLLM with DeepSeek-V4.1-Flash-1214 (51.9% lower p95 TTFT, 24.2% higher prompt tokens/s; CPU tokenizer pool + 4 single-GPU vision encoder replicas). Strong systems engineering but below 80 because production code is not open-sourced for direct replication."
+    },
+    {
+      "id": "c20261224-mistral-vibe-harness",
+      "title": "Mistral AI 釋出新版 Vibe 編碼代理執行框架（Harness）：Mistral 5 Nano 於 AA Coding Agent Index 由 31 躍升至 42、Flash 由 43 升至 47",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/MistralAI/status/2136113685974421903",
+          "publishedAt": "2026-12-24T14:56:04Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 82,
+        "technicalDepth": 78,
+        "reproducibility": 78,
+        "credibility": 81
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 78.7. Notable harness-driven jump (+11 pts for Nano, +4 pts for Flash) on Artificial Analysis Coding Agent Index one week after Mistral 5 release. Incremental harness upgrade rather than new base model; below 80 threshold."
+    },
+    {
+      "id": "c20261224-particle-tracebench",
+      "title": "Particle 以 Apache 2.0 開源 TraceBench Agentic v1.0.0：5,000 筆真實生產編碼代理對話軌跡與重播基準工具，獲 SGLang 實測驗證",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ParticleAI/tracebench",
+          "publishedAt": "2026-12-23T19:43:02Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Suhail/status/2135823514016022969",
+          "publishedAt": "2026-12-23T19:43:02Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/sgl_project/status/2135857045882667183",
+          "publishedAt": "2026-12-23T21:56:16Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 79,
+        "technicalDepth": 81,
+        "reproducibility": 85,
+        "credibility": 80
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 79.2. Apache 2.0 benchmark with 5,000 production coding episodes (122,793 sequential calls, synthetic prompts preserving traffic shape/prefix reuse) verified by SGLang on 4x B200 (878 tok/s/GPU, 1.41s p90 TTFT). High practical value for inference engineering; just below 80 threshold."
+    },
+    {
+      "id": "c20261224-aa-intelligence-index-v511",
+      "title": "Artificial Analysis 升級 Intelligence Index 至 v5.1.1：Terminal-Bench 引入 mini-SWE-agent 3.1.0 上下文壓縮並修正 FrontierPhysics 計時評分",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2135920927972237477",
+          "publishedAt": "2026-12-24T02:10:07Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 78,
+        "technicalDepth": 78,
+        "reproducibility": 74,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 76.4. Important evaluation methodology update (DeepSeek V4.1 Flash +10.9pp on Terminal-Bench Science, GPT-6.3 Astra +4.6pp on FrontierPhysics; overall Spearman 0.999). Methodology patch rather than primary AI breakthrough."
+    },
+    {
+      "id": "c20261224-gemini-helium-aa-coding",
+      "title": "Artificial Analysis 實測 Google Gemini Helium 編碼代理表現：50 分略低於 Gemini 4 Hydrogen，但單任務成本降 2.6 倍、耗時減半",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2135980859253825731",
+          "publishedAt": "2026-12-24T06:08:16Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 73,
+        "interestingness": 78,
+        "technicalDepth": 76,
+        "reproducibility": 72,
+        "credibility": 85
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 75.9. Independent AA Coding Agent Index benchmark showing strong cost/latency efficiency ($1.72 vs $4.42, 66% fewer tokens, 51% faster) with a 9-point regression on SWE-Atlas-QnA-AA. Secondary eval report on existing closed model."
+    },
+    {
+      "id": "c20261224-mobius-1-semantic-router",
+      "title": "vLLM Semantic Router 團隊開源 MOBIUS-1：Apache 2.0 可擴充多模態決策核心模型，單次輸入讀取可掛載六大任務適配器",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/XunzhuoLiu/status/2135945117429350413",
+          "publishedAt": "2026-12-24T03:46:14Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2135950609862037546",
+          "publishedAt": "2026-12-24T04:08:04Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 75,
+        "technicalDepth": 76,
+        "reproducibility": 75,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 74.8. Interesting modular adapter architecture (Extract, Span, Verify, Relation, Box, Track) trained on AMD Instinct with Apache 2.0 weights on HF, but lacks independent third-party benchmark validation."
+    },
+    {
+      "id": "c20261224-arxiv-2612-37838-peb",
+      "title": "arXiv 2612.37838：Production Engineering Benchmark (PEB) — 於即時生產系統中評測 AI 代理的維運工程能力",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.37838",
+          "publishedAt": "2026-12-24T05:00:00Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 73,
+        "interestingness": 76,
+        "technicalDepth": 75,
+        "reproducibility": 72,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 74.1. Practical benchmark paper evaluating AI agents on live production engineering tasks; preprint without peer review or broad community adoption yet."
+    },
+    {
+      "id": "c20261224-arxiv-2612-39689-gd-nonconvex",
+      "title": "arXiv 2612.39689：證明當維度 d ≥ 7 時梯度下降在非凸最佳化問題中具備理論最優性",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.39689",
+          "publishedAt": "2026-12-23T18:30:30Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 70,
+        "technicalDepth": 80,
+        "reproducibility": 68,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.4. Strong theoretical optimization preprint submitted in window; awaits peer review and has narrower practitioner appeal."
+    },
+    {
+      "id": "c20261224-arxiv-2612-39690-session-master-kit",
+      "title": "arXiv 2612.39690：Session Master Kit — 執行長週期自主代理迴圈的系統架構研究",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.39690",
+          "publishedAt": "2026-12-23T18:30:34Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 71,
+        "interestingness": 75,
+        "technicalDepth": 73,
+        "reproducibility": 72,
+        "credibility": 71
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.55. Relevant agent-loop engineering preprint submitted in window; early preprint stage."
+    },
+    {
+      "id": "c20261224-naceai-drex-max-v25",
+      "title": "NaceAI 發表 Drex Max v2.5：於 Artificial Analysis Decision Index v2.1 取得 81 分並列第一",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2136122299883389378",
+          "publishedAt": "2026-12-24T15:30:18Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 71,
+        "interestingness": 73,
+        "technicalDepth": 70,
+        "reproducibility": 68,
+        "credibility": 82
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.95. Verified #1 tie (81) on AA Decision Index v2.1 alongside Salesforce Koa Decisions (Preview); proprietary model with limited technical disclosure."
+    },
+    {
+      "id": "c20261224-arxiv-2612-39664-answer-instability",
+      "title": "arXiv 2612.39664：準確率穩定但答案不穩定 — 刻畫與利用大型語言模型回答不穩定性",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.39664",
+          "publishedAt": "2026-12-23T18:18:18Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 74,
+        "technicalDepth": 74,
+        "reproducibility": 70,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72. Solid empirical LLM reliability preprint submitted in window."
+    },
+    {
+      "id": "c20261224-arxiv-2612-37768-ai-dishonesty",
+      "title": "arXiv 2612.37768：(Why) Are AI Models Dishonest? — 剖析 AI 模型產生不誠實行為之成因",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.37768",
+          "publishedAt": "2026-12-24T05:00:00Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 75,
+        "technicalDepth": 72,
+        "reproducibility": 68,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.55. Timely alignment/safety preprint announced in Dec 24 mailing."
+    },
+    {
+      "id": "c20261224-arxiv-2612-39682-rag-own-answer",
+      "title": "arXiv 2612.39682：將檢索增強模型自身的回答回灌上下文之隱藏代價",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.39682",
+          "publishedAt": "2026-12-23T18:28:40Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 69,
+        "interestingness": 72,
+        "technicalDepth": 73,
+        "reproducibility": 70,
+        "credibility": 71
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.9. Practical RAG failure-mode analysis preprint submitted in window."
+    },
+    {
+      "id": "c20261224-github-yetone-alma",
+      "title": "GitHub 開源專案 yetone/alma：以 Go 打造的跨平台 AI 代理執行框架與 herdr GUI 用戶端（單日獲 318 Stars）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/yetone/alma",
+          "publishedAt": "2026-12-24T12:09:19Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 66,
+        "interestingness": 74,
+        "technicalDepth": 70,
+        "reproducibility": 76,
+        "credibility": 70
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.7. Fast-rising Go cross-platform AI agent harness & GUI client created in window (318 stars); application-layer tooling."
+    },
+    {
+      "id": "c20261224-openai-gpt-ada-collab",
+      "title": "OpenAI 展示人類與 Voyager 系列模型 GPT-Ada 協作創作成果（1.6 萬讚）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/OpenAI/status/2135793003688288338",
+          "publishedAt": "2026-12-23T17:41:47Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 64,
+        "interestingness": 78,
+        "technicalDepth": 62,
+        "reproducibility": 58,
+        "credibility": 82
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 68. High-engagement creative showcase for GPT-Ada, which was already covered as our 2026-12-21 headline story; no new technical weights or benchmarks released."
+    },
+    {
+      "id": "c20261224-github-fastestdevalive-qotion",
+      "title": "GitHub 開源專案 fastestdevalive/qotion：內建 MCP 伺服器的自託管開源 Notion 替代方案（72 Stars）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/fastestdevalive/qotion",
+          "publishedAt": "2026-12-23T18:37:00Z",
+          "retrievedAt": "2026-12-25T01:26:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 70,
+        "technicalDepth": 66,
+        "reproducibility": 74,
+        "credibility": 66
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 67. TypeScript open-source collaborative workspace with built-in MCP server created in window; incremental developer tool."
+    }
+  ]
+}
