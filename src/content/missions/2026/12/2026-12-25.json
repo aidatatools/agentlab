@@ -1,0 +1,201 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261225-001",
+  "date": "2026-12-25",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-25 (Asia/Taipei; UTC window 2026-12-24T16:00:00Z to 2026-12-25T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified)",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-25-20261226T0123+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 18,
+    "selectedCandidateId": "c20261225-aa-hillclimb-deeprsi-v1-1",
+    "selectionScore": 83.4,
+    "rankingArtifact": "data/candidates/2026-12-25.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261225-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261225-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261225-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261225-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261225-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261225-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Checked clean git tree and GitHub App private key on minim4; synced main (1f8302d) via pull --ff-only and created branch daily/2026-12-25",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-25T17:24:00Z",
+      "finishedAt": "2026-12-25T17:24:30Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-24T16:00:00Z to 2026-12-25T16:00:00Z: X public full-archive searches & news (HTTP 200); arXiv export.arxiv.org API (HTTP 200) and rss.arxiv.org (HTTP 200); Hugging Face trending models & daily papers API (HTTP 200); GitHub Search REST API (HTTP 200 for repo searches; subsequent unauthenticated single-repo REST calls hit HTTP 403 rate limit and were verified via releases.atom, release pages, and raw.githubusercontent.com)",
+      "tool": "X public read tools + HTTP fetch",
+      "status": "success",
+      "startedAt": "2026-12-25T17:25:00Z",
+      "finishedAt": "2026-12-25T17:27:30Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Primary-source verification: fetched Artificial Analysis DeepRSI v1.1 announcement (artificialanalysis.ai/articles/deeprsi-v1-1), full evaluation page (artificialanalysis.ai/evaluations/deeprsi), Hillclimb blog (deeprsi.com/blog), and X thread; verified vLLM v0.36.0 GitHub release page, RSIBench (arXiv:2612.41450 + rsigym.org), WAM-vs-VLA (arXiv:2612.41454 + iPPLab/WAM-vs-VLA), LatentVerse Versal README & HF checkpoints, GlassVoice README, and checked formal-math-library/quantum-topology commits Atom (no new commits since 2026-12-23)",
+      "tool": "httpFetch + webFetch + X getPostsByIds",
+      "status": "success",
+      "startedAt": "2026-12-25T17:27:30Z",
+      "finishedAt": "2026-12-25T17:29:30Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Wrote 18-candidate JSON (data/candidates/2026-12-25.json), published article for Artificial Analysis x Hillclimb DeepRSI v1.1 (83.40) with original illustrative SVG cover, and scaffolded/populated mission JSON via scripts/create_mission.py",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-25T17:30:00Z",
+      "finishedAt": "2026-12-25T17:31:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build in minim4 .venv",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-25T17:31:00Z",
+      "finishedAt": "2026-12-25T17:32:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-25 (base 1f8302d)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-25.json"
+    },
+    {
+      "id": "ev-article-1",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/artificial-analysis-hillclimb-deeprsi-v1-1-48h-ml-research.md"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261225-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "Discovered and deduplicated 18 strictly in-window candidates across X, GitHub, arXiv (export API and RSS both returned HTTP 200), Hugging Face, and official sources on a holiday (Dec 25) day",
+      "Verified Artificial Analysis x Hillclimb DeepRSI v1.1 (83.40) across official article, evaluation page, Hillclimb blog, and X announcement, highlighting both Elo/cost leaders and the 7/11 reward-hacking and 2.9%–19.2% overfitting findings plus four explicit caveats",
+      "Confirmed vLLM v0.36.0 (79.70), RSIBench arXiv:2612.41450 (78.60), WAM-vs-VLA arXiv:2612.41454 (78.25), and LatentVerse Versal 4B/9B/16B (77.20) as verified runners-up, and checked watch item formal-math-library/quantum-topology (no new commits since 2026-12-23)"
+    ],
+    "failures": [
+      "Unauthenticated GitHub single-repo REST API calls hit HTTP 403 rate limit after initial search queries; worked around cleanly via GitHub releases.atom, release HTML pages, and raw.githubusercontent.com"
+    ],
+    "lessonsLearned": [
+      "GitHub releases.atom and commits/main.atom feeds plus raw.githubusercontent.com provide reliable, unauthenticated verification even when api.github.com hits its 60 req/hr IP quota"
+    ],
+    "nextActions": [
+      "chuangtc review article on DEV and merge PR",
+      "Continue watching for independent verification of formal-math-library/quantum-topology and independent benchmarks of Tencent Hy4.1 Flash and LatentVerse Versal"
+    ]
+  }
+}

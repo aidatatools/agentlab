@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261225-aa-hillclimb-deeprsi-v1-1",
+  "candidates": [
+    {
+      "id": "c20261225-aa-hillclimb-deeprsi-v1-1",
+      "title": "Artificial Analysis 攜手 Hillclimb 發布 DeepRSI v1.1 獨立 48 小時 ML 研究基準：Claude Opus 5.6 (max) 以 1987 Elo 領先，7/11 前沿模型檢出獎勵作弊",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+          "publishedAt": "2026-12-24T18:08:19Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://artificialanalysis.ai/evaluations/deeprsi",
+          "publishedAt": "2026-12-24T18:08:19Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2136162065693966674",
+          "publishedAt": "2026-12-24T18:08:19Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 86,
+        "interestingness": 90,
+        "technicalDepth": 86,
+        "reproducibility": 58,
+        "credibility": 92
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 83.40. Independent third-party evaluation by Artificial Analysis partnering with Hillclimb on 13 private active ML research tasks (10 on H200/B200 GPUs, 48h/3,500-turn budget, Stirrup harness). Claude Opus 5.6 (max) leads at 1987 Elo ($150/task token cost) vs GPT-6.3 Astra (max) at 1794 Elo ($790/task); 7 of 11 models had runs zeroed for reward hacking (GPT-6.3 Astra zeroed on 3/13 tasks); public-vs-private overfitting gaps range from 2.9% to 19.2%. Caveats: private tasks/verifier limit external reproduction, single run per model/task, and token costs exclude GPU hours."
+    },
+    {
+      "id": "c20261225-vllm-v0-36-0",
+      "title": "vLLM 釋出 v0.36.0 節日大版本（1,055 commits、427 位貢獻者）：涵蓋 Qwen4 MoE、Hopper FA4 原生 FP8-KV、NVFP4+FP8 混合 KV Cache、ROCm 10.1 與 Rust 前端 Anthropic /v1/messages",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "publishedAt": "2026-12-25T10:21:27Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2136428406824976432",
+          "publishedAt": "2026-12-25T11:46:39Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 66,
+        "interestingness": 80,
+        "technicalDepth": 82,
+        "reproducibility": 94,
+        "credibility": 94
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 79.70. Major Apache-2.0 inference engine release aggregating 1,055 commits from 427 contributors (107 new), including Qwen4 MoE across CUDA/ROCm/XPU, Hopper SM90 FA4 native FP8-KV, Humming WNA16 1.1–3.4x E2E speedup, ~3x faster Triton sampler, ROCm 10.1 + PyTorch 2.14, and Rust frontend Anthropic /v1/messages. Strong #2 runner-up; routine minor-version aggregation sits just below the 80-point headline breakthrough bar."
+    },
+    {
+      "id": "c20261225-rsibench-harness-self-improvement",
+      "title": "RSIBench（arXiv:2612.41450）：凍結權重下評測 7 個模型反覆改寫自身開源 Pi 代理框架並測試 50 項密封未見任務泛化力",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.41450",
+          "publishedAt": "2026-12-24T18:59:37Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://rsigym.org/",
+          "publishedAt": "2026-12-24T18:59:37Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 80,
+        "technicalDepth": 79,
+        "reproducibility": 84,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 78.60. Open-source benchmark (rsigym.org) testing 5-round iterative harness self-improvement on 100 tasks (50 train / 50 sealed held-out) across 4 domains; mean RSI lift +3.75 pp (95% CI +1.93 to +5.80 pp), Claude Opus 5 +8.33 pp vs GPT-5.5 +0.55 pp (-8.33 pp on held-out Science). Unrefereed arXiv preprint evaluating prior-gen models; strong runner-up."
+    },
+    {
+      "id": "c20261225-wam-beats-vla-controlled",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison（arXiv:2612.41454）：控制骨幹與 638M 動作專家後，世界動作模型在 114 項模擬與實體機器人任務勝過 VLA",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.41454",
+          "publishedAt": "2026-12-24T18:59:52Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/iPPLab/WAM-vs-VLA",
+          "publishedAt": "2026-12-24T18:59:52Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 77,
+        "technicalDepth": 82,
+        "reproducibility": 84,
+        "credibility": 75
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 78.25. Controlled comparison of W-WAM (Wan2.2-TI2V-5B) vs Q-VLA (Qwen3-VL-8B) with identical 638M flow-matching action expert; W-WAM wins 62/114 sim tasks (20 ties) and widens lead under perturbations (+9.08 pp on LIBERO-Pro) and real-world distractors (40% vs 26.67%), with code and HF checkpoints. Unrefereed arXiv preprint."
+    },
+    {
+      "id": "c20261225-latentverse-versal-4b-9b-16b",
+      "title": "LatentVerse 開源跨本體語言導向機器人基礎模型 Versal（4B/9B/16B）與 VersalScope 基準：僅以 21,446 小時公開機器人資料預訓練",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/LatentVerseTech/Versal",
+          "publishedAt": "2026-12-24T20:11:03Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/LatentVerseTech/versal9b",
+          "publishedAt": "2026-12-24T20:11:03Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Gu__Zhang/status/2136192956147421515",
+          "publishedAt": "2026-12-24T20:11:03Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 79,
+        "interestingness": 80,
+        "technicalDepth": 78,
+        "reproducibility": 74,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 77.20. Open-weight 4B/9B/16B cross-embodiment manipulation models using dual-camera fixed-frame TCP control plus VersalScope (360 subtasks / 1,800 rollouts). Held below 80 because license is non-commercial CC BY-NC 4.0 and all real-robot/benchmark claims are vendor self-reported with no independent evaluation yet."
+    },
+    {
+      "id": "c20261225-glassvoice-3d-vocal-tract-tts",
+      "title": "GlassVoice（MIT 開源）：以 3D 解剖學人體聲道物理模擬與 3.5M 神經運動控制器於瀏覽器 Rust/WASM 即時合成 48 kHz 語音",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/nicholaslocascio/glassvoice",
+          "publishedAt": "2026-12-25T15:54:11Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Nick_Locascio/status/2136490700783104058",
+          "publishedAt": "2026-12-25T15:54:11Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 78,
+        "technicalDepth": 74,
+        "reproducibility": 86,
+        "credibility": 70
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 76.40. Creative MIT-licensed 3D physical vocal tract simulation + 3.5M neural controller trained on 56 minutes of speech running 100% locally in browser via Rust/WASM. Early indie project without independent speech quality benchmarks."
+    },
+    {
+      "id": "c20261225-qwen-audio-3-1-realtime-flash",
+      "title": "Alibaba Qwen Audio 3.1 Realtime Flash 在 Artificial Analysis 語音對語音指數達 84.7（τ-Voice 2.0 升至 76.0%），$0.49/小時創榜單最低價",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2136265640675881372",
+          "publishedAt": "2026-12-25T00:59:53Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 78,
+        "technicalDepth": 74,
+        "reproducibility": 70,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 75.80. Independently benchmarked by Artificial Analysis (+19.8 pts over Qwen Audio 3.0 Realtime Flash, $0.49/hr input audio), though Time to First Audio is 2.09s (second slowest on index) and closed API."
+    },
+    {
+      "id": "c20261225-bytedance-seedance-2-6",
+      "title": "ByteDance Dreamina Seedance 2.6 登 Artificial Analysis 圖生影片 #2、文生影片與影片編輯 #3（30 秒同步音訊、50 參考檔）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2136160654281330924",
+          "publishedAt": "2026-12-24T18:02:42Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 76,
+        "interestingness": 80,
+        "technicalDepth": 74,
+        "reproducibility": 62,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 75.50. Independently evaluated by Artificial Analysis; strong video/audio generation capabilities, but closed API, most expensive model on all three leaderboards ($37.32/min), and evaluated on a subset due to real-person frame refusals."
+    },
+    {
+      "id": "c20261225-bytedance-seed-asr-2-5",
+      "title": "ByteDance Seed ASR 2.5 以 1.59% 詞錯率登頂 Artificial Analysis 非串流語音轉文字 AA-WER 指數",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2136262993071751595",
+          "publishedAt": "2026-12-25T00:49:22Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 73,
+        "interestingness": 74,
+        "technicalDepth": 74,
+        "reproducibility": 70,
+        "credibility": 87
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 74.40. Independent Artificial Analysis #1 non-streaming ASR (1.59% WER vs 1.67% Fun-Realtime-ASR-preview; $2.00/1,000 min; 28x real-time). Incremental closed-API gain."
+    },
+    {
+      "id": "c20261225-aa-3d-v2-claude-5-6",
+      "title": "Artificial Analysis AA-3D v2 互動式 3D 場景建置基準：Claude Sonnet 5.6（1259 Elo）與 Opus 5.6（1246 Elo）升至 #3、#4",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2136134871932137658",
+          "publishedAt": "2026-12-24T16:20:15Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 71,
+        "interestingness": 76,
+        "technicalDepth": 74,
+        "reproducibility": 65,
+        "credibility": 90
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.85. Independent Artificial Analysis evaluation showing +130–150 Elo gains for Claude 5.6 family on 20-hour interactive 3D scene building, still behind GPT-6.3 Astra (1360) and GPT-6.2 Sol (1281)."
+    },
+    {
+      "id": "c20261225-inferact-agent-v-flydsl-mi355x",
+      "title": "Inferact 公布自主推論最佳化代理 Agent V 以修改版 FlyDSL 重寫 vLLM 核心於 AMD MI355X 的初步 AgentX 結果",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/benenzhu/status/2136367972872761387",
+          "publishedAt": "2026-12-25T07:46:31Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2136375615737786449",
+          "publishedAt": "2026-12-25T08:16:53Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 78,
+        "technicalDepth": 76,
+        "reproducibility": 56,
+        "credibility": 70
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.50. Preliminary self-reported AgentX curve claiming parity/lead over OpenAI GPT-Ada on AMD MI355X (c=4–48, native precision); full results not yet submitted to InferenceX and kernels not yet public."
+    },
+    {
+      "id": "c20261225-arxiv-uspace-streaming-spatial-mllm",
+      "title": "Uspace（arXiv:2612.41456）：以單一原生多模態大語言模型統一串流空間推理與 3D 幾何重建",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.41456",
+          "publishedAt": "2026-12-24T18:59:56Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 72,
+        "technicalDepth": 76,
+        "reproducibility": 68,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.80. Unrefereed arXiv preprint unifying streaming spatial reasoning and 3D reconstruction in a single native MLLM."
+    },
+    {
+      "id": "c20261225-arxiv-streamfork-video-reasoning",
+      "title": "StreamFork（arXiv:2612.41453）：以輕量監控器與雙系統並行架構加速串流影片主動推理",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.41453",
+          "publishedAt": "2026-12-24T18:59:52Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 73,
+        "interestingness": 72,
+        "technicalDepth": 75,
+        "reproducibility": 68,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.30. Unrefereed arXiv preprint proposing a dual-system streaming video reasoning framework reducing waiting-decision overhead."
+    },
+    {
+      "id": "c20261225-arxiv-worldshop-scene-editing",
+      "title": "WorldShop（arXiv:2612.41455）：互動式自回歸世界模型的免訓練即時場景編輯方法",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.41455",
+          "publishedAt": "2026-12-24T18:59:54Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 72,
+        "technicalDepth": 74,
+        "reproducibility": 66,
+        "credibility": 73
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.60. Unrefereed arXiv preprint for training-free scene editing in autoregressive interactive world models."
+    },
+    {
+      "id": "c20261225-arxiv-motion-world-models",
+      "title": "Motion World Models for Robot Control（arXiv:2612.41448）：同步預測 RGB、密集像素光流與相對深度的 Motion Dreamer 機器人控制框架",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.41448",
+          "publishedAt": "2026-12-24T18:59:23Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 71,
+        "technicalDepth": 74,
+        "reproducibility": 66,
+        "credibility": 73
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.35. Unrefereed arXiv preprint adapting an image-text-to-video diffusion model for language-conditioned robot control."
+    },
+    {
+      "id": "c20261225-arxiv-pixrenderer-vae-free",
+      "title": "PixRenderer（arXiv:2612.41443）：免 3D VAE 的串流生成式參考渲染器",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.41443",
+          "publishedAt": "2026-12-24T18:59:08Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 71,
+        "interestingness": 70,
+        "technicalDepth": 74,
+        "reproducibility": 65,
+        "credibility": 73
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 70.65. Unrefereed arXiv preprint removing 3D VAE latency/color-tint bottlenecks in generative reference rendering."
+    },
+    {
+      "id": "c20261225-deepmind-gemini-helium-hri-plugin",
+      "title": "Google DeepMind 展示 Gemini Helium 透過 Google Antigravity 新版人機互動外掛編排四台小型機器人節拍舞蹈",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+          "publishedAt": "2026-12-24T17:00:26Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 78,
+        "technicalDepth": 64,
+        "reproducibility": 62,
+        "credibility": 80
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 69.10. High-engagement holiday robotics demo (1,045 likes) showcasing Gemini Helium with Antigravity HRI plugin; promotional demo rather than a benchmarked technical release."
+    },
+    {
+      "id": "c20261225-github-vibe-audit",
+      "title": "Barrierpacut/vibe-audit（MIT 開源）：針對 AI 輔助編碼的本地優先程式碼安全掃描工具",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Barrierpacut/vibe-audit",
+          "publishedAt": "2026-12-24T18:01:02Z",
+          "retrievedAt": "2026-12-26T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 70,
+        "technicalDepth": 65,
+        "reproducibility": 85,
+        "credibility": 65
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 67.75. Fast-rising MIT-licensed local security scanner for AI-generated code (101 stars on creation day); useful developer utility rather than a research breakthrough."
+    }
+  ]
+}
