@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="100%" stop-color="#111b33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="36" y="32" width="1128" height="566" rx="20" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <text x="72" y="84" fill="#22d3ee" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="2">AGENTLAB DAILY RESEARCH · 2026-12-26</text>
+  <text x="72" y="134" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="800">Ant Group Ling-3.3-flash (MIT Open Weights)</text>
+  <text x="72" y="170" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="19">560B Total / 25B Active Hybrid-Linear MoE · 1M Context · Native Text + Image + Video · Day-0 vLLM &amp; SGLang</text>
+  <rect x="72" y="194" width="1056" height="3" fill="url(#accent)" rx="2"/>
+
+  <!-- Left Panel: Verified AA & Model Card Gains -->
+  <rect x="72" y="222" width="530" height="300" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="96" y="256" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="15" font-weight="700">BENCHMARK JUMP AT SAME 560B/25B SCALE</text>
+
+  <text x="96" y="296" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">AA Intelligence Index v5.1.1 (Independent)</text>
+  <text x="578" y="296" text-anchor="end" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="15" font-weight="800">30 → 41 (#2 / 19 Open)</text>
+  <rect x="96" y="306" width="482" height="12" rx="6" fill="#0f172a"/>
+  <rect x="96" y="306" width="380" height="12" rx="6" fill="#22d3ee"/>
+
+  <text x="96" y="350" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Terminal-Bench-Science 0.1 (Model Card)</text>
+  <text x="578" y="350" text-anchor="end" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="15" font-weight="800">19.1% → 39.0%</text>
+  <rect x="96" y="360" width="482" height="12" rx="6" fill="#0f172a"/>
+  <rect x="96" y="360" width="340" height="12" rx="6" fill="#60a5fa"/>
+
+  <text x="96" y="404" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">HLE Diamond (Model Card)</text>
+  <text x="578" y="404" text-anchor="end" fill="#818cf8" font-family="system-ui, sans-serif" font-size="15" font-weight="800">18.5 → 37.1</text>
+  <rect x="96" y="414" width="482" height="12" rx="6" fill="#0f172a"/>
+  <rect x="96" y="414" width="320" height="12" rx="6" fill="#818cf8"/>
+
+  <text x="96" y="458" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">AutomationBench-AA (Model Card)</text>
+  <text x="578" y="458" text-anchor="end" fill="#a78bfa" font-family="system-ui, sans-serif" font-size="15" font-weight="800">64.4 → 78.7</text>
+  <rect x="96" y="468" width="482" height="12" rx="6" fill="#0f172a"/>
+  <rect x="96" y="468" width="415" height="12" rx="6" fill="#a78bfa"/>
+
+  <text x="96" y="504" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">AA-Omniscience hallucination rate: 34.7% → 20.8% (-40% rel.) · GDP.pdf: 24.8% → 38.0%</text>
+
+  <!-- Right Panel: Architecture & Deployment Reality -->
+  <rect x="626" y="222" width="502" height="300" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="650" y="256" fill="#a78bfa" font-family="system-ui, sans-serif" font-size="15" font-weight="700">ARCHITECTURE &amp; DEPLOYMENT REALITY</text>
+
+  <text x="650" y="294" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Hybrid-Linear MoE (72 Layers)</text>
+  <text x="650" y="316" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">63 KDA + 9 CSA (7:1) · 4 Dense · 512 Routed / 8 Active Experts</text>
+
+  <text x="650" y="356" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Permissive MIT License + DSpark Draft</text>
+  <text x="650" y="378" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">No MAU/revenue restriction · Day-0 vLLM, SGLang &amp; DeepInfra</text>
+
+  <text x="650" y="418" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Hardware &amp; Verbosity Trade-offs</text>
+  <text x="650" y="440" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">566.71 GB FP8 weights → 8×141GB (H200/B200) or 4×GB300</text>
+  <text x="650" y="462" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">AA Verbosity: 195k output tokens/task (#14/19 vs 134k median)</text>
+  <text x="650" y="484" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">AA API speed &amp; cost: not yet independently benchmarked</text>
+
+  <text x="72" y="564" fill="#64748b" font-family="system-ui, sans-serif" font-size="13">Sources: Hugging Face inclusionAI/Ling-3.3-flash · Artificial Analysis · vLLM · SGLang · Original AgentLab illustration</text>
+</svg>
