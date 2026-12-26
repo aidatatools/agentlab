@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": "c20261226-ant-ling-3-3-flash",
+  "candidates": [
+    {
+      "id": "c20261226-ant-ling-3-3-flash",
+      "title": "螞蟻集團 inclusionAI 以 MIT 授權開源 Ling-3.3-flash（560B/25B 原生多模態 1M 上下文 MoE）：Artificial Analysis 指數躍升至 41（大型開源第 2 名）並獲 vLLM 與 SGLang 首日支援",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "publishedAt": "2026-12-25T16:51:22Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AntLingAGI/status/2136548667024883920",
+          "publishedAt": "2026-12-25T19:44:32Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://artificialanalysis.ai/models/ling-3-3-flash",
+          "publishedAt": "2026-12-25T19:44:32Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/vllm_project/status/2136618713776541871",
+          "publishedAt": "2026-12-26T00:22:52Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/sgl_project/status/2136627221225963589",
+          "publishedAt": "2026-12-26T00:56:40Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 88,
+        "interestingness": 90,
+        "technicalDepth": 89,
+        "reproducibility": 82,
+        "credibility": 93
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 88.30. Ant Group inclusionAI open-sourced Ling-3.3-flash (560B total / 25B active native multimodal text+image+video MoE, 1M context, 63 KDA + 9 CSA 7:1 hybrid-linear architecture, 566.71 GB FP8 weights) under a permissive MIT license, plus MIT DSpark draft model. Independently verified by Artificial Analysis Intelligence Index v5.1.1 at 41 (#2 of 19 open-weight models >150B, +11 pts over Ling-3.2-flash at identical size). Day-0 support verified in both vLLM and SGLang, plus DeepInfra API on Dec 26. Caveats: 8x141GB or 4xGB300 GPU requirement, elevated verbosity (195k vs 134k median output tokens/task on AA), AA speed/cost not yet benchmarked, and self-reported task modifications on SkillsBench/Toolathlon."
+    },
+    {
+      "id": "c20261226-sglang-kimi-k3-1-pro-mi355x",
+      "title": "SGLang 聖誕夜更新：透過兩天代理自動調優，在 8× AMD MI355X（FP4）上以 +60% 吞吐量（c32）超越 GPT-Ada 預覽版",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/sgl_project/status/2136680753505378470",
+          "publishedAt": "2026-12-26T04:29:23Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/sgl_project/status/2136680756483371396",
+          "publishedAt": "2026-12-26T04:29:24Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 84,
+        "technicalDepth": 80,
+        "reproducibility": 68,
+        "credibility": 78
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 78.40. Preliminary AgentX results on 8x AMD MI355X (single node, FP4) for Kimi K3.1 Pro using a two-day agentic hill-climb: +60% throughput at c32 (175 tok/s/user), +24% at c48 (112 tok/s/user), +19% at c56 (91 tok/s/user). Strong #2 runner-up, but optimizations are not yet landed on SGLang main nor independently verified by SemiAnalysis."
+    },
+    {
+      "id": "c20261226-atomicchat-hy4-1-flash-uncensored-12gb",
+      "title": "AtomicChat 發布 12GB VRAM 可執行的 Uncensored Tencent Hy4.1 Flash（專家與 36GB Engram 卸載至 RAM/SSD）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/atomic_chat_hq/status/2136854144052769071",
+          "publishedAt": "2026-12-26T15:58:23Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 82,
+        "technicalDepth": 74,
+        "reproducibility": 76,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.90. Community derivative of Tencent Hy4.1 Flash keeping attention weights in 12 GB VRAM while offloading MoE experts and the 36 GB Engram table to RAM/SSD; author reports refusals dropped from 83% to near 0% with 94.7% quality retention, pending independent benchmarks."
+    },
+    {
+      "id": "c20261226-veraniusgate-veranius",
+      "title": "Veranius（GitHub 70★）：Go 語言本機 AI 供應商 Enclave 證明驗證閘道（「No proof, no prompt」）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/veraniusgate/veranius",
+          "publishedAt": "2026-12-25T21:10:44Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 76,
+        "technicalDepth": 74,
+        "reproducibility": 80,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.40. Newly created Go client-side attestation gate that checks an AI provider's confidential-computing enclave before sending every prompt; timely privacy-preserving inference tooling, early-stage repo."
+    },
+    {
+      "id": "c20261226-0xshug0-audio-cpp",
+      "title": "0xShug0/audio.cpp（GitHub 5,160★）：基於 ggml 的純 C++ 一體化音訊模型推理引擎（TTS/STT/VAD）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/0xShug0/audio.cpp",
+          "publishedAt": "2026-12-26T15:53:58Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 76,
+        "technicalDepth": 76,
+        "reproducibility": 86,
+        "credibility": 80
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.10. High-traction pure C++ ggml audio inference runtime (TTS, STT, VAD) with active commits in window; incremental update rather than a major single-day breakthrough."
+    },
+    {
+      "id": "c20261226-tencentcloud-cubesandbox",
+      "title": "TencentCloud/CubeSandbox（GitHub 13,735★）：AI 代理即時併發輕量安全沙盒窗口內更新",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/TencentCloud/CubeSandbox",
+          "publishedAt": "2026-12-26T15:56:48Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 74,
+        "technicalDepth": 76,
+        "reproducibility": 86,
+        "credibility": 84
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.40. Well-established agent execution sandbox repository receiving active commits during the window; no major milestone release."
+    },
+    {
+      "id": "c20261226-vllm-omni-update",
+      "title": "vllm-project/vllm-omni（GitHub 8,604★）：全模態模型推理框架窗口內持續更新",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/vllm-project/vllm-omni",
+          "publishedAt": "2026-12-26T15:54:06Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 56,
+        "interestingness": 72,
+        "technicalDepth": 78,
+        "reproducibility": 88,
+        "credibility": 86
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 72.20. Official vLLM omni-modality inference framework with in-window pushes; incremental engineering commits."
+    },
+    {
+      "id": "c20261226-farrashaykar-anywheremcp",
+      "title": "AnywhereMCP（GitHub 101★）：Rust 撰寫的輕量自架 MCP Gateway",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/farrashaykar/AnywhereMCP",
+          "publishedAt": "2026-12-25T19:17:23Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 76,
+        "technicalDepth": 72,
+        "reproducibility": 84,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 71.40. Fastest-growing AI repo created inside the Dec 26 window (101 stars in <24h), offering a lightweight self-hosted Rust MCP gateway connecting web/desktop agents to local dev environments."
+    },
+    {
+      "id": "c20261226-mdiri-soduwork",
+      "title": "mdiri-ai/SoduWork（GitHub 10,358★）：自架多代理與多 Harness 團隊協作引擎",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-26T15:50:27Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 72,
+        "technicalDepth": 72,
+        "reproducibility": 82,
+        "credibility": 78
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 69.00. Popular self-hosted multi-harness agent collaboration platform with in-window commits; routine maintenance."
+    },
+    {
+      "id": "c20261226-varien199x-hako",
+      "title": "hako（GitHub 7★）：3.17 MB 純 Rust、無 llama.cpp 依賴的端側 LLM 推理引擎（TUI 與 Android）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/varien199x/hako",
+          "publishedAt": "2026-12-25T16:58:01Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 72,
+        "technicalDepth": 70,
+        "reproducibility": 78,
+        "credibility": 68
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 67.90. Newly created compact 3.17 MB pure-Rust on-device LLM runtime with zero llama.cpp dependency; early-stage project."
+    },
+    {
+      "id": "c20261226-simonschubert-omalauncher",
+      "title": "SimonSchubert/omalauncher（GitHub 1,743★）：整合 AI 代理即時建置小工具與 App 的代理型 Android 桌面",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/SimonSchubert/omalauncher",
+          "publishedAt": "2026-12-26T15:52:12Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 52,
+        "interestingness": 74,
+        "technicalDepth": 64,
+        "reproducibility": 78,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 66.00. Active agentic Android launcher repository updated in window; interesting UX direction without a major new release."
+    },
+    {
+      "id": "c20261226-itiscuthnotcup-genealogy-agent-skills",
+      "title": "genealogy-agent-skills（GitHub 61★）：Apache-2.0 一手史料系譜研究 AI Agent Skills 與標準庫 CLI",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills",
+          "publishedAt": "2026-12-25T21:09:47Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 66,
+        "technicalDepth": 64,
+        "reproducibility": 84,
+        "credibility": 74
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 64.30. Clean Apache-2.0 domain-specific agent skill pack for primary-source archival genealogy research; niche scope."
+    },
+    {
+      "id": "c20261226-use-jx-tiangong-long",
+      "title": "Tiangong-LoNG（GitHub 3★）：天工 3.0 人形機器人端對端視覺導航與全身控制非官方復現",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/USE-jx/Tiangong-LoNG",
+          "publishedAt": "2026-12-26T06:37:06Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 56,
+        "interestingness": 70,
+        "technicalDepth": 68,
+        "reproducibility": 64,
+        "credibility": 64
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 63.90. Early unofficial Physical AI reproduction of LoNG visual navigation and whole-body control for Tiangong 3.0 humanoid robots."
+    },
+    {
+      "id": "c20261226-gd4ai-obsidian-llm-wiki",
+      "title": "GD4AI/obsidian-llm-wiki（GitHub 925★）：Karpathy LLM Wiki 概念的 Obsidian 外掛實作",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/GD4AI/obsidian-llm-wiki",
+          "publishedAt": "2026-12-26T15:56:04Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 48,
+        "interestingness": 72,
+        "technicalDepth": 60,
+        "reproducibility": 82,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 63.90. Popular Obsidian plugin implementing Karpathy's LLM Wiki workflow; incremental push in window."
+    },
+    {
+      "id": "c20261226-mcncarl-reed",
+      "title": "Reed（GitHub 56★）：支援 WeChat/WeCom/Feishu/Lark/Gmail 與 AI 對話快照的本機唯讀查詢工具",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/mcncarl/Reed",
+          "publishedAt": "2026-12-26T04:01:45Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 70,
+        "technicalDepth": 62,
+        "reproducibility": 78,
+        "credibility": 70
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 63.60. Practical local read-only personal knowledge/message indexing CLI created in window."
+    },
+    {
+      "id": "c20261226-liteboy-spire-rsi",
+      "title": "spire-rsi（GitHub 2★）：凍結權重 LLM + Harness 在《殺戮尖塔 2》上的 RSI 探索專案",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/liteboy-bit/spire-rsi",
+          "publishedAt": "2026-12-26T03:59:09Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 52,
+        "interestingness": 68,
+        "technicalDepth": 62,
+        "reproducibility": 72,
+        "credibility": 62
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 62.00. Experimental open-source harness RSI sandbox inspired by frozen-LLM self-improvement benchmarks."
+    },
+    {
+      "id": "c20261226-sachekdenis-spinormind",
+      "title": "SpinorMind（GitHub 38★）：C++ 實作旋量場論 LLM 架構與 5 項形式定理宣稱",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/SachekDenis/SpinorMind",
+          "publishedAt": "2026-12-25T20:01:52Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 52,
+        "interestingness": 68,
+        "technicalDepth": 66,
+        "reproducibility": 64,
+        "credibility": 45
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 59.90. Novel field-theoretic C++ LLM proposal claiming 5 formal theorems, but lacks peer review, standard benchmarks, or independent verification."
+    },
+    {
+      "id": "c20261226-openai-codex-holiday-resets",
+      "title": "OpenAI 聖誕假期二度重置 Codex 與 ChatGPT 用量額度",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/CodexUpdate/status/2136848367879704801",
+          "publishedAt": "2026-12-26T15:35:26Z",
+          "retrievedAt": "2026-12-27T01:28:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 68,
+        "technicalDepth": 30,
+        "reproducibility": 50,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 48.20. Holiday usage-quota reset promotion for Codex and ChatGPT subscribers; operational announcement rather than a technical or research breakthrough."
+    }
+  ]
+}
