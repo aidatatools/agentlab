@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261227-001",
+  "date": "2026-12-27",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-27 (Asia/Taipei; UTC window 2026-12-26T16:00:00Z to 2026-12-27T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified) or documented no-publish decision",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-27-20261228T0121+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 19,
+    "selectedCandidateId": null,
+    "selectionScore": null,
+    "rankingArtifact": "data/candidates/2026-12-27.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261227-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261227-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261227-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261227-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Verified clean git tree and GitHub App private key on minim4; checked out main, pull --ff-only (63d1e58, PR #80 merged) and created branch daily/2026-12-27",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-27T17:21:15Z",
+      "finishedAt": "2026-12-27T17:22:00Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-26T16:00:00Z to 2026-12-27T16:00:00Z: X public full-archive searches (HTTP 200; engagement operators such as min_likes are not supported and were stripped by the API); arXiv export.arxiv.org API (HTTP 200, 0 submissions in window; latest cs.AI/LG/CL paper 2612.41455v1 submitted 2026-12-24T18:59:54Z) and rss.arxiv.org cs.AI (HTTP 200, 0 items, holiday/weekend freeze); GitHub via authenticated gh on minim4 (search API: 103 repos created in window with >=15 stars, mostly spam/game-cheat repos filtered out; commits of openai/math and anthropics/formal-math; releases of 8 key repos); Hugging Face models/datasets API (HTTP 200). Unauthenticated GitHub REST from the agent sandbox returned HTTP 403 rate limit, so gh on minim4 was used instead",
+      "tool": "X public read tools + HTTP fetch + gh",
+      "status": "success",
+      "startedAt": "2026-12-27T17:22:00Z",
+      "finishedAt": "2026-12-27T17:26:00Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-arxiv",
+        "ev-github"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Primary-source verification of top candidates: openai/math commit 5fb5af031f and PR #11 metadata (merged 2026-12-27T07:10:01Z by dr-openai, 300 files, +4,280,748 lines), README/history.md December 25 entry and lean/formalization.yaml entries for the 8 new manuscripts; Andrew Sutherland's verification page (last updated 2026-12-24 04:33 UTC, family 386 only, 48/48); i10x coverage (Dec 27 10:51 CET) confirming no independent check of the new release; KaarelKurik/mandelbrot-mlc repo/commit dates (2026-12-25, out of window); HF dates for Mimamsa, GPT-OSS-Swallow-20B (12-22, out), VoxNexus (11-25, out), GLM-5.4 (12-01, out); PyPI pydantic-ai-pax 1.0.0 (2026-12-23, out); The New Stack Perplexity for Engineering article (Dec 18, out)",
+      "tool": "gh + httpFetch + webFetch + X getPostsByIds",
+      "status": "success",
+      "startedAt": "2026-12-27T17:24:00Z",
+      "finishedAt": "2026-12-27T17:27:30Z",
+      "evidenceIds": [
+        "ev-openai-math",
+        "ev-sutherland",
+        "ev-i10x"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Wrote 19-candidate JSON (data/candidates/2026-12-27.json) and scaffolded/populated mission JSON via scripts/create_mission.py; no article written because the only >=80 in-window candidate (OpenAI full BSD claim, 89.35) lacks independent verification and the other >=80 item (mandelbrot-mlc Lean, 86.45) is out of window",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-27T17:27:37Z",
+      "finishedAt": "2026-12-27T17:27:37Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build in minim4 .venv",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-27T17:27:37Z",
+      "finishedAt": "2026-12-27T17:27:41Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-27 (base 63d1e58)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-27.json"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "url",
+      "ref": "https://export.arxiv.org/api/query?search_query=(cat:cs.AI+OR+cat:cs.LG+OR+cat:cs.CL+OR+cat:cs.RO+OR+cat:cs.CV+OR+cat:cs.MA)+AND+submittedDate:[202612261600+TO+202612271600]"
+    },
+    {
+      "id": "ev-github",
+      "type": "url",
+      "ref": "https://github.com/openai/math/commits/main"
+    },
+    {
+      "id": "ev-openai-math",
+      "type": "url",
+      "ref": "https://github.com/openai/math/pull/11"
+    },
+    {
+      "id": "ev-sutherland",
+      "type": "url",
+      "ref": "https://math.mit.edu/~drew/openai-bsd/"
+    },
+    {
+      "id": "ev-i10x",
+      "type": "url",
+      "ref": "https://i10x.ai/news/openai-birch-swinnerton-dyer-full-formula-lean"
+    }
+  ],
+  "outcome": {
+    "articleId": null,
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "Discovered and deduplicated 19 candidates (18 in window + 1 out-of-window flag) across X, GitHub and Hugging Face; arXiv returned HTTP 200 with 0 in-window submissions (holiday/weekend freeze)",
+      "Caught the OpenAI openai/math December 25 family-387 release (full BSD for abelian varieties over number fields) in window via commit 5fb5af031f and verified repository facts against primary sources"
+    ],
+    "failures": [
+      "Unauthenticated GitHub REST calls from the agent sandbox hit HTTP 403 rate limit; switched to authenticated gh on minim4",
+      "Could not locate the original source for the KV-cache 36→3.75 GiB claim or a public repo for Answr/Krater/hackbot; recorded as unverified"
+    ],
+    "lessonsLearned": [
+      "A self-published claim with public Lean code is still not independently verified: wait for an external comparator/kernel check (e.g. Sutherland's page) before publishing",
+      "KaarelKurik/mandelbrot-mlc (2026-12-25) was missed by the 12-25 run; search X for Lean/Mathlib formalization claims by keyword each run"
+    ],
+    "nextActions": [
+      "chuangtc review the no-publish decision and merge PR",
+      "Watch math.mit.edu/~drew/ and Lean community for an independent check of openai/math family 387; if published, consider an article in that day's window",
+      "Jason to decide whether to backfill KaarelKurik/mandelbrot-mlc (86.45 provisional, out of window, no expert review)"
+    ]
+  }
+}
