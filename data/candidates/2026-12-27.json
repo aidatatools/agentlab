@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261227-openai-math-full-bsd-family-387",
+      "title": "OpenAI openai/math 12/25 更新：8 篇手稿與 Lean 形式化宣稱證明數域上所有阿貝爾簇的完整 Birch–Swinnerton-Dyer 猜想（family 387）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/commit/5fb5af031f",
+          "publishedAt": "2026-12-27T06:53:23Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/pull/11",
+          "publishedAt": "2026-12-27T07:10:01Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/danintheory/status/2137083755848438014",
+          "publishedAt": "2026-12-27T07:10:47Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/gdb/status/2137109245749575957",
+          "publishedAt": "2026-12-27T08:52:04Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "publishedAt": "2026-12-27T07:10:01Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 98,
+        "interestingness": 97,
+        "technicalDepth": 95,
+        "reproducibility": 70,
+        "credibility": 62
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 89.35. Highest-impact in-window item: commit 5fb5af031f (2026-12-27T06:53:23Z, +4,280,748/-130 lines, 300 files) merged via PR #11 at 07:10:01Z adds eight manuscripts dated December 25 (Artin holomorphy, Synthetic arithmetic cohomology I-IV, strong BSD over Q, BSD for abelian varieties over number fields, equivariant BSD with Artin twists) plus Lean formalizations, and a one-sentence correction to the Dec 19 Sha-finiteness paper (Prop. 18.3, p. 479). Rejected for publication: no independent verification exists in the window. Andrew Sutherland's MIT verification page (math.mit.edu/~drew/openai-bsd/) was last updated 2026-12-24 04:33 UTC and covers only the Dec 19 family 386 (48/48 checks); i10x (Dec 27 10:51 CET) reports no independent check of the new release, ~2,478 PDF pages, and that the Lean guide itself says Artin-twist leading coefficients and a Kato-comparison step lie outside Lean. Fail closed per rank/verify policy; revisit when an independent comparator/kernel check of the 11 family-387 challenges is published."
+    },
+    {
+      "id": "c20261227-kaarelkurik-mandelbrot-mlc-lean",
+      "title": "［窗口外補記］KaarelKurik/mandelbrot-mlc：Claude 代理依 Jaswal 預印本寫出 Mandelbrot 集局部連通（MLC）的 Lean 4 證明",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/KaarelKurik/mandelbrot-mlc",
+          "publishedAt": "2026-12-25T06:52:04Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/YaffFesh/status/2136882394586026125",
+          "publishedAt": "2026-12-26T17:50:38Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/anthonycclemons/status/2136921103360499843",
+          "publishedAt": "2026-12-26T20:24:27Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 92,
+        "interestingness": 90,
+        "technicalDepth": 88,
+        "reproducibility": 85,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 86.45. Out of window: single commit 1927e00 at 2026-12-25T06:52:04Z (repo created 07:06:15Z) belongs to the 2026-12-25 Taipei window and was missed by that run; in-window items are an individual's from-source rebuild (Lean 4.36.0, 0 errors, standard axioms) and commentary. No institutional/expert verification and Jaswal's preprints are unreviewed. Not published; flagged to Jason for a backfill decision."
+    },
+    {
+      "id": "c20261227-compactintelligence-mimamsa",
+      "title": "Compact Intelligence 釋出 Mimamsa：Apache 2.0 印度語系最大開放後訓練資料集（SFT 8.8B tokens 與首個印度語 RL 資料集）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/varundaiya/status/2137167882156990815",
+          "publishedAt": "2026-12-27T12:45:00Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://huggingface.co/datasets/compactintelligence-ai/Mimamsa-SFT-v1",
+          "publishedAt": "2026-12-27T05:46:07Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://huggingface.co/datasets/compactintelligence-ai/Mimamsa-RL-v1",
+          "publishedAt": "2026-12-26T12:55:23Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 66,
+        "technicalDepth": 68,
+        "reproducibility": 80,
+        "credibility": 68
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.50. Real in-window dataset release (HF SFT repo created 2026-12-27T05:46:07Z, announcement 12:45Z, Apache 2.0). 'Largest open post-training dataset for Indian languages' is self-described; no independent evaluation; 0 likes on HF at retrieval. Below 80."
+    },
+    {
+      "id": "c20261227-luma-1-5k-humanoid",
+      "title": "兩人以 5,000 美元、3D 列印與 RTX 4050 筆電從零打造會走路的人形機器人 LUMA-1（檳城）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/tehbingquan/status/2137086572592083343",
+          "publishedAt": "2026-12-27T07:21:58Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 82,
+        "technicalDepth": 62,
+        "reproducibility": 35,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.65. Single X post with walking video: 1.03 m / 25.6 kg, 19 custom FOC actuators, passive-spring ankles, own CAD/firmware/MuJoCo RL stack. Not yet open-sourced ('once it's ready'); no repository, paper or independent demo. Interesting but not reproducible or verified."
+    },
+    {
+      "id": "c20261227-muse-glimmer-1-5-30b-loomed",
+      "title": "Muse Glimmer 1.5 30B Loomed：僅微調 4 個注意力張量並加 104 MiB 迴圈 sidecar 的 Apache-2.0 量化版（純 Rust 訓練/量化）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Neil_KPS/status/2136923079997833687",
+          "publishedAt": "2026-12-26T20:32:19Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 55,
+        "technicalDepth": 70,
+        "reproducibility": 70,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.25. Community quantization/fine-tune with detailed lineage claims (623/627 tensors byte-identical, held-out KL 0.00073); niche, self-reported evaluation only."
+    },
+    {
+      "id": "c20261227-krater-local-inference-engine",
+      "title": "Krater：用 Claude Opus 5.6 兩天約 150 次建置自動調校 AMD Caldera 推論引擎，RX 7900 XTX 上 Qwen4-35B 由 145 提升至 370 tok/s（社群報導）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/TeksEdge/status/2136976605440254097",
+          "publishedAt": "2026-12-27T00:05:00Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 58,
+        "interestingness": 70,
+        "technicalDepth": 60,
+        "reproducibility": 45,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 58.15. Second-hand X report of a developer's agent-optimized local inference engine; throughput numbers are self-reported and no source repository was identified in the window. Unverified."
+    },
+    {
+      "id": "c20261227-pingdotgg-t3os",
+      "title": "pingdotgg/t3os：專為 AI 代理機群打造的 Ubuntu 26.04 系統映像（MIT，早期 alpha）於窗口內持續更新",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/pingdotgg/t3os",
+          "publishedAt": "2026-12-27T01:21:27Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/hualin_ai/status/2136986696893792628",
+          "publishedAt": "2026-12-27T00:45:00Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 65,
+        "technicalDepth": 50,
+        "reproducibility": 75,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.50. Repo created 2026-12-21 (out of window); in-window activity is pushes (last 2026-12-27T01:21:27Z) and community coverage; ~1,570 stars, MIT, self-described 'pretty sloppy, early alpha'. Incremental."
+    },
+    {
+      "id": "c20261227-mattt21-torc-open-health-band",
+      "title": "mattt21/torc：開源健康手環（ECG、脈搏、血氧、膚溫、皮膚電導與動作）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/mattt21/torc",
+          "publishedAt": "2026-12-26T17:40:17Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 65,
+        "technicalDepth": 60,
+        "reproducibility": 60,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.25. New repo in window (created 2026-12-26T17:40:17Z, 77 stars, no SPDX license detected). Hardware project, not independently evaluated."
+    },
+    {
+      "id": "c20261227-pedrosanders-answr-zero-token-voice",
+      "title": "Answr：『零 token 架構』語音 AI 框架，宣稱語音代理零 LLM token 完成牙醫預約",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/pedrosanders_/status/2136920430002819453",
+          "publishedAt": "2026-12-26T20:21:47Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 55,
+        "reproducibility": 40,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.75. Launch post with demo video; architecture argument (precompute most voice-AI flows ahead of time). No public repository located via GitHub search; unverified."
+    },
+    {
+      "id": "c20261227-deepopen-daacoo",
+      "title": "deepopen-com/daacoo：ESP32 上的即時語音 AI，支援 100+ 模型與安全 WebSocket",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/deepopen-com/daacoo",
+          "publishedAt": "2026-12-27T10:35:14Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 60,
+        "technicalDepth": 55,
+        "reproducibility": 65,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.25. New repo in window (created 2026-12-27T10:35:14Z, ~170 stars, license NOASSERTION). Rapid star count on a brand-new org repo warrants caution."
+    },
+    {
+      "id": "c20261227-bravohenry-tahoeui",
+      "title": "bravohenry/tahoeui：人與代理共用的 React 介面元件庫（26 個元件，MIT）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/bravohenry/tahoeui",
+          "publishedAt": "2026-12-26T21:14:52Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 55,
+        "technicalDepth": 50,
+        "reproducibility": 75,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 52.50. New MIT repo (created 2026-12-26T21:14:52Z, 90 stars). Useful UI kit, incremental."
+    },
+    {
+      "id": "c20261227-kv-cache-128k-3-75gib",
+      "title": "社群流傳：新 KV 快取最佳化把 128K 上下文顯存由 36 GiB 降至 3.75 GiB",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/sao_hui_/status/2136982900096512425",
+          "publishedAt": "2026-12-27T00:30:01Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 60,
+        "reproducibility": 30,
+        "credibility": 30
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 52.25. Second-hand Chinese-language X post with no link to the original project or paper; original source could not be identified, so the claim is unverifiable."
+    },
+    {
+      "id": "c20261227-mail0-bloodui",
+      "title": "Mail-0/BloodUI：以 Bloodlang 完整複刻 GPUI",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Mail-0/BloodUI",
+          "publishedAt": "2026-12-26T17:15:31Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 50,
+        "technicalDepth": 55,
+        "reproducibility": 60,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.50. New repo (created 2026-12-26T17:15:31Z, 131 stars). Not AI-specific; incremental."
+    },
+    {
+      "id": "c20261227-llama-cpp-b13733",
+      "title": "ggml-org/llama.cpp 窗口內連續發布 b13731–b13733 建置版",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+          "publishedAt": "2026-12-27T14:53:51Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 40,
+        "technicalDepth": 40,
+        "reproducibility": 90,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.50. Routine rolling build releases (b13731 12:22Z, b13732 14:31Z, b13733 14:53Z). Real but incremental."
+    },
+    {
+      "id": "c20261227-openai-codex-0-181-alpha",
+      "title": "openai/codex rust-v0.181.0-alpha.28–30 預覽版",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
+          "publishedAt": "2026-12-27T14:15:45Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 45,
+        "technicalDepth": 40,
+        "reproducibility": 80,
+        "credibility": 90
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 49.25. Three alpha pre-releases in window (08:18Z, 09:53Z, 14:15Z); routine, no announced feature."
+    },
+    {
+      "id": "c20261227-lishanglong-koubou-video-edit",
+      "title": "lishanglong90/koubou-video-edit：直式口播影片 AI 剪輯 skill（MIT）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/lishanglong90/koubou-video-edit",
+          "publishedAt": "2026-12-26T19:41:05Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 55,
+        "technicalDepth": 45,
+        "reproducibility": 70,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.75. New MIT agent skill repo (created 2026-12-26T19:41:05Z, ~169 stars). Workflow packaging, low novelty."
+    },
+    {
+      "id": "c20261227-nvidia-simready-3d-skill",
+      "title": "typeu910722-gife/nvidia-simready-3d：以中文搜尋 NVIDIA SimReady 免費 3D 素材並減面轉 glTF 的 Claude 技能",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/typeu910722-gife/nvidia-simready-3d",
+          "publishedAt": "2026-12-27T06:07:36Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 35,
+        "interestingness": 50,
+        "technicalDepth": 45,
+        "reproducibility": 70,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.50. New MIT skill repo (created 2026-12-27T06:07:36Z, 93 stars). Third-party, not an NVIDIA release."
+    },
+    {
+      "id": "c20261227-hackbot-pentest-agent",
+      "title": "hackbot：自主黑箱滲透測試代理（LLM 驅動、範圍守護）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/hackbot_z/status/2136928197002359205",
+          "publishedAt": "2026-12-26T20:52:39Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 45,
+        "reproducibility": 40,
+        "credibility": 35
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 45.75. Launch post with screenshots only; no repository, evaluation or disclosure process found. Security tooling claims unverified."
+    },
+    {
+      "id": "c20261227-genealogia-brasil",
+      "title": "jotage0410/genealogia-brasil：給 Claude 使用的巴西家族史研究方法與檔案清單",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/jotage0410/genealogia-brasil",
+          "publishedAt": "2026-12-26T20:44:35Z",
+          "retrievedAt": "2026-12-28T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 45,
+        "technicalDepth": 35,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 43.25. New MIT repo (created 2026-12-26T20:44:35Z, 110 stars). Niche knowledge pack."
+    }
+  ]
+}
