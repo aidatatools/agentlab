@@ -180,8 +180,8 @@
   ],
   "outcome": {
     "articleId": null,
-    "githubCommit": null,
-    "githubPullRequest": null,
+    "githubCommit": "f4dfc3a",
+    "githubPullRequest": "https://github.com/aidatatools/agentlab/pull/81",
     "deploymentUrl": null,
     "publicationStatus": "not_published"
   },
