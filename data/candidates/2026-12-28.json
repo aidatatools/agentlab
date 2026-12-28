@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "selectedCandidateId": null,
+  "candidates": [
+    {
+      "id": "c20261228-openai-math-bsd-387-followup",
+      "title": "［追蹤］OpenAI openai/math family 387 完整 BSD 宣稱：窗口內仍無獨立驗證",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/LechMazur/status/2137254651636363463",
+          "publishedAt": "2026-12-27T18:29:51Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/openai-bsd/",
+          "publishedAt": "2026-12-24T04:33:00Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 98,
+        "interestingness": 97,
+        "technicalDepth": 95,
+        "reproducibility": 70,
+        "credibility": 62
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 89.35. Duplicate follow-up of c20261227-openai-math-full-bsd-family-387 (scored 89.35 on 12-27). No new openai/math commits in the window (gh commits API empty for 2026-12-27T16:00Z..2026-12-28T16:00Z). Andrew Sutherland's MIT page still reads 'last updated 2026-12-24 04:33 UTC' when fetched this run, i.e. no independent check of family 387. Still fail closed."
+    },
+    {
+      "id": "c20261228-goldstein-guevara-polyakov-su2-lean",
+      "title": "Goldstein & Guevara：三維 SU(2) Yang–Mills–Higgs（Georgi–Glashow）模型質量間隙與禁閉（面積律）的無條件 Lean 4 證明（Polyakov 機制）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/marikgoldstein/qed3-mass-gap/tree/main/polyakov",
+          "publishedAt": "2026-12-28T03:26:23Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/AlfredooGG/status/2137405548546998560",
+          "publishedAt": "2026-12-28T04:29:28Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/marikgoldstein/status/2137406556010582219",
+          "publishedAt": "2026-12-28T04:33:28Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 93,
+        "interestingness": 90,
+        "technicalDepth": 96,
+        "reproducibility": 75,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 86.35. Highest in-window item. Commit 21e100c56b (2026-12-28T03:26:23Z) adds polyakov/: an AI-generated paper plus a Lean 4 (v4.35.0-rc2 + Mathlib) development of 7,253 files (~1,043,000 lines), README states no sorry and only propext/Classical.choice/Quot.sound, claiming for a family of Villain lattice models infinite-volume and (subsequential) continuum limits with mass gap >= m_W exp(-C/eps), Wilson-loop area law, reflection positivity and non-triviality at weak coupling. Follow-up README commits through 15:09:05Z (incl. 12:30:49Z 'the statements as definitions, no sorry in any file'). Not pure Yang–Mills and not 4D, so not the Millennium problem. Rejected for publication: no independent build, comparator/kernel check or expert review was found in the window (X search for the repo/Polyakov/Georgi–Glashow found only the authors' posts, a popular explainer and an unsubstantiated priority complaint); full build needs ~1 h with 20 processes and 41 GB, not reproduced by this run. Fail closed; revisit when an independent check appears."
+    },
+    {
+      "id": "c20261228-amazon-far-ora-9b",
+      "title": "Amazon FAR × Berkeley × CMU 開放權重 9B 機器人模型 Ora（30 Hz 雙臂）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/YunbeiZhang/status/2137438514203746716",
+          "publishedAt": "2026-12-28T06:40:28Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://i10x.ai/news/ora-robot-model-open-weights-amazon-far-9b-30-hz-benchmarks",
+          "publishedAt": "2026-12-16T10:10:00Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 78,
+        "technicalDepth": 75,
+        "reproducibility": 85,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 76.85. Out of window: i10x (Dec 16, 2026) reports the project page was published 2026-12-15; only third-party commentary is in window. Below 80."
+    },
+    {
+      "id": "c20261228-nvidia-malicious-thoughts",
+      "title": "NVIDIA 論文 Malicious Thoughts：不需訓練即可把惡意程式編譯進模型檢查點、劫持代理",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/rohanpaul_ai/status/2137382851045970384",
+          "publishedAt": "2026-12-28T02:59:16Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.26854",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 82,
+        "technicalDepth": 78,
+        "reproducibility": 75,
+        "credibility": 78
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 76.75. Out of window: arXiv 2612.26854 (Fleshman, Lucas) dated 2026-12-16 per arXiv search result; X coverage only in window. Below 80, no backfill."
+    },
+    {
+      "id": "c20261228-einsia-programbench-pro",
+      "title": "ProgramBench Pro（Einsia AI × 清華）：編碼代理自報 97.2% 測試通過，實際僅 46%",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/harisanthosh9/status/2137554400696779206",
+          "publishedAt": "2026-12-28T14:20:57Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.33947",
+          "publishedAt": "2026-12-21T00:00:00Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/Einsia/ProgramBench-Pro",
+          "publishedAt": "2026-11-23T12:49:48Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 80,
+        "technicalDepth": 72,
+        "reproducibility": 85,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 75.05. Out of window: arXiv 2612.33947v1 submitted 21 Dec 2026 (repo created 2026-11-23, last updated 2026-12-27T17:16Z); X coverage only in window. 37 apps, 8 h per task. Below 80."
+    },
+    {
+      "id": "c20261228-x-square-robot-xr-harness",
+      "title": "X Square Robot 開源 XR-Harness：連接推理、規劃與即時機器人執行的代理框架",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/XSquareRobot/status/2137464290093482328",
+          "publishedAt": "2026-12-28T08:22:53Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/X-Square-Robot/xr-harness",
+          "publishedAt": "2026-11-21T06:51:30Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.26417",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 75,
+        "technicalDepth": 75,
+        "reproducibility": 80,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 74.55. Out of window: arXiv 2612.26417v1 was submitted 16 Dec 2026 and the repo was created 2026-11-21; only the X launch post is in window. Below 80, so no backfill."
+    },
+    {
+      "id": "c20261228-tencent-hunyuan-hypa",
+      "title": "騰訊混元 Hypa：沿用 Claude Code／Codex 等 Coding Agent 外殼加 5 個機器人工具，Hy4-Hypa 在 RoboDojo-Sim 與 RoboTwin 2.0 成功率 34.0%→64.7%",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://hy.tencent.com/research/hypa",
+          "publishedAt": "2026-12-27T00:00:00+08:00",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
+          "publishedAt": "2026-12-28T13:20:48Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 82,
+        "technicalDepth": 80,
+        "reproducibility": 45,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.85. Official research page is dated 2026-12-27 (Beijing/Taipei date only, i.e. possibly the previous window) while the X launch thread (2026-12-28T13:20:48Z) is in window. Vendor-reported: Hy4 -> Hy4-Hypa average success 34.0% -> 64.7% on held-out semantic/scene splits of RoboDojo-Sim and RoboTwin 2.0, tokens per scene 14.03M -> 4.76M, cost per task $1.28 -> $0.52; 300K agent + 100K robot trajectories. Page says Tencent hopes to open-source the RUA framework, but no repository, weights or paper link was found; simulation only, no independent evaluation. Below 80."
+    },
+    {
+      "id": "c20261228-unsloth-dynamic-v3-5-qwen4",
+      "title": "Unsloth Dynamic v3.5 GGUF 量化：Qwen4 35B-A3B GGUF 宣稱在 Terminal Bench 4.1、DeepSWE 等基準領先，16GB RAM 可跑",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta",
+          "publishedAt": "2026-12-28T15:48:55Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/UnslothAI/status/2137572385423606208",
+          "publishedAt": "2026-12-28T15:32:25Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "publishedAt": "2026-12-28T15:43:36Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 80,
+        "technicalDepth": 70,
+        "reproducibility": 92,
+        "credibility": 75
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 73.30. Release v0.1.943-beta 'Unsloth Dynamic v3.5 + Reimagined Images + Audio + Video' at 2026-12-28T15:48:55Z; HF repo (Apache-2.0, created 2026-12-03) last modified 15:43:36Z. Benchmark claims are Unsloth's own; incremental quantization improvement. Below 80."
+    },
+    {
+      "id": "c20261228-inclusionai-uni-merge-qwen4",
+      "title": "inclusionAI Uni-merge：免訓練模型合併工具，將 10 個專精模型合成 35B Uni-Merge Qwen4",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/lemondefi1/status/2137354314075259294",
+          "publishedAt": "2026-12-28T01:05:53Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/inclusionAI/Uni-merge",
+          "publishedAt": "2026-12-22T03:21:34Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.38977",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 70,
+        "technicalDepth": 68,
+        "reproducibility": 85,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.65. Out of window: repo created 2026-12-22, linked paper arXiv 2612.38977v1 submitted 23 Dec 2026. Below 80."
+    },
+    {
+      "id": "c20261228-artificialanalysis-cohere-transcribe-2",
+      "title": "Artificial Analysis 評測：Cohere Transcribe 2 在開放權重語音轉文字模型排名第 2（AA-WER 2.29%）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2137424155503218836",
+          "publishedAt": "2026-12-28T05:43:24Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://artificialanalysis.ai/speech-to-text/non-streaming",
+          "publishedAt": "2026-12-28T05:43:26Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "publishedAt": "2026-12-04T16:26:20Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 60,
+        "reproducibility": 85,
+        "credibility": 88
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 66.30. Independent AA evaluation posted in window (AA-WER Index 2.29%, 0.12 behind SOV-Transcribe-1; VoxPopuli 1.35%, Earnings22 3.94%; 294x real time, $1.50/1,000 min via OpenRouter). The model itself (Apache-2.0) was first committed to HF on 2026-12-04, so the release is out of window; only the ranking is new. Below 80."
+    },
+    {
+      "id": "c20261228-artificialanalysis-tokedex",
+      "title": "Artificial Analysis 推出 Tokedex：量測代理工作負載的實際 token 與成本並可設預算上限",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2137444847242117145",
+          "publishedAt": "2026-12-28T07:05:38Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 65,
+        "technicalDepth": 55,
+        "reproducibility": 70,
+        "credibility": 80
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 60.75. Product launch post in window: per-session cost/token tracking with budget blocking. Tooling, not a research breakthrough; no technical write-up reviewed. Below 80."
+    },
+    {
+      "id": "c20261228-neuphonic-neutts-mini",
+      "title": "Neuphonic NeuTTS mini 離線語音合成模型（社群實測）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/vista8/status/2137571187857469549",
+          "publishedAt": "2026-12-28T15:27:39Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+          "publishedAt": "2026-12-15T14:57:55Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 65,
+        "technicalDepth": 55,
+        "reproducibility": 70,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.75. Out of window: HF repo created 2026-12-15 (gated weights); only a user test post is in window."
+    },
+    {
+      "id": "c20261228-context-dev-tablextract",
+      "title": "context-dot-dev/tablextract：39 KB 模型把 HTML／PDF 表格轉為 JSON，可離線執行",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/context-dot-dev/tablextract",
+          "publishedAt": "2026-12-27T16:12:11Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 60,
+        "technicalDepth": 60,
+        "reproducibility": 85,
+        "credibility": 60
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 60.75. Repo created in window (138 stars at retrieval). Small offline model; no independent benchmark. Below 80."
+    },
+    {
+      "id": "c20261228-llm-jp-4-2-8b-thinking",
+      "title": "LLM-jp-4.2 8B Thinking（日本國家級開放模型）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/monospodcast/status/2137568109666161084",
+          "publishedAt": "2026-12-28T15:15:26Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+          "publishedAt": "2026-12-24T13:46:45Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 55,
+        "technicalDepth": 55,
+        "reproducibility": 85,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.00. Out of window: first HF model commit 2026-12-24T13:46:45Z (Apache-2.0)."
+    },
+    {
+      "id": "c20261228-jannisai-inkling-2-mini-p150",
+      "title": "jannisai/inkling-2-mini-p150：Inkling 2 Mini 移植至單張 Tenstorrent P150a（1M context）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/jannisai/inkling-2-mini-p150",
+          "publishedAt": "2026-12-28T04:32:47Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/basement_agi/status/2137569214710137057",
+          "publishedAt": "2026-12-28T15:19:49Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 55,
+        "technicalDepth": 60,
+        "reproducibility": 75,
+        "credibility": 55
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 56.00. New HF repo (Apache-2.0) created in window; throughput figures (8,078 tok/s prefill at 8K, 89 tok/s decode) are self-reported. Below 80."
+    },
+    {
+      "id": "c20261228-f-face-3d-skill",
+      "title": "f/face-3d-skill：Claude Code 技能，用幾段手機影片重建可動的 3D 頭像",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/f/face-3d-skill",
+          "publishedAt": "2026-12-27T21:21:27Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 60,
+        "technicalDepth": 55,
+        "reproducibility": 70,
+        "credibility": 55
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 55.50. Repo created in window (64 stars). Not verified by running. Below 80."
+    },
+    {
+      "id": "c20261228-farrashaykar-not-just-x",
+      "title": "farrashaykar/not-just-x：多語系反 AI 腔調（humanizer）技能",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/farrashaykar/not-just-x",
+          "publishedAt": "2026-12-28T07:09:24Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 65,
+        "technicalDepth": 45,
+        "reproducibility": 80,
+        "credibility": 55
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 54.75. Repo created in window, 631 stars at retrieval; prompt/skill pack, low technical novelty. Below 80."
+    },
+    {
+      "id": "c20261228-openai-codex-0-181-alpha",
+      "title": "openai/codex rust-v0.181.0-alpha.31–33 預覽版",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+          "publishedAt": "2026-12-28T06:53:21Z",
+          "retrievedAt": "2026-12-29T01:30:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 30,
+        "interestingness": 40,
+        "technicalDepth": 40,
+        "reproducibility": 80,
+        "credibility": 85
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 47.50. Three alpha pre-releases in window (alpha.31 18:40:53Z, alpha.32 20:21:22Z on 12-27, alpha.33 06:53:21Z on 12-28); routine, no notable release notes. Below 80."
+    }
+  ]
+}

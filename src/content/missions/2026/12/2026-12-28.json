@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261228-001",
+  "date": "2026-12-28",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-28 (Asia/Taipei; UTC window 2026-12-27T16:00:00Z to 2026-12-28T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified) or documented no-publish decision",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-28-20261229T0124+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 18,
+    "selectedCandidateId": null,
+    "selectionScore": null,
+    "rankingArtifact": "data/candidates/2026-12-28.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261228-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261228-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261228-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261228-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Verified clean git tree and GitHub App private key on minim4; checked out main, pull --ff-only (c155b45, PR #81 merged) and created branch daily/2026-12-28",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-28T17:24:32Z",
+      "finishedAt": "2026-12-28T17:24:42Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-27T16:00:00Z to 2026-12-28T16:00:00Z: 14 X full-archive searches via public X read tools (HTTP 200); arXiv export.arxiv.org API returned HTTP 429 (rate limited) and rss.arxiv.org cs.AI returned HTTP 200 with 0 items (holiday pause), so arXiv yielded 0 in-window submissions; GitHub via authenticated gh on minim4 (search API: repos created in window with >=40 stars, mostly spam/cheat repos filtered out; commits of openai/math, anthropics/formal-math, formal-math-library/quantum-topology, KaarelKurik/mandelbrot-mlc — none in window; releases of 11 key repos); Hugging Face models/datasets API",
+      "tool": "X public read tools + HTTP fetch + gh",
+      "status": "success",
+      "startedAt": "2026-12-28T17:24:42Z",
+      "finishedAt": "2026-12-28T17:26:56Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-arxiv",
+        "ev-github"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Primary-source verification of top candidates: marikgoldstein/qed3-mass-gap commit history (21e100c56b 2026-12-28T03:26:23Z through f6c93bd506 15:09:05Z) and polyakov/README.md (7,253 Lean files, ~1,043,000 lines, no sorry, standard axioms; AI-generated paper); X search for independent checks (none found); Sutherland MIT BSD page (still last updated 2026-12-24 04:33 UTC); Tencent Hunyuan Hypa research page; arXiv abs v1 dates for 2612.26417, 2612.33947, 2612.37744 (duplicate of 12-23 batch, dropped), 2612.38977; HF commit dates for Cohere Transcribe 2.0, LLM-jp-4.2, NeuTTS mini, inkling-2-mini-p150, PostTrainBench-Trajectories (12-24, dropped); i10x Ora coverage (Dec 16)",
+      "tool": "gh + httpFetch + webFetch + webSearch + X getPostsByIds",
+      "status": "success",
+      "startedAt": "2026-12-28T17:26:56Z",
+      "finishedAt": "2026-12-28T17:30:01Z",
+      "evidenceIds": [
+        "ev-qed3",
+        "ev-sutherland",
+        "ev-hypa"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Wrote 18-candidate JSON (data/candidates/2026-12-28.json) and scaffolded/populated mission JSON via scripts/create_mission.py; no article written because the only in-window candidate >=80 (Goldstein–Guevara SU(2) Yang–Mills–Higgs Lean proof, 86.35) lacks independent verification and the other >=80 item is a duplicate follow-up of the 12-27 OpenAI BSD claim with no new verification",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-28T17:30:01Z",
+      "finishedAt": "2026-12-28T17:30:01Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build in minim4 .venv",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-28T17:30:01Z",
+      "finishedAt": "2026-12-28T17:30:05Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-28 (base c155b45)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-28.json"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "url",
+      "ref": "https://export.arxiv.org/api/query?search_query=(cat:cs.AI+OR+cat:cs.LG+OR+cat:cs.CL+OR+cat:cs.RO+OR+cat:cs.CV+OR+cat:cs.MA)+AND+submittedDate:[202612271600+TO+202612281600]"
+    },
+    {
+      "id": "ev-github",
+      "type": "url",
+      "ref": "https://github.com/marikgoldstein/qed3-mass-gap/commits/main"
+    },
+    {
+      "id": "ev-qed3",
+      "type": "url",
+      "ref": "https://github.com/marikgoldstein/qed3-mass-gap/tree/main/polyakov"
+    },
+    {
+      "id": "ev-sutherland",
+      "type": "url",
+      "ref": "https://math.mit.edu/~drew/openai-bsd/"
+    },
+    {
+      "id": "ev-hypa",
+      "type": "url",
+      "ref": "https://hy.tencent.com/research/hypa"
+    }
+  ],
+  "outcome": {
+    "articleId": null,
+    "githubCommit": "6abaeab",
+    "githubPullRequest": "https://github.com/aidatatools/agentlab/pull/83",
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "Discovered and deduplicated 18 candidates (X 10, GitHub 6, official 1, Hugging Face 1); dropped Nested-MoE as a duplicate of the 12-23 batch",
+      "Caught the Goldstein–Guevara SU(2) Yang–Mills–Higgs mass gap/confinement Lean release in window and checked it against the repository commits and README"
+    ],
+    "failures": [
+      "arXiv export API returned HTTP 429 and arXiv RSS had 0 items (holiday pause), so no in-window arXiv submissions could be listed",
+      "Several X-trending items (XR-Harness, ProgramBench Pro, Malicious Thoughts, Uni-merge, Ora) had primary sources dated before the window"
+    ],
+    "lessonsLearned": [
+      "A large AI-generated Lean development with no sorry is still not independently verified; wait for an external build/comparator check or expert review before publishing",
+      "Check arXiv v1 dates of papers trending on X before counting them as in-window"
+    ],
+    "nextActions": [
+      "chuangtc review the no-publish decision and merge PR",
+      "Watch marikgoldstein/qed3-mass-gap polyakov/ and Sutherland's MIT page (openai/math family 387) for independent verification"
+    ]
+  }
+}
