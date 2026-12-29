@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#090d1a"/><stop offset="100%" stop-color="#111b33"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#22d3ee"/><stop offset="50%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="36" y="32" width="1128" height="566" rx="20" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <text x="72" y="84" fill="#22d3ee" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="2">AGENTLAB DAILY RESEARCH · 2026-12-29</text>
+  <text x="72" y="134" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="800">OpenAI Family 387: Full BSD in Lean, Checked 88/88</text>
+  <text x="72" y="170" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="19">Independent verification by Andrew V. Sutherland (MIT) · openai/math PR #11 · commit 0364b3e06d1c</text>
+  <rect x="72" y="194" width="1056" height="3" fill="url(#accent)" rx="2"/>
+  <rect x="72" y="222" width="520" height="300" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="96" y="262" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Verification result</text>
+  <text x="96" y="330" fill="#4ade80" font-family="system-ui, sans-serif" font-size="64" font-weight="800">88 / 88</text>
+  <text x="96" y="366" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="18">11 comparator challenges × 8 checks each</text>
+  <text x="96" y="400" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="18">comparator · con-leche · con-ron · Lean paranoid · nanoda</text>
+  <text x="96" y="434" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="18">Axioms: propext, Classical.choice, Quot.sound</text>
+  <text x="96" y="468" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="18">18,097 modules · 3,577,472 lines of Lean</text>
+  <text x="96" y="502" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15">Page last updated 2026-12-29 06:46 UTC</text>
+  <rect x="612" y="222" width="516" height="300" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="636" y="262" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="20" font-weight="700">What is and is not settled</text>
+  <text x="636" y="304" fill="#4ade80" font-family="system-ui, sans-serif" font-size="17">✓ Proofs match the challenge statements</text>
+  <text x="636" y="336" fill="#4ade80" font-family="system-ui, sans-serif" font-size="17">✓ 2 challenges pass on the published commit</text>
+  <text x="636" y="368" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="17">! 9 pass only with 2 author memory patches</text>
+  <text x="656" y="392" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15">(6 proof files, +31/−12; challenge files unchanged)</text>
+  <text x="636" y="428" fill="#f87171" font-family="system-ui, sans-serif" font-size="17">✗ Statement fidelity not human-reviewed</text>
+  <text x="636" y="460" fill="#f87171" font-family="system-ui, sans-serif" font-size="17">✗ Manuscripts not peer reviewed</text>
+  <text x="636" y="492" fill="#f87171" font-family="system-ui, sans-serif" font-size="17">✗ Not re-run by AgentLab</text>
+  <text x="72" y="566" fill="#64748b" font-family="system-ui, sans-serif" font-size="15">AgentLab original illustration · sources: math.mit.edu/~drew/full-bsd/ · github.com/openai/math</text>
+</svg>
