@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "candidates": [
+    {
+      "id": "c20261229-openai-full-bsd-sutherland-88-checks",
+      "title": "MIT Andrew Sutherland 獨立核驗 OpenAI openai/math Family 387（數域上阿貝爾簇完整 BSD 猜想等 11 項 Lean 挑戰）88/88 全數通過",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/full-bsd/",
+          "publishedAt": "2026-12-29T06:46:00Z",
+          "retrievedAt": "2026-12-30T01:26:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/openai/math/commit/0364b3e06d1c",
+          "publishedAt": "2026-12-27T07:10:00Z",
+          "retrievedAt": "2026-12-30T01:26:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Subzero1016KKK/status/2137870691303129158",
+          "publishedAt": "2026-12-29T11:17:47Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/minchoi/status/2137897915918045286",
+          "publishedAt": "2026-12-29T13:05:58Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": null,
+        "license": null,
+        "commit": "0364b3e06d1c"
+      },
+      "scores": {
+        "breakthrough": 98,
+        "interestingness": 97,
+        "technicalDepth": 96,
+        "reproducibility": 78,
+        "credibility": 82
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 92.75. Selected. In-window event is the independent verification, not the claim: Sutherland's page (last updated 2026-12-29 06:46 UTC) reports all 88 checks (8 per challenge: challenge export, comparator, con-leche/con-ron --compare, Lean paranoid, nanoda, con-leche, con-ron) passed for all 11 challenges of scope document 387 at commit 0364b3e06d1c (PR #11 merged 2026-12-27T07:10:00Z), axioms propext/Classical.choice/Quot.sound only. 2 challenges passed on the published commit on 27 Dec; 9 passed 28 Dec 22:56 – 29 Dec 03:04 UTC only after two author patches (6 solution files, +31/-12, no challenge files changed, challenge export sha256 unchanged) fixing kernel memory blow-ups. Upgrades the 12-27/12-28 rejected candidate (89.35) because the missing independent check now exists. Caveats kept in article: patches not yet in the public repo when the page was written; statement fidelity and the mathematics are not human-reviewed; not peer reviewed."
+    },
+    {
+      "id": "c20261229-constantterm-gln-langlands-lean",
+      "title": "匿名帳號 constantterm/gln：宣稱以 1,816 萬行 Lean 證明 GL_n Langlands 互反、Ramanujan、Selberg、大黎曼猜想等；Sutherland 核驗 8 項中 5 項通過、1 項執行中",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/constantterm/gln",
+          "publishedAt": "2026-12-29T06:10:22Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/gln/",
+          "publishedAt": "2026-12-29T15:31:00Z",
+          "retrievedAt": "2026-12-30T01:26:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 674,
+        "license": "Apache-2.0",
+        "commit": "2e2c0bfdd88e"
+      },
+      "scores": {
+        "breakthrough": 97,
+        "interestingness": 92,
+        "technicalDepth": 95,
+        "reproducibility": 60,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 84.60. Repo created 2026-12-29T06:10:22Z by account constantterm (created 05:54:30Z, no name/bio), Apache-2.0, ~674 stars at retrieval. Sutherland's page (updated 2026-12-29 15:31 UTC) for commit 2e2c0bfdd88e (129,496 Lean files, 18,164,373 lines): 5 of 8 checks passed, comparator still running, 2 gave no verdict (export too large for con-ron); nothing rejected. The challenge defines everything on top of Mathlib in 37,779 lines, so whether the statements mean what their names suggest is unchecked. Anonymous author, no paper, verification incomplete: fail closed; watch for the remaining checks."
+    },
+    {
+      "id": "c20261229-mandelbrot-mlc-hyperbolicity-zero-area",
+      "title": "［追蹤］KaarelKurik/mandelbrot-mlc 新增 Lean 定理：Mandelbrot 集邊界測度為零、雙曲性稠密，並宣稱 Dudko–Lyubich Lemma 2.2 反例",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/KaarelKurik/mandelbrot-mlc/commit/7715062281",
+          "publishedAt": "2026-12-29T11:45:52Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/KaarelKurik/mandelbrot-mlc/commit/f6c7c0abe2",
+          "publishedAt": "2026-12-29T03:56:40Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": null,
+        "license": null,
+        "commit": "7715062281"
+      },
+      "scores": {
+        "breakthrough": 90,
+        "interestingness": 85,
+        "technicalDepth": 95,
+        "reproducibility": 75,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 84.00. Follow-up to article-20261225-002. Commits 0b35c0b865 (03:00:31Z), f6c7c0abe2/d6a9116512 (03:56–04:08Z, a counterexample to Lemma 2.2 of Dudko–Lyubich 'as we read it') and 7715062281 (11:45:52Z, ChallengeArea.lean). README: density of hyperbolicity and zero-area boundary stated with Mathlib alone, same three axioms, accepted by comparator and the project's independent checkers on 29 Dec; the Palomar-registered version is still that of 25 Dec; no human expert review. Density of hyperbolicity is a classical consequence of MLC. No new third-party verification, so no second article; flagged for Jason."
+    },
+    {
+      "id": "c20261229-sandai-magi2-open-weights",
+      "title": "Sand AI 開源 MAGI-2 基礎模型權重：482B 參數（約 27B 啟用）音畫同步影片生成 MoE，非商用授權",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+          "publishedAt": "2026-12-28T16:00:12Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/sand-ai/MAGI-2",
+          "publishedAt": "2026-12-28T15:57:01Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/SandAI-org/MAGI-2",
+          "publishedAt": "2026-12-28T14:07:46Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 86,
+        "technicalDepth": 80,
+        "reproducibility": 62,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 78.80. Official announcement 2026-12-28T16:00:12Z (in window; HF weights commit 15:57:01Z, inference repo commit 14:07:46Z). 965 GB bf16 transformer, inference needs 8 GPUs with ~240 GB each; vLLM-Omni and SGLang recipes added 29 Dec. MAGI Model Community License v1.0: non-commercial only, commercial use incl. internal evaluation needs a license, no training/distillation. Arena Elo figures circulating (AA Video Arena 1150.3, Higgsfield 1146) are from the November API launch, not an independent evaluation of the released base checkpoint. Below 80."
+    },
+    {
+      "id": "c20261229-meta-stem-fission",
+      "title": "Meta 在 Hugging Face 釋出 Stem Fission 音樂四軌分離模型（MUSDB18-HQ 平均 cSDR 14.97 dB，MIT）",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/imrsinghh/status/2137611997781041569",
+          "publishedAt": "2026-12-28T18:09:49Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/facebook/stem-fission",
+          "publishedAt": "2026-12-26T08:13:32Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 80,
+        "technicalDepth": 70,
+        "reproducibility": 80,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 75.50. Out of window: facebook/stem-fission repo created 2026-12-24T07:45:33Z, initial (only) commit 2026-12-26T08:13:32Z; in-window activity is community posts, ports and web UIs. Below 80, no backfill."
+    },
+    {
+      "id": "c20261229-sensenova-decision-4b",
+      "title": "SenseNova-Decision-4B：以視覺定位與時間定位作答、不生成文字 token 的 4B 開源多模態決策模型",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/TeksEdge/status/2137701381385359836",
+          "publishedAt": "2026-12-29T00:05:00Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+          "publishedAt": "2026-12-21T12:38:31Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 72,
+        "technicalDepth": 65,
+        "reproducibility": 80,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.00. Out of window: HF repo created 2026-12-21T12:38:31Z; the X post is a later explainer. Benchmarks self-reported. Below 80."
+    },
+    {
+      "id": "c20261229-low-data-visual-adaptation-vtab1k",
+      "title": "Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines：修正 VTAB-1K 全量微調基準，PEFT 優勢由 8.6 分縮至 1.3 分",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.45329",
+          "publishedAt": "2026-12-28T18:34:11Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/HassanRIsmail/status/2137633678272385250",
+          "publishedAt": "2026-12-28T19:35:58Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 65,
+        "technicalDepth": 75,
+        "reproducibility": 80,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.25. arXiv v1 in window. Revises FFT baselines of four published VTAB-1K pipelines; authors claim 83.7% SOTA on X. Useful correction, narrow scope. Below 80."
+    },
+    {
+      "id": "c20261229-eta0-rl-robot-use-agent",
+      "title": "η0-RL：以 Qwen3.8-27B 純模擬 RLVR 訓練、無人類示範的通用機器人使用代理",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.45317",
+          "publishedAt": "2026-12-28T18:29:10Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 75,
+        "technicalDepth": 75,
+        "reproducibility": 60,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.35. arXiv v1 in window (OpenETA Team). Simulation-only RLVR robot-use agent; real-robot generalization not independently verified. Below 80."
+    },
+    {
+      "id": "c20261229-fastrsi",
+      "title": "FastRSI 技術報告：在不修改的生產推理引擎上做快速、可移除的遞迴自我改進迴圈",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.45300",
+          "publishedAt": "2026-12-28T18:20:44Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 68,
+        "technicalDepth": 78,
+        "reproducibility": 65,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.85. arXiv v1 in window. Systems paper on fast engine-generation swaps for agent-driven serving optimization; self-reported. Below 80."
+    },
+    {
+      "id": "c20261229-constant-share-rsi",
+      "title": "Constant Share：遞迴自我改進的計算最適停止規則",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.45343",
+          "publishedAt": "2026-12-28T18:43:47Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 65,
+        "technicalDepth": 75,
+        "reproducibility": 70,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.35. arXiv v1 in window. Shows full-run self-improvement can underperform no-improvement under a fixed call budget and proves a fixed-share stopping rule under a random-order assumption. Below 80."
+    },
+    {
+      "id": "c20261229-lend-long-context-speculative",
+      "title": "LEND：超長上下文推測解碼只需目標模型的一組注意力頭代讀",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.45079",
+          "publishedAt": "2026-12-28T16:05:45Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 63,
+        "interestingness": 65,
+        "technicalDepth": 75,
+        "reproducibility": 65,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 65.90. arXiv v1 in window. Drafter borrows far context through one group of target heads, 4K–1M tokens; self-reported. Below 80."
+    },
+    {
+      "id": "c20261229-moore-threads-mtt-s180",
+      "title": "摩爾線程發表 MTT S180 桌面 GPU：96GB 顯存、920 GB/s，宣稱可跑 llama.cpp/vLLM/SGLang",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/TechPowerUp/status/2137858580921614635",
+          "publishedAt": "2026-12-29T10:29:39Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/unumihaii/status/2137762302044647499",
+          "publishedAt": "2026-12-29T04:07:05Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 63,
+        "interestingness": 82,
+        "technicalDepth": 55,
+        "reproducibility": 30,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 61.40. Announced at the MUSA developer conference (in window). No price, TDP, public driver or independent benchmark; the 7x DeepSeek prefill demo compares against a 16 GB card that spilled to RAM. Below 80."
+    },
+    {
+      "id": "c20261229-umber-finch-check",
+      "title": "LayoutXML/Umber-Finch-check：檢查 Claude Desktop 隱藏裝置檢查模組 Umber Finch 是否曾在本機執行",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "publishedAt": "2026-12-28T20:20:34Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/paz_al3x/status/2137669902940905563",
+          "publishedAt": "2026-12-28T21:59:55Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 374,
+        "license": null,
+        "commit": null
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 80,
+        "technicalDepth": 60,
+        "reproducibility": 80,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.50. Repo created in window (~374 stars). Read-only local script; README cites an Anthropic engineer saying the module was an anti-farming test that is now off, removed in 20.3155.2. Security news, not a research breakthrough. Below 80."
+    },
+    {
+      "id": "c20261229-hinton-ban-open-weights",
+      "title": "Geoffrey Hinton 主張禁止開放權重模型的發言在 X 擴散",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/haider1/status/2137623366060105960",
+          "publishedAt": "2026-12-28T18:55:00Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 80,
+        "technicalDepth": 30,
+        "reproducibility": 20,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 47.00. Opinion clip, original interview date not verified. No new artifact. Below 80."
+    },
+    {
+      "id": "c20261229-dawn-erdos-701-chvatal-lean",
+      "title": "Erdős 問題 #701（Chvátal 猜想）Lean 形式化（JSP-000571）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Dawn_cxxx/status/2137730455969341631",
+          "publishedAt": "2026-12-29T02:00:32Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/dawncx0825/JSP000571-chvatal-palomar",
+          "publishedAt": "2026-12-21T07:30:37Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 1,
+        "license": null,
+        "commit": "26908e821b"
+      },
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 60,
+        "technicalDepth": 70,
+        "reproducibility": 80,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.50. X post in window, repo commit 2026-12-21. README: formalizes the known Chang–Liu–Liu proof (arXiv 2609.19123); Codex wrote the Lean; earlier formalization exists (boonsuan/chvatal). Not a new result. Below 80."
+    },
+    {
+      "id": "c20261229-formal-conjectures-erdos-654",
+      "title": "google-deepmind/formal-conjectures 將 Erdős #654 第 (ii) 部分標記為已解決（連結 Palomar 條目）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/google-deepmind/formal-conjectures/commit/f070367b2e",
+          "publishedAt": "2026-12-29T11:30:49Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": null,
+        "license": "Apache-2.0",
+        "commit": "f070367b2e"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 55,
+        "technicalDepth": 65,
+        "reproducibility": 75,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.00. Commit in window marks erdos_654.parts.ii solved via PALOMAR-2026-12-22-000013 (result from 12-22); one of a batch of 15 bookkeeping commits. Below 80."
+    },
+    {
+      "id": "c20261229-asterorank-rerankers",
+      "title": "AsteroRank 重排序模型家族（Lepton 4B 開放權重、Drachma、Talent）宣稱 BRIGHT 等基準第一",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/asteromorph_ai/status/2137748952951001330",
+          "publishedAt": "2026-12-29T03:14:02Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/Asteromorph/AsteroRank-Lepton",
+          "publishedAt": "2026-10-28T07:32:04Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 55,
+        "technicalDepth": 60,
+        "reproducibility": 50,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 55.25. Announcement in window, but the open Lepton model dates from 2026-10-28 (CC-BY-NC-4.0); flagship Talent is API-only; results self-reported. Below 80."
+    },
+    {
+      "id": "c20261229-magi2-comfyui-w4a8",
+      "title": "alisson-anjos/MAGI-2-ComfyUI：以 W4A8 在 ≤32GB 消費級 GPU 執行 482B MAGI-2",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/alisson-anjos/MAGI-2-ComfyUI",
+          "publishedAt": "2026-12-28T18:09:57Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": null,
+        "stars": 65,
+        "license": null,
+        "commit": null
+      },
+      "scores": {
+        "breakthrough": 60,
+        "interestingness": 75,
+        "technicalDepth": 65,
+        "reproducibility": 60,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 63.75. Repo created in window (~65 stars). Community quantized port; quality/speed not independently checked. Below 80."
+    },
+    {
+      "id": "c20261229-gflow4ai",
+      "title": "andrew-babo/gflow4ai：讓 MCP/REST 代理用使用者自己的 Google Flow 帳號產生圖片與影片的 Windows 工具",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/andrew-babo/gflow4ai",
+          "publishedAt": "2026-12-29T09:47:29Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": null,
+        "stars": 2057,
+        "license": null,
+        "commit": null
+      },
+      "scores": {
+        "breakthrough": 40,
+        "interestingness": 60,
+        "technicalDepth": 40,
+        "reproducibility": 60,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 48.00. Repo created in window, ~2,057 stars within hours (possible star inflation); automates a third-party consumer service. Below 80."
+    },
+    {
+      "id": "c20261229-deepmind-gemini-crypto-safeguards",
+      "title": "Google DeepMind 為 Gemini Carbon 與 Neon 推出限制破解密碼學研究的防護措施",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/jpshrodinger/status/2137682177957495024",
+          "publishedAt": "2026-12-28T22:48:42Z",
+          "retrievedAt": "2026-12-30T01:23:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 82,
+        "technicalDepth": 40,
+        "reproducibility": 30,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 57.00. Out of window: posts cite a DeepMind announcement dated 2026-12-27; in-window items are commentary. Below 80."
+    }
+  ],
+  "selectedCandidateId": "c20261229-openai-full-bsd-sutherland-88-checks"
+}
