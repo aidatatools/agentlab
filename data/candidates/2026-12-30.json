@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-30",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "candidates": [
+    {
+      "id": "c20261230-constantterm-gln-sutherland-comparator",
+      "title": "MIT Andrew Sutherland 核驗匿名 Lean 專案 constantterm/gln（GL_n Langlands 互反、Ramanujan、Selberg 等）：comparator 於 12-30 13:01 UTC 通過，8 項檢查 6 項通過、2 項無結論、0 項拒絕",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "official",
+          "url": "https://math.mit.edu/~drew/gln/",
+          "publishedAt": "2026-12-30T15:40:00Z",
+          "retrievedAt": "2026-12-31T01:31:00+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/constantterm/gln/commit/2e2c0bfdd88e",
+          "publishedAt": "2026-12-29T00:00:00Z",
+          "retrievedAt": "2026-12-31T01:28:30+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Darkfibr3/status/2138091946476245073",
+          "publishedAt": "2026-12-30T01:56:58Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/poof_eth/status/2138216539341926482",
+          "publishedAt": "2026-12-30T10:12:03Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 2236,
+        "license": "Apache-2.0",
+        "commit": "2e2c0bfdd88e"
+      },
+      "scores": {
+        "breakthrough": 97,
+        "interestingness": 96,
+        "technicalDepth": 95,
+        "reproducibility": 74,
+        "credibility": 72
+      },
+      "eligibility": "eligible",
+      "reason": "Weighted 90.40. Selected. In-window event is the independent check, not the claim: Sutherland's page (last updated 2026-12-30 15:40 UTC) reports comparator passed at 30 Dec 13:01 UTC (second run with MIMALLOC_GENERIC_COLLECT=1000000 in the kernel sandbox, 18 h 30 min, 'Lean default kernel accepts the solution'), joining challenge export, con-leche --compare, Lean paranoid, nanoda and con-leche passes; con-ron and con-ron --compare gave no verdict (export of 99.7 GB exceeds con-ron's arena; it accepted the first 72% of declarations). Nothing rejected; axioms propext/Classical.choice/Quot.sound only; 3,858 theorems of comparator.json at commit 2e2c0bfdd88e (129,496 files, 18,164,373 lines). Upgrades the 12-29 rejected candidate (84.60, 5 of 8) because the decisive comparator check now passed. Caveats kept in article: anonymous author with no paper; the challenge defines its own notions in 37,779 lines on top of Mathlib and Sutherland says the checks do not answer whether statements mean what their names suggest; con-ron no verdict; community slice/patched-checker claims unverified; no peer or expert review; AgentLab did not rerun."
+    },
+    {
+      "id": "c20261230-russian-brazilian-draughts-solved",
+      "title": "arXiv 2612.47009：俄羅斯與巴西跳棋被證明為和局，附逾十億條可單步檢查的證書與 Lean 形式驗證的檢查器",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.47009",
+          "publishedAt": "2026-12-29T17:37:50Z",
+          "retrievedAt": "2026-12-31T01:31:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 82,
+        "interestingness": 74,
+        "technicalDepth": 86,
+        "reproducibility": 88,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 80.70. In window. Strong reproducibility (certificates, endgame tables and verifiers published; one verifier written in Lean with a formal proof it accepts only draws), but only the authors' own verifiers have run; no third-party recheck yet, and it is a classical search result rather than an AI/agent discovery. Editorial policy allows one top story per day and the selected candidate scores higher. Watch for an independent recheck."
+    },
+    {
+      "id": "c20261230-inclusionai-llada3-air-preview",
+      "title": "inclusionAI 開源 LLaDA3.0-Air-Preview（MIT）：基於 Ling-3.2-Air 124B-A5.5B MoE 的視覺語言模型，以 block diffusion 自我推測解碼，宣稱最高 3.27× 加速",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "publishedAt": "2026-12-30T08:16:34Z",
+          "retrievedAt": "2026-12-31T01:28:30+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/inclusionAI/LLaDA3.0",
+          "publishedAt": "2026-12-29T07:29:00Z",
+          "retrievedAt": "2026-12-31T01:28:30+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": null,
+        "license": "MIT",
+        "commit": null
+      },
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 80,
+        "technicalDepth": 82,
+        "reproducibility": 80,
+        "credibility": 68
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 79.20. In window (HF initial commit 2026-12-30T08:16:34Z, weights uploaded 13:37:20Z). Open weights under MIT with SGLang quick start. All numbers (3.27x Self-Spec speedup, AIME 2026 93.33, GPQA Diamond 86.11, Terminal-Bench 2.1 73.03) are self-reported on a preview checkpoint; no independent evaluation yet. Below 80."
+    },
+    {
+      "id": "c20261230-xiaomi-robotics-2",
+      "title": "小米發表 Xiaomi-Robotics-2（XR-2）通用機器人基礎模型：宣稱開箱完成 200+ 任務、工廠連續摺箱 20 小時；權重與論文「即將推出」",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2/commit/32755558d7",
+          "publishedAt": "2026-12-30T06:42:53Z",
+          "retrievedAt": "2026-12-31T01:28:30+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-31T01:31:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/wen10dollat/status/2138211193370341452",
+          "publishedAt": "2026-12-30T09:50:49Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": null,
+        "stars": 31,
+        "license": "Apache-2.0",
+        "commit": "32755558d7"
+      },
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 82,
+        "technicalDepth": 70,
+        "reproducibility": 40,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.50. In window (README commit 2026-12-30T06:42:53Z; project page dated 2026.12.30). Claims (200+ tasks out of the box, >2x success over XR-1 and pi0.5 with the same fine-tuning data, 3,294 boxes folded in 20 h) are vendor-reported; paper, Hugging Face and ModelScope weights all marked Coming Soon. Not reproducible yet. Below 80."
+    },
+    {
+      "id": "c20261230-qwen-image-3-5",
+      "title": "Alibaba Qwen 發表 Qwen-Image-3.5 影像生成與編輯模型：100+ 輪編輯一致性、最多 10 張參考圖、原生 RGBA；目前僅 API",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+          "publishedAt": "2026-12-30T08:05:30Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 85,
+        "technicalDepth": 60,
+        "reproducibility": 45,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.60. In window (official post 08:05:30Z). API-only release with pricing; no open weights found on Hugging Face; capability claims are vendor-reported. Below 80."
+    },
+    {
+      "id": "c20261230-ef-asanso-project-manhattain-p521",
+      "title": "以太坊基金會研究員 Antonio Sanso 公布 Project ManhattAIn：宣稱 AI 協助的橢圓曲線攻擊在 P-521 上估計優於 Pollard rho，技術細節暫不公開",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/asanso/status/2138232605560439034",
+          "publishedAt": "2026-12-30T11:15:54Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/TheBlockCo/status/2138282471691321716",
+          "publishedAt": "2026-12-30T14:34:03Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 92,
+        "interestingness": 92,
+        "technicalDepth": 55,
+        "reproducibility": 15,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.85. In window. Potentially major cryptanalysis claim, but it rests on the team's own complexity estimates; technical details are withheld and the planned Lean-formalized zero-knowledge proof is not done (per The Block). Nothing to verify. Below 80; watch."
+    },
+    {
+      "id": "c20261230-projectdxai-conron-31bit-gln",
+      "title": "ProjectDXAI/math 宣稱以修補成 31-bit 的 con-ron 完整接受 MIT 的 constantterm/gln 99.74 GB 匯出（Papers XLVII–XLVIII）",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ProjectDXAI/math/commit/ffa0e30b80",
+          "publishedAt": "2026-12-30T07:16:52Z",
+          "retrievedAt": "2026-12-31T01:28:30+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/poof_eth/status/2138216539341926482",
+          "publishedAt": "2026-12-30T10:12:03Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 19,
+        "license": null,
+        "commit": "ffa0e30b80"
+      },
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 70,
+        "technicalDepth": 80,
+        "reproducibility": 65,
+        "credibility": 40
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.75. In window. Community run with a self-modified (17-file, 31-bit) con-ron, not an upstream checker release, and not reviewed by Sutherland or the con-ron maintainers. A related X claim about antoine-olivier/riemann-abc-audit could not be checked (GitHub returned 404 on 2026-12-30T17:28Z). Mentioned in the gln article only as unverified. Below 80."
+    },
+    {
+      "id": "c20261230-self-improving-ai-spine-interventions",
+      "title": "arXiv 2612.46970：自我改進的代理式 AI 以模擬試錯學會脊椎針刺介入，並零調整轉移到真實世界執行三種手術步驟",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.46970",
+          "publishedAt": "2026-12-29T17:11:04Z",
+          "retrievedAt": "2026-12-31T01:31:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 82,
+        "technicalDepth": 80,
+        "reproducibility": 50,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 75.50. In window. Preprint only; no code or independent replication, and real-world results are the authors' own. Below 80."
+    },
+    {
+      "id": "c20261230-zerolattice-95b-rtx5090",
+      "title": "arXiv 2612.47041 ZeroLattice：C++/CUDA 引擎讓 95B 參數 Mistral 5 Nano 以 2M context 完整放進單張 32GB RTX 5090，宣稱 320–333 tok/s",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.47041",
+          "publishedAt": "2026-12-29T17:50:29Z",
+          "retrievedAt": "2026-12-31T01:31:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 80,
+        "technicalDepth": 82,
+        "reproducibility": 60,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 73.00. In window. Self-reported throughput on one configuration; no independent benchmark found. Below 80."
+    },
+    {
+      "id": "c20261230-echocua-speculative-cua",
+      "title": "arXiv 2612.47105 EchoCUA：以 token 與截圖雙重推測解碼，無損加速電腦操作代理",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.47105",
+          "publishedAt": "2026-12-29T18:18:49Z",
+          "retrievedAt": "2026-12-31T01:31:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 70,
+        "technicalDepth": 78,
+        "reproducibility": 65,
+        "credibility": 70
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.35. In window. Incremental systems work evaluated by the authors on OSWorld-style tasks. Below 80."
+    },
+    {
+      "id": "c20261230-code-world-models-formulas",
+      "title": "arXiv 2612.47064：從程式化世界模型（Three.js/GLSL）中自動挖掘封閉形式物理公式的神經符號代理",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.47064",
+          "publishedAt": "2026-12-29T17:59:47Z",
+          "retrievedAt": "2026-12-31T01:31:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 62,
+        "technicalDepth": 72,
+        "reproducibility": 60,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 64.00. In window. Niche, self-evaluated. Below 80."
+    },
+    {
+      "id": "c20261230-3d-ising-exact-solution",
+      "title": "arXiv 2612.31314：宣稱給出三維 Ising 模型精確解並以 Lean 4 形式化主要定理（Thom Wolf 等在窗口內轉發）",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Zeher_Bihari/status/2137944559040569822",
+          "publishedAt": "2026-12-29T16:11:18Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Thom_Wolf/status/2138270988814909721",
+          "publishedAt": "2026-12-30T13:48:25Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.31314",
+          "publishedAt": "2026-12-18T18:41:26Z",
+          "retrievedAt": "2026-12-31T01:31:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 95,
+        "interestingness": 92,
+        "technicalDepth": 92,
+        "reproducibility": 55,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 82.65. Out of window: arXiv v1 was submitted 2026-12-18T18:41:26Z; only the X discussion is in window (missed by the 12-18/12-19 runs). Also unverified: no independent check of the Lean formalization or expert assessment found, and past 3D Ising exact-solution claims have not held up. Not offered for backfill unless an independent check appears; watch."
+    },
+    {
+      "id": "c20261230-amazon-ergo-open-weights",
+      "title": "AWS Ergo 1.1T（55B active）開放權重模型在 X 上再度被討論",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/devops_nk/status/2138228611039789168",
+          "publishedAt": "2026-12-30T11:00:01Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "publishedAt": "2026-11-23T19:59:25Z",
+          "retrievedAt": "2026-12-31T01:28:30+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 80,
+        "technicalDepth": 75,
+        "reproducibility": 75,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 77.65. Out of window: Hugging Face repo created 2026-11-23 and press coverage dated 2026-12-01; in-window post is commentary. Below 80."
+    },
+    {
+      "id": "c20261230-agents-rewrite-model-weights",
+      "title": "arXiv 2612.44245「When Agents Can Rewrite Model Weights」：以程式直接操作權重（weight-space programming）取代 LoRA 的嘗試",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/tianchezhao/status/2138126421965029502",
+          "publishedAt": "2026-12-30T04:13:58Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.44245",
+          "publishedAt": "2026-12-28T04:45:56Z",
+          "retrievedAt": "2026-12-31T01:31:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 75,
+        "technicalDepth": 75,
+        "reproducibility": 60,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.85. Out of window: arXiv v1 2026-12-28T04:45:56Z; X thread is in window. Below 80."
+    },
+    {
+      "id": "c20261230-qwen-audio-4-tts-aa",
+      "title": "X 報導：Qwen-Audio-4-TTS 登上 Artificial Analysis 英文語音合成兩項排行榜第一",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/KalshiAI/status/2138182452896014749",
+          "publishedAt": "2026-12-30T07:56:36Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://artificialanalysis.ai/text-to-speech/providers/qwen-audio-4-tts-provider-voice",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-31T01:31:00+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 72,
+        "technicalDepth": 55,
+        "reproducibility": 45,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.75. Leaderboard placement reported in window, but the model's release date and leaderboard update time could not be confirmed from a primary source. Below 80."
+    },
+    {
+      "id": "c20261230-unsloth-creative-studio",
+      "title": "Unsloth v0.1.944-beta 推出 Creative Studio：整合影像、影片、音訊生成與 GGUF chat template 安全掃描",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta",
+          "publishedAt": "2026-12-30T13:15:14Z",
+          "retrievedAt": "2026-12-31T01:28:30+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": null,
+        "license": "Apache-2.0",
+        "commit": null
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 72,
+        "technicalDepth": 55,
+        "reproducibility": 85,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 66.75. In window. Useful tooling release, not a research breakthrough. Below 80."
+    },
+    {
+      "id": "c20261230-formal-math-quantum-topology-watch",
+      "title": "formal-math-library/quantum-topology（Anthropic × David Jordan 量子拓撲 Lean 庫）追蹤：窗口內僅 wiki 更新",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/formal-math-library/quantum-topology/commit/cc485809f8",
+          "publishedAt": "2026-12-30T13:41:31Z",
+          "retrievedAt": "2026-12-31T01:28:30+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 151,
+        "license": "Apache-2.0",
+        "commit": "cc485809f8"
+      },
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 70,
+        "technicalDepth": 80,
+        "reproducibility": 60,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.00. Follow-up watch item. Only wiki commits in window (2026-12-29T21:46Z, 2026-12-30T13:41Z); still no independent full build or mathematician review. Below 80."
+    },
+    {
+      "id": "c20261230-sharper-block-permutation-codes",
+      "title": "Droptops/sharper-block-permutation-codes：引用 constantterm/gln 的 Lean 定理加強區塊置換碼下界",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Droptops/sharper-block-permutation-codes/commit/9de0978d6a",
+          "publishedAt": "2026-12-30T07:44:31Z",
+          "retrievedAt": "2026-12-31T01:28:30+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/mannyv_sol/status/2138269017068761342",
+          "publishedAt": "2026-12-30T13:40:35Z",
+          "retrievedAt": "2026-12-31T01:27:00+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 0,
+        "license": null,
+        "commit": "9de0978d6a"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 45,
+        "technicalDepth": 60,
+        "reproducibility": 70,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.25. In window (repo created 2026-12-30T04:30:51Z). Small personal project, 0 stars, no review. Below 80."
+    }
+  ],
+  "selectedCandidateId": "c20261230-constantterm-gln-sutherland-comparator"
+}

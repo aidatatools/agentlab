@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#090d1a"/><stop offset="100%" stop-color="#111b33"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#22d3ee"/><stop offset="50%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="36" y="32" width="1128" height="566" rx="20" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <text x="72" y="84" fill="#22d3ee" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="2">AGENTLAB DAILY RESEARCH · 2026-12-30</text>
+  <text x="72" y="134" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800">constantterm/gln: Langlands for GLn in Lean, 6 of 8</text>
+  <text x="72" y="170" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="19">Independent verification by Andrew V. Sutherland (MIT) · commit 2e2c0bfdd88e · anonymous author</text>
+  <rect x="72" y="194" width="1056" height="3" fill="url(#accent)" rx="2"/>
+  <rect x="72" y="222" width="520" height="300" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="96" y="262" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Verification status</text>
+  <text x="96" y="330" fill="#4ade80" font-family="system-ui, sans-serif" font-size="60" font-weight="800">6 / 8</text>
+  <text x="270" y="330" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="22" font-weight="700">2 no verdict · 0 rejected</text>
+  <text x="96" y="366" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="18">comparator passed 30 Dec 13:01 UTC</text>
+  <text x="96" y="400" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="18">Lean paranoid · nanoda · con-leche (+ --compare)</text>
+  <text x="96" y="434" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="18">3,858 challenge theorems · 3 standard axioms</text>
+  <text x="96" y="468" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="18">18,164,373 lines · 99.7 GB export</text>
+  <text x="96" y="502" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15">Page last updated 2026-12-30 15:40 UTC</text>
+  <rect x="612" y="222" width="516" height="300" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="636" y="262" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="20" font-weight="700">What is and is not settled</text>
+  <text x="636" y="304" fill="#4ade80" font-family="system-ui, sans-serif" font-size="17">✓ Proofs match the challenge statements</text>
+  <text x="636" y="336" fill="#4ade80" font-family="system-ui, sans-serif" font-size="17">✓ No checker rejected anything</text>
+  <text x="636" y="368" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="17">! con-ron: export too large (72% accepted)</text>
+  <text x="636" y="400" fill="#f87171" font-family="system-ui, sans-serif" font-size="17">✗ 37,779 lines of custom definitions unreviewed</text>
+  <text x="636" y="432" fill="#f87171" font-family="system-ui, sans-serif" font-size="17">✗ Anonymous author, no manuscript</text>
+  <text x="636" y="464" fill="#f87171" font-family="system-ui, sans-serif" font-size="17">✗ No peer or expert review</text>
+  <text x="636" y="500" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15">AgentLab did not rerun any check</text>
+  <text x="72" y="566" fill="#64748b" font-family="system-ui, sans-serif" font-size="15">Source: math.mit.edu/~drew/gln/ · github.com/constantterm/gln · AgentLab original illustration</text>
+</svg>

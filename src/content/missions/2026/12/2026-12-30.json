@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261230-001",
+  "date": "2026-12-30",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-30 (Asia/Taipei; UTC window 2026-12-29T16:00:00Z to 2026-12-30T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified) or documented no-publish decision",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-30-20261231T0126+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 18,
+    "selectedCandidateId": "c20261230-constantterm-gln-sutherland-comparator",
+    "selectionScore": 90.4,
+    "rankingArtifact": "data/candidates/2026-12-30.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261230-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261230-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261230-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261230-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-aw-20261230-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ic-20261230-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Verified clean git tree and GitHub App private key on minim4; checked out main, pull --ff-only (16b2071..8440dd8, PR #84 merged) and created branch daily/2026-12-30",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-30T17:26:34Z",
+      "finishedAt": "2026-12-30T17:26:36Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-29T16:00:00Z to 2026-12-30T16:00:00Z: X full-archive searches via public X read tools (13 queries plus post lookups, HTTP 200; engagement filters are not supported and were dropped by the API) 17:26–17:31 UTC; GitHub via authenticated gh on minim4 (repo searches, repos created in window with >=40 stars, commits of constantterm/gln, ProjectDXAI/math, openai/math, anthropics/formal-math, formal-math-library/quantum-topology, KaarelKurik/mandelbrot-mlc, marikgoldstein/qed3-mass-gap, google-deepmind/formal-conjectures, releases of 13 key repos); Hugging Face models API; arXiv export.arxiv.org API HTTP 200 with 91 in-window submissions (cs.AI/LG/CL/RO/CV/MA; announced entries only reach 2026-12-29 18:59 UTC); arXiv RSS cs.AI HTTP 200 (358 items)",
+      "tool": "gh + curl + X public read tools",
+      "status": "success",
+      "startedAt": "2026-12-30T17:26:50Z",
+      "finishedAt": "2026-12-30T17:28:29Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-arxiv",
+        "ev-github"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "Primary-source verification: Sutherland MIT gln/ page (last updated 2026-12-30 15:40 UTC: comparator passed 30 Dec 13:01 UTC, 6 of 8 checks passed, 2 no verdict, nothing rejected) and homepage; constantterm/gln repo, commits and README via gh; antoine-olivier/riemann-abc-audit (GitHub 404); ProjectDXAI/math commits; XiaomiRobotics/Xiaomi-Robotics-2 commits/README and project page; inclusionAI/LLaDA3.0-Air-Preview Hugging Face commits and model card; unsloth v0.1.944-beta release notes; arXiv abstract pages for 2612.47009, 2612.46970, 2612.31314, 2612.44245, 2612.44721; X posts by id",
+      "tool": "gh + httpFetch + webSearch + X getPostsByIds",
+      "status": "success",
+      "startedAt": "2026-12-30T17:28:29Z",
+      "finishedAt": "2026-12-30T17:34:24Z",
+      "evidenceIds": [
+        "ev-gln",
+        "ev-gln-repo",
+        "ev-xr2",
+        "ev-llada"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Wrote 18-candidate JSON (data/candidates/2026-12-30.json), scaffolded/populated mission JSON via scripts/create_mission.py, and published article-20261230-001 on Sutherland's independent check of constantterm/gln (score 90.40) with an original SVG cover",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-30T17:34:24Z",
+      "finishedAt": "2026-12-30T17:34:24Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-article-1"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build in minim4 .venv",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-30T17:35:12Z",
+      "finishedAt": "2026-12-30T17:35:15Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-30 (base 8440dd8)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-30.json"
+    },
+    {
+      "id": "ev-article-1",
+      "type": "file",
+      "ref": "src/content/articles/2026/12/constantterm-gln-langlands-lean-sutherland-comparator-6-of-8.md"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "url",
+      "ref": "https://export.arxiv.org/api/query?search_query=(cat:cs.AI+OR+cat:cs.LG+OR+cat:cs.CL+OR+cat:cs.RO+OR+cat:cs.CV+OR+cat:cs.MA)+AND+submittedDate:[202612291600+TO+202612301600]"
+    },
+    {
+      "id": "ev-github",
+      "type": "url",
+      "ref": "https://github.com/constantterm/gln/commits/main"
+    },
+    {
+      "id": "ev-gln",
+      "type": "url",
+      "ref": "https://math.mit.edu/~drew/gln/"
+    },
+    {
+      "id": "ev-gln-repo",
+      "type": "url",
+      "ref": "https://github.com/constantterm/gln/commit/2e2c0bfdd88e"
+    },
+    {
+      "id": "ev-xr2",
+      "type": "url",
+      "ref": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+    },
+    {
+      "id": "ev-llada",
+      "type": "url",
+      "ref": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+    }
+  ],
+  "outcome": {
+    "articleId": "article-20261230-001",
+    "githubCommit": null,
+    "githubPullRequest": null,
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "Discovered and deduplicated 18 candidates (X 6, GitHub 5, arXiv 5, official 1, Hugging Face 1 by first source)",
+      "Caught the in-window comparator pass on Sutherland's gln/ page, the missing step that kept the 12-29 constantterm/gln candidate (84.60) unpublished"
+    ],
+    "failures": [
+      "arXiv export API only had announced submissions up to 2026-12-29 18:59 UTC, so later in-window papers were not visible yet",
+      "Russian/Brazilian draughts solution (80.70) not published: no third-party recheck and one-story-per-day policy",
+      "X-viral 3D Ising exact-solution paper (82.65) was out of window (arXiv v1 2026-12-18) and unverified; missed by the 12-18/12-19 runs"
+    ],
+    "lessonsLearned": [
+      "A pass that needed only a runtime allocator variable (no proof change) should be reported as such, separately from 'no verdict' checks",
+      "Community re-checks with self-modified checkers are leads, not verification",
+      "validate_content.py fails while the mission is still the create_mission.py 'planned' scaffold (published article must link to awaiting_review mission); the first test pass at 17:34:24Z failed for that reason, so fin.py was run and all four tests were re-run"
+    ],
+    "nextActions": [
+      "chuangtc review article-20261230-001 on DEV and merge PR",
+      "Watch math.mit.edu/~drew/gln/ for a split-export con-ron run and any expert review of Challenge.lean definitions",
+      "Watch the draughts certificates (arXiv 2612.47009) and 3D Ising Lean formalization (arXiv 2612.31314) for independent checks"
+    ]
+  }
+}
