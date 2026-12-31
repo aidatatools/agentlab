@@ -1,0 +1,687 @@
+{
+  "date": "2026-12-31",
+  "timezone": "Asia/Taipei",
+  "demo": false,
+  "discoveredBy": "grokbot",
+  "candidates": [
+    {
+      "id": "c20261231-openphysics",
+      "title": "arXiv 2612.18501 OpenPhysics-Bench：AI 代理在 41 個開放物理問題中有 30 個超越既有參考結果",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/rohanpaul_ai/status/2138371621677334752",
+          "publishedAt": "2026-12-30T20:28:18Z",
+          "retrievedAt": "2027-01-01T01:27:06+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.18501",
+          "publishedAt": "2026-12-11T13:36:29Z",
+          "retrievedAt": "2027-01-01T01:27:16+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+          "publishedAt": null,
+          "retrievedAt": "2027-01-01T01:28:13+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 17,
+        "license": "Apache-2.0",
+        "commit": null
+      },
+      "scores": {
+        "breakthrough": 85,
+        "interestingness": 84,
+        "technicalDepth": 84,
+        "reproducibility": 88,
+        "credibility": 80
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 84.50. Out of window: arXiv v1 2026-12-11T13:36:29Z; only X discussion is in window. No earlier AgentLab record found. 20 configurations, 1,200 runs; paper reports 35 new scientific results after separate rechecks and literature comparison; benchmark, review reports and trajectories released. Most rechecks were by separate AI agents within the same project. Flagged for Jason's backfill decision; not published today. Evidence: @rohanpaul_ai 70 likes at retrieval."
+    },
+    {
+      "id": "c20261231-llama",
+      "title": "llama.cpp v1.3.0 發布：新增 GLM-5.4、MiniCPM-o 5.5 等模型支援、磁碟式 MoE 快取與持久化提示快取",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+          "publishedAt": "2026-12-31T14:33:09Z",
+          "retrievedAt": "2027-01-01T01:25:50+08:00"
+        }
+      ],
+      "repository": {
+        "language": "C++",
+        "stars": 141427,
+        "license": "MIT",
+        "commit": "e805ea6e42950253a1e01e3eb66f7fb147d5648b"
+      },
+      "scores": {
+        "breakthrough": 66,
+        "interestingness": 80,
+        "technicalDepth": 78,
+        "reproducibility": 92,
+        "credibility": 92
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 78.40. In window. Broad engineering release under MIT; release notes read via GitHub API. Incremental aggregation of existing work, not a new research breakthrough. Not run locally. Below 80."
+    },
+    {
+      "id": "c20261231-xing",
+      "title": "中國電信 Xing4.1-Flash（285B MoE、每 token 啟用 17B、Apache-2.0）在 X 上引起討論",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/natolambert/status/2138661255640416536",
+          "publishedAt": "2026-12-31T15:39:12Z",
+          "retrievedAt": "2027-01-01T01:25:23+08:00"
+        },
+        {
+          "platform": "huggingface",
+          "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+          "publishedAt": "2026-12-30T08:10:13Z",
+          "retrievedAt": "2027-01-01T01:26:44+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 74,
+        "technicalDepth": 78,
+        "reproducibility": 82,
+        "credibility": 74
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 76.00. Out of window: Hugging Face commit history shows files and weights uploaded from the morning of 2026-12-30; only README and configuration updates occurred in this window. The recorded 2026-12-30T08:10:13Z is one of those earlier upload commits, not necessarily the first. Open weights under Apache-2.0; trained on 8,192 Ascend 910C chips per the model card. Below 80. Evidence: @natolambert 105 likes at retrieval."
+    },
+    {
+      "id": "c20261231-espirit",
+      "title": "arXiv 2612.48797 eSPIRIT：自我演進的 AI 代理在實體量子光學與光子晶片實驗中取得並轉移實驗知識",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.48797",
+          "publishedAt": "2026-12-30T16:34:07Z",
+          "retrievedAt": "2027-01-01T01:23:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 82,
+        "interestingness": 80,
+        "technicalDepth": 80,
+        "reproducibility": 50,
+        "credibility": 73
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 75.40. In window. Authors report agents transferring shared experimental memory across tasks on a quantum optical receiver and photonic chips, with a receiver error 29% below the best conventional design. Preprint; no code or data link found on the abstract page and no independent replication. Below 80; watch. Evidence: arXiv 2612.48797 v1 2026-12-30T16:34:07Z."
+    },
+    {
+      "id": "c20261231-ominale",
+      "title": "arXiv 2612.48994 Omni Agents' Last Exam：南京大學與 Qwen 推出 88 項長程專業影音任務基準",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.48994",
+          "publishedAt": "2026-12-30T17:58:45Z",
+          "retrievedAt": "2027-01-01T01:23:36+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/NJU-LINK/OmniALE/commit/107cad9cc6",
+          "publishedAt": "2026-12-31T05:04:30Z",
+          "retrievedAt": "2027-01-01T01:25:50+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/HuggingPapers/status/2138608467023720468",
+          "publishedAt": "2026-12-31T12:09:26Z",
+          "retrievedAt": "2027-01-01T01:27:37+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 16,
+        "license": null,
+        "commit": "107cad9cc6"
+      },
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 74,
+        "technicalDepth": 76,
+        "reproducibility": 85,
+        "credibility": 75
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 74.35. In window. Public code and 88 tasks across 8 domains; top-ranked Claude Opus 5.6 averages 62.34/100 across the authors' evaluation. A benchmark rather than a new capability; GitHub reports no standard license identifier. Below 80. Evidence: arXiv 2612.48994 v1 2026-12-30T17:58:45Z; @HuggingPapers 27 likes at retrieval."
+    },
+    {
+      "id": "c20261231-panea",
+      "title": "arXiv 2612.49156 PANEA：僅用少量校正資料，不更新權重即可跨個體、任務與物種進行運動神經解碼",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.49156",
+          "publishedAt": "2026-12-30T18:59:37Z",
+          "retrievedAt": "2027-01-01T01:23:36+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://ezacngm.github.io/PANEA/",
+          "publishedAt": null,
+          "retrievedAt": "2027-01-01T01:26:44+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 80,
+        "interestingness": 76,
+        "technicalDepth": 82,
+        "reproducibility": 48,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 73.80. In window. Pretrained on macaque recordings and simulated trajectories; authors report transfer to unseen macaques and clinical human motor imagery, with calibration under 2 seconds. Core benchmarks are offline; project page is reachable but the fetched HTML showed no code or weights links. Preprint without independent replication. Below 80. Evidence: arXiv 2612.49156 v1 2026-12-30T18:59:37Z."
+    },
+    {
+      "id": "c20261231-skycua",
+      "title": "arXiv 2612.48821 SkyCUA：以單次前向傳播預測點擊、困難步驟才交給慢速推理的即時電腦操作代理",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.48821",
+          "publishedAt": "2026-12-30T16:41:39Z",
+          "retrievedAt": "2027-01-01T01:23:36+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/Accio-org/SkyCUA/commit/41490cd327",
+          "publishedAt": "2026-12-31T07:18:54Z",
+          "retrievedAt": "2027-01-01T01:25:50+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 42,
+        "license": "Apache-2.0",
+        "commit": "41490cd327"
+      },
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 68,
+        "technicalDepth": 76,
+        "reproducibility": 88,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 73.60. In window. The repository was created 2026-12-30T15:14:54Z, before the paper; the paper and the commit announcing code, model and dataset releases are in window. Apache-2.0 code. Results are author-reported. Below 80. Evidence: arXiv 2612.48821 v1 2026-12-30T16:41:39Z."
+    },
+    {
+      "id": "c20261231-ssi",
+      "title": "arXiv 2612.48857：以新資料結構反駁 Strong SetIntersection Conjecture，並附 Lean 形式化",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.48857",
+          "publishedAt": "2026-12-30T16:56:43Z",
+          "retrievedAt": "2027-01-01T01:23:36+08:00"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/BrandonSmithJ/SSI-disproof/commit/155a37eb16",
+          "publishedAt": "2026-12-30T21:14:53Z",
+          "retrievedAt": "2027-01-01T01:28:13+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Lean",
+        "stars": 0,
+        "license": "Apache-2.0",
+        "commit": "155a37eb16"
+      },
+      "scores": {
+        "breakthrough": 74,
+        "interestingness": 58,
+        "technicalDepth": 88,
+        "reproducibility": 82,
+        "credibility": 68
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 73.40. In window (paper). Specialized data-structure result with authors' Lean formalization; Lean was not run and no independent review found. Not an AI/agent discovery. Below 80. Evidence: arXiv 2612.48857 v1 2026-12-30T16:56:43Z."
+    },
+    {
+      "id": "c20261231-cooked",
+      "title": "arXiv 2612.49090：語言模型難以識破數字各自合理但整體過於規律的偽造研究表格",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.49090",
+          "publishedAt": "2026-12-30T18:43:50Z",
+          "retrievedAt": "2027-01-01T01:23:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 62,
+        "interestingness": 78,
+        "technicalDepth": 70,
+        "reproducibility": 90,
+        "credibility": 74
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 73.00. In window. 14 models solved 70.8% of internally contradictory items but only 5.4% of overly regular fabricated tables. Code and data released per the arXiv comment. Useful evaluation finding, moderate novelty. Below 80. Evidence: arXiv 2612.49090 v1 2026-12-30T18:43:50Z."
+    },
+    {
+      "id": "c20261231-lpn",
+      "title": "arXiv 2612.49123：證明含噪奇偶校驗學習（LPN）的最佳串流記憶體下界",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.49123",
+          "publishedAt": "2026-12-30T18:52:30Z",
+          "retrievedAt": "2027-01-01T01:23:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 62,
+        "technicalDepth": 90,
+        "reproducibility": 55,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 72.35. In window. Theoretical preprint claiming an optimal memory lower bound that resolves the Garg–Kothari–Liu–Raz conjecture. Not an AI/agent system and no expert review found. Below 80. Evidence: arXiv 2612.49123 v1 2026-12-30T18:52:30Z."
+    },
+    {
+      "id": "c20261231-anthro",
+      "title": "arXiv 2612.49157 AnthroVLA：以約五萬小時人類第一人稱影片預訓練的人形機器人全身控制",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.49157",
+          "publishedAt": "2026-12-30T18:59:49Z",
+          "retrievedAt": "2027-01-01T01:23:36+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://galaxygeneralrobotics.github.io/anthrovla/",
+          "publishedAt": null,
+          "retrievedAt": "2027-01-01T01:26:44+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 75,
+        "interestingness": 75,
+        "technicalDepth": 78,
+        "reproducibility": 50,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 71.55. In window. Unitree G1 completes four loco-manipulation tasks with 82.5% mean success, per the authors. Small real-robot task set; no weights or code links observed in the fetched project-page HTML. Below 80. Evidence: arXiv 2612.49157 v1 2026-12-30T18:59:49Z."
+    },
+    {
+      "id": "c20261231-evimap",
+      "title": "arXiv 2612.48915 EviMap：以量測證據作為記憶來改進 LLM 代理框架",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2612.48915",
+          "publishedAt": "2026-12-30T17:25:50Z",
+          "retrievedAt": "2027-01-01T01:23:36+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 64,
+        "interestingness": 64,
+        "technicalDepth": 74,
+        "reproducibility": 88,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.40. In window. Shows that apparent harness fixes often reflect noise; reports +6.3 percentage points over Meta-Harness on OfficeQA. Code and data listed in arXiv comment. Incremental improvement. Below 80. Evidence: arXiv 2612.48915 v1 2026-12-30T17:25:50Z."
+    },
+    {
+      "id": "c20261231-qwen",
+      "title": "Alibaba 正式發布 Qwen-Audio-4 系列：全雙工 Live、153 語言 ASR 與 138 語言 TTS",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687",
+          "publishedAt": "2026-12-31T03:00:21Z",
+          "retrievedAt": "2027-01-01T01:24:08+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international",
+          "publishedAt": null,
+          "retrievedAt": "2027-01-01T01:26:44+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ArtificialAnlys/status/2138504748340740273",
+          "publishedAt": "2026-12-31T05:17:18Z",
+          "retrievedAt": "2027-01-01T01:26:33+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 72,
+        "interestingness": 80,
+        "technicalDepth": 66,
+        "reproducibility": 45,
+        "credibility": 85
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 70.05. In window official release announcement (12-30 candidate only recorded an earlier TTS leaderboard mention). QwenCloud describes Live as a hosted service combining foreground speech and background reasoning models. Artificial Analysis independently reports ASR #1 on AA-WER at 1.58%, narrowly ahead of Seed ASR 2.5 at 1.59%. Closed API; no weights found. Below 80. Evidence: @Alibaba_Qwen 3999 likes at retrieval; @ArtificialAnlys 262 likes at retrieval."
+    },
+    {
+      "id": "c20261231-scene",
+      "title": "NVIDIA 在 X 介紹 SceneAnything：代理從單段影片建立可編輯的 Blender 3D 場景",
+      "type": "research_paper",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/NVIDIAAI/status/2138315060007030864",
+          "publishedAt": "2026-12-30T16:43:32Z",
+          "retrievedAt": "2027-01-01T01:26:33+08:00"
+        },
+        {
+          "platform": "arxiv",
+          "url": "https://arxiv.org/abs/2611.25340",
+          "publishedAt": "2026-11-19T01:26:02Z",
+          "retrievedAt": "2027-01-01T01:27:16+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 70,
+        "interestingness": 74,
+        "technicalDepth": 76,
+        "reproducibility": 50,
+        "credibility": 72
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 69.40. Out of window: arXiv v1 2026-11-19T01:26:02Z; only the NVIDIA promotional post is in window. Below 80. Evidence: @NVIDIAAI 5225 likes at retrieval."
+    },
+    {
+      "id": "c20261231-seed",
+      "title": "ByteDance SeedWorld 1.0 Preview 可程式化世界模型",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ByteDanceSeed_/status/2138299437063733306",
+          "publishedAt": "2026-12-30T15:41:28Z",
+          "retrievedAt": "2027-01-01T01:28:05+08:00"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/testingcatalog/status/2138566084261298636",
+          "publishedAt": "2026-12-31T09:21:01Z",
+          "retrievedAt": "2027-01-01T01:28:01+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 78,
+        "interestingness": 80,
+        "technicalDepth": 68,
+        "reproducibility": 30,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 68.00. Out of window: official announcement at 2026-12-30T15:41:28Z, 18.5 minutes before this window; no earlier AgentLab record found. Closed preview for invited enterprise partners; robotics gains are vendor-reported. Below 80. Evidence: @ByteDanceSeed_ 408 likes at retrieval; @testingcatalog 144 likes at retrieval."
+    },
+    {
+      "id": "c20261231-nist",
+      "title": "美國政府因前沿 AI 實驗室的數學發現而加速後量子密碼遷移的補充聲明",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/kimmonismus/status/2138406322781487180",
+          "publishedAt": "2026-12-30T22:46:11Z",
+          "retrievedAt": "2027-01-01T01:28:01+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+          "publishedAt": "2026-12-30T12:00:00Z",
+          "retrievedAt": "2027-01-01T01:28:21+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 65,
+        "interestingness": 82,
+        "technicalDepth": 55,
+        "reproducibility": 50,
+        "credibility": 88
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 67.30. Out of window: NIST metadata gives publication time 2026-12-30T07:00-05:00 (12:00Z); the page was later modified at 2026-12-30T16:55-05:00. Policy notice; the underlying mathematical discoveries are not disclosed. Below 80. Evidence: @kimmonismus 537 likes at retrieval."
+    },
+    {
+      "id": "c20261231-lvdou",
+      "title": "綠豆 TTS：可在瀏覽器離線執行的 89 KB 中文神經語音合成模型",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/di404/lvdou-tts",
+          "publishedAt": "2026-12-31T07:13:12Z",
+          "retrievedAt": "2027-01-01T01:25:50+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 53,
+        "license": null,
+        "commit": "43d97a9f24"
+      },
+      "scores": {
+        "breakthrough": 55,
+        "interestingness": 60,
+        "technicalDepth": 65,
+        "reproducibility": 78,
+        "credibility": 58
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 62.00. In window (repository creation time). 89,163-byte model; reported evaluation uses automated metrics on 100 held-out texts. No license detected. Small engineering release. Below 80."
+    },
+    {
+      "id": "c20261231-wet",
+      "title": "Wet Pixels：讓 AI 代理製作像素美術並加入即時光照與天氣的 Python 工具",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/DeadInternetStudios/wet-pixels",
+          "publishedAt": "2026-12-30T17:21:59Z",
+          "retrievedAt": "2027-01-01T01:25:50+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Python",
+        "stars": 3543,
+        "license": "MIT",
+        "commit": "43d41088d2"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 68,
+        "technicalDepth": 55,
+        "reproducibility": 80,
+        "credibility": 55
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.50. In window. Timestamp is repository creation. MIT alpha release (0.2.0 alpha) for game art; high star count not used as evidence of novelty. Below 80."
+    },
+    {
+      "id": "c20261231-privacy",
+      "title": "有使用者公開快取資料，稱 Claude Desktop 的 Sift Science 反詐欺請求含有對話標題",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "publishedAt": "2026-12-31T04:38:19Z",
+          "retrievedAt": "2027-01-01T01:25:50+08:00"
+        }
+      ],
+      "repository": {
+        "language": null,
+        "stars": 373,
+        "license": null,
+        "commit": "d22d896800"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 82,
+        "technicalDepth": 50,
+        "reproducibility": 65,
+        "credibility": 48
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 60.05. In window (repository creation time). A single user's privacy allegation; only the README was read, raw cache files were not inspected, and no vendor response was found. Not a technical breakthrough. Below 80."
+    },
+    {
+      "id": "c20261231-nimbus",
+      "title": "Sabi 發布 Nimbus-1 研究文章：用於非接觸式腦波測量的感測晶片",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/rahulchhabra07/status/2138334363813364153",
+          "publishedAt": "2026-12-30T18:00:15Z",
+          "retrievedAt": "2027-01-01T01:28:05+08:00"
+        },
+        {
+          "platform": "official",
+          "url": "https://sabi.com/blog/nimbus-1",
+          "publishedAt": null,
+          "retrievedAt": "2027-01-01T01:28:13+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 65,
+        "technicalDepth": 60,
+        "reproducibility": 30,
+        "credibility": 60
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 59.15. In window announcement post. Company blog exists and describes the chip; performance claims are the company's own and no independent measurements were found. Below 80. Evidence: @rahulchhabra07 1285 likes at retrieval."
+    },
+    {
+      "id": "c20261231-grok",
+      "title": "Elon Musk 宣布 Grok 5 beta 開放給少數使用者，稱其在部分 Tesla/SpaceX 工程基準上超前",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/elonmusk/status/2138440381725319215",
+          "publishedAt": "2026-12-31T01:01:31Z",
+          "retrievedAt": "2027-01-01T01:28:01+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 68,
+        "interestingness": 88,
+        "technicalDepth": 35,
+        "reproducibility": 20,
+        "credibility": 45
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.90. In window. Limited beta; performance claim is a single social-media statement about private benchmarks, with no numbers or technical report. Below 80. Evidence: @elonmusk 71801 likes at retrieval."
+    },
+    {
+      "id": "c20261231-blood",
+      "title": "Bloodlathe：供程式代理把單張圖片轉成帶骨架與程序化動畫 3D 模型的早期工具",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/Sstobo/bloodlathe",
+          "publishedAt": "2026-12-30T17:38:56Z",
+          "retrievedAt": "2027-01-01T01:25:50+08:00"
+        }
+      ],
+      "repository": {
+        "language": "JavaScript",
+        "stars": 147,
+        "license": "MIT",
+        "commit": "18f1665d24"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 55,
+        "technicalDepth": 55,
+        "reproducibility": 75,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 56.00. In window (repository creation time). README describes it as an early trial. Application tool without quantitative evaluation. Below 80."
+    },
+    {
+      "id": "c20261231-voice",
+      "title": "VoiceDive：以語音控制 macOS 與各類 AI 代理的 Swift 應用",
+      "type": "github_project",
+      "sources": [
+        {
+          "platform": "github",
+          "url": "https://github.com/KinGao294/voicedive",
+          "publishedAt": "2026-12-31T04:28:19Z",
+          "retrievedAt": "2027-01-01T01:25:50+08:00"
+        }
+      ],
+      "repository": {
+        "language": "Swift",
+        "stars": 200,
+        "license": null,
+        "commit": "622c65d9c1"
+      },
+      "scores": {
+        "breakthrough": 50,
+        "interestingness": 58,
+        "technicalDepth": 48,
+        "reproducibility": 70,
+        "credibility": 50
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 54.60. In window (repository creation time). Application wrapper around OpenRouter; no standard license identifier and no independent evaluation. Below 80."
+    },
+    {
+      "id": "c20261231-dario",
+      "title": "Dario Amodei 表示 Anthropic 2027 年將以安全為優先，願意為此放慢模型開發",
+      "type": "technology_news",
+      "sources": [
+        {
+          "platform": "x",
+          "url": "https://x.com/testingcatalog/status/2138420297430597954",
+          "publishedAt": "2026-12-30T23:41:43Z",
+          "retrievedAt": "2027-01-01T01:28:01+08:00"
+        }
+      ],
+      "scores": {
+        "breakthrough": 45,
+        "interestingness": 75,
+        "technicalDepth": 45,
+        "reproducibility": 40,
+        "credibility": 65
+      },
+      "eligibility": "rejected",
+      "reason": "Weighted 53.75. In window secondary report of Dario Amodei's post; original post was not retrieved. Organizational and policy statement, not a technical discovery. Below 80. Evidence: @testingcatalog 330 likes at retrieval."
+    }
+  ],
+  "selectedCandidateId": null
+}

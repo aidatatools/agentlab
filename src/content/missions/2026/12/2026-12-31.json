@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "1.0",
+  "missionId": "mission-20261231-001",
+  "date": "2026-12-31",
+  "timezone": "Asia/Taipei",
+  "status": "awaiting_review",
+  "objective": {
+    "goal": "Discover, score, verify and publish qualifying AI/agent discoveries for 2026-12-31 (Asia/Taipei; UTC window 2026-12-30T16:00:00Z to 2026-12-31T16:00:00Z), or document a no-publish decision.",
+    "sources": [
+      "x",
+      "github",
+      "arxiv",
+      "huggingface",
+      "official"
+    ],
+    "deliverables": [
+      "Verified candidate batch",
+      "Published article (>=80 verified) or documented no-publish decision",
+      "Mission record",
+      "Pull request"
+    ]
+  },
+  "agent": {
+    "id": "grokbot",
+    "framework": "Grok Bot (AgentLab-bot on minim4.home)",
+    "model": "grok-bot",
+    "runId": "grokbot-minim4-daily-2026-12-31-20270101T0122+0800"
+  },
+  "selection": {
+    "candidatesEvaluated": 24,
+    "selectedCandidateId": null,
+    "selectionScore": null,
+    "rankingArtifact": "data/candidates/2026-12-31.json"
+  },
+  "skillsUsed": [
+    {
+      "skill": "x-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-x-20261231-001"
+    },
+    {
+      "skill": "github-discovery",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-gh-20261231-001"
+    },
+    {
+      "skill": "arxiv-research",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-ax-20261231-001"
+    },
+    {
+      "skill": "fact-check",
+      "version": "1.0.0",
+      "status": "success",
+      "executionId": "exec-fc-20261231-001"
+    },
+    {
+      "skill": "article-writing",
+      "version": "1.0.0",
+      "status": "skipped",
+      "executionId": "exec-aw-20261231-001"
+    },
+    {
+      "skill": "image-curation",
+      "version": "1.0.0",
+      "status": "skipped",
+      "executionId": "exec-ic-20261231-001"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "action": "Verified clean git tree; checked out main, pull --ff-only (8440dd8..0b125aa, PR #85 merged), created branch daily/2026-12-31 and confirmed the GitHub App private key file exists",
+      "tool": "git",
+      "status": "success",
+      "startedAt": "2026-12-31T17:22:28Z",
+      "finishedAt": "2026-12-31T17:22:30Z",
+      "evidenceIds": [
+        "ev-git-branch"
+      ]
+    },
+    {
+      "id": "t2",
+      "action": "Discovery for UTC window 2026-12-30T16:00:00Z to 2026-12-31T16:00:00Z. GitHub via gh on minim4: watched math repositories, repos created in window, releases of 13 key repos. Hugging Face models and daily papers APIs. arXiv export API HTTP 200: 127 submissions in cs.AI/LG/CL/RO/CV/MA, all through 2026-12-30 18:59 UTC; a broader math/science query also returned HTTP 200; query for submissions after 2026-12-30 19:00 UTC returned 0. arXiv RSS cs.AI HTTP 200 (333 items).",
+      "tool": "gh + curl",
+      "status": "success",
+      "startedAt": "2026-12-31T17:23:14Z",
+      "finishedAt": "2026-12-31T17:28:21Z",
+      "evidenceIds": [
+        "ev-candidates",
+        "ev-arxiv",
+        "ev-github"
+      ]
+    },
+    {
+      "id": "t3",
+      "action": "X full-archive discovery via public X read tools: 10 successful searches and one lookup of 4 posts. Two search calls were refused by temporary outbound pacing and three more were skipped in the same batch; earlier calls that used invalid request fields returned no data. labs3 was retried successfully.",
+      "tool": "X public read tools",
+      "status": "success",
+      "startedAt": "2026-12-31T17:24:08Z",
+      "finishedAt": "2026-12-31T17:28:05Z",
+      "evidenceIds": [
+        "ev-x",
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t4",
+      "action": "Primary-source verification of arXiv abstracts and dates, eSPIRIT and PANEA submission histories, project pages, GitHub repositories and llama.cpp v1.3.0 release notes, QwenCloud, Hugging Face commits for Xing4.1-Flash, Sabi blog and NIST statement. Checked Sutherland MIT pages: gln unchanged since 2026-12-30 15:40 UTC (6 of 8 passed, 2 no verdict); other checked pages unchanged. Ising and draughts papers remain at v1; no updates in watched qed3-mass-gap, gln or mandelbrot-mlc repositories.",
+      "tool": "gh + curl + webSearch + X getPostsByIds",
+      "status": "success",
+      "startedAt": "2026-12-31T17:24:08Z",
+      "finishedAt": "2026-12-31T17:28:21Z",
+      "evidenceIds": [
+        "ev-gln",
+        "ev-espirit",
+        "ev-openphysics",
+        "ev-qwen",
+        "ev-llama"
+      ]
+    },
+    {
+      "id": "t5",
+      "action": "Wrote 24 deduplicated, scored candidates and documented a no-publish decision: no in-window candidate reached 80. The first generation attempt failed because one paper was only in the supplementary arXiv query; reran successfully after including that file. Created mission via scripts/create_mission.py and populated it before tests.",
+      "tool": "python on minim4",
+      "status": "success",
+      "startedAt": "2026-12-31T17:29:13Z",
+      "finishedAt": "2026-12-31T17:29:41Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    },
+    {
+      "id": "t6",
+      "action": "Ran validate_content.py, unittest discover -s tests -v, npm run check, and npm run build using minim4 .venv and npm",
+      "tool": "python+npm",
+      "status": "success",
+      "startedAt": "2026-12-31T17:29:41Z",
+      "finishedAt": "2026-12-31T17:29:45Z",
+      "evidenceIds": [
+        "ev-candidates"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Article content validation",
+      "status": "passed",
+      "artifact": "python scripts/validate_content.py"
+    },
+    {
+      "name": "Python unit tests",
+      "status": "passed",
+      "artifact": "python -m unittest discover -s tests -v"
+    },
+    {
+      "name": "Astro type check",
+      "status": "passed",
+      "artifact": "npm run check"
+    },
+    {
+      "name": "Site build",
+      "status": "passed",
+      "artifact": "npm run build"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-git-branch",
+      "type": "git",
+      "ref": "daily/2026-12-31 (base 0b125aa)"
+    },
+    {
+      "id": "ev-candidates",
+      "type": "file",
+      "ref": "data/candidates/2026-12-31.json"
+    },
+    {
+      "id": "ev-arxiv",
+      "type": "url",
+      "ref": "https://export.arxiv.org/api/query?search_query=(cat:cs.AI+OR+cat:cs.LG+OR+cat:cs.CL+OR+cat:cs.RO+OR+cat:cs.CV+OR+cat:cs.MA)+AND+submittedDate:[202612301600+TO+202612311600]"
+    },
+    {
+      "id": "ev-x",
+      "type": "url",
+      "ref": "https://x.com/Alibaba_Qwen/status/2138470285439598687"
+    },
+    {
+      "id": "ev-github",
+      "type": "url",
+      "ref": "https://github.com/openai/math/commits"
+    },
+    {
+      "id": "ev-gln",
+      "type": "url",
+      "ref": "https://math.mit.edu/~drew/gln/"
+    },
+    {
+      "id": "ev-espirit",
+      "type": "url",
+      "ref": "https://arxiv.org/abs/2612.48797"
+    },
+    {
+      "id": "ev-openphysics",
+      "type": "url",
+      "ref": "https://arxiv.org/abs/2612.18501"
+    },
+    {
+      "id": "ev-qwen",
+      "type": "url",
+      "ref": "https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1"
+    },
+    {
+      "id": "ev-llama",
+      "type": "url",
+      "ref": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+    }
+  ],
+  "outcome": {
+    "articleId": null,
+    "githubCommit": "eeac1f4",
+    "githubPullRequest": "https://github.com/aidatatools/agentlab/pull/86",
+    "deploymentUrl": null,
+    "publicationStatus": "not_published"
+  },
+  "metrics": {
+    "durationSeconds": null,
+    "tokens": null,
+    "estimatedCostUsd": null,
+    "humanInterventions": 0
+  },
+  "retrospective": {
+    "successes": [
+      "Discovered and deduplicated 24 candidates (arXiv 9, X 9, GitHub 6 by first source); all three required sources were available",
+      "Demonstrated no in-window candidate reached 80 and wrote no article"
+    ],
+    "failures": [
+      "arXiv export API only had announced submissions up to 2026-12-30 18:59 UTC, so papers submitted later in the window were not visible yet",
+      "Some X searches failed temporarily because of outbound pacing",
+      "OpenPhysics-Bench (arXiv 2612.18501, 2026-12-11, 84.50) was not recorded by earlier runs"
+    ],
+    "lessonsLearned": [
+      "Set each script's date paths explicitly instead of chaining date replacements",
+      "Prepare the mission with tests marked not_run before running tests, then record actual test results"
+    ],
+    "nextActions": [
+      "chuangtc review and merge PR",
+      "Ask Jason whether to backfill OpenPhysics-Bench (arXiv 2612.18501)",
+      "Watch math.mit.edu/~drew/gln/ for the two remaining con-ron checks",
+      "Watch 3D Ising (arXiv 2612.31314), draughts (arXiv 2612.47009), Goldstein–Guevara qed3-mass-gap, mandelbrot-mlc and eSPIRIT for independent verification"
+    ]
+  }
+}
